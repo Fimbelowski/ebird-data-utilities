@@ -1,11 +1,12 @@
-import { useState } from "react";
+import { useState } from 'react';
 
-import type Barchart from "./types/barchart";
-import parseBarchart from "./parseBarchart/parseBarchart";
+import type Barchart from './parseBarchart/types';
+import ebirdTaxonomy from './ebirdTaxonomy/ebirdTaxonomy';
+import parseBarchart from './parseBarchart/parseBarchart';
 
 function App() {
   const [fileValue, setFileValue] = useState<Barchart>();
-  console.log(fileValue);
+  console.log(ebirdTaxonomy);
 
   return (
     <input
@@ -21,8 +22,20 @@ function App() {
         reader.onload = () => {
           const { result } = reader;
 
-          if (typeof result === "string") {
-            setFileValue(parseBarchart(result));
+          if (typeof result === 'string') {
+            setFileValue(
+              parseBarchart(result, {
+                removeCategories: [
+                  'domestic',
+                  'form',
+                  'hybrid',
+                  'identifiableSubspecificGroup',
+                  'intergrade',
+                  'slash',
+                  'spuh',
+                ],
+              }),
+            );
           }
         };
 
