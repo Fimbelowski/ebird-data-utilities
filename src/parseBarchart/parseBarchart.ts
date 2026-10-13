@@ -1,6 +1,11 @@
 import type Barchart from './types';
+import isTypeOrThrow from '../isTypeOrThrow/isTypeOrThrow';
+import isNonEmptyStringOrThrow from '../isNonEmptyStringOrThrow/isNonEmptyStringOrThrow';
 
 export default function parseBarchart(barchartData: string): Barchart {
+  isTypeOrThrow(barchartData, 'string');
+  isNonEmptyStringOrThrow(barchartData);
+
   const rows = barchartData.split('\n');
 
   const numTaxaRow = rows.find((row) => row.includes('Number of taxa'));
