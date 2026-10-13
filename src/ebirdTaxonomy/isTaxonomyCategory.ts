@@ -14,5 +14,9 @@ const TAXONOMY_CATEGORIES = [
 export default function isTaxonomyCategory(
   value: string,
 ): value is TaxonomyCategory {
-  return TAXONOMY_CATEGORIES.includes(value);
+  if (typeof value !== 'string') {
+    throw new Error(`Non-string argument ${value} received.`);
+  }
+
+  return TAXONOMY_CATEGORIES.includes(value.toLowerCase());
 }
