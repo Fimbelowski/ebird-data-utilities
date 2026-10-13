@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'fs';
 
 import fetchEbirdTaxonomy from './fetchEbirdTaxonomy.ts';
-import parseEbirdTaxonomy from './parseEbirdTaxonomy.ts';
+import parseEbirdTaxonomy from './parseRawEbirdTaxonomy.ts';
 
 const TEMPLATE_PATH = './src/ebirdTaxonomy/ebirdTaxonomyTemplate.txt';
 const MERGE_TAG = '${parsedEbirdTaxonomy}';
