@@ -1,3 +1,4 @@
+import isTypeOrThrow from '../isTypeOrThrow/isTypeOrThrow';
 import type { TaxonomyCategory } from './types';
 
 const TAXONOMY_CATEGORIES = [
@@ -14,9 +15,7 @@ const TAXONOMY_CATEGORIES = [
 export default function isTaxonomyCategory(
   value: string,
 ): value is TaxonomyCategory {
-  if (typeof value !== 'string') {
-    throw new Error(`Non-string argument ${value} received.`);
-  }
+  isTypeOrThrow(value, 'string');
 
   return TAXONOMY_CATEGORIES.includes(value.toLowerCase());
 }

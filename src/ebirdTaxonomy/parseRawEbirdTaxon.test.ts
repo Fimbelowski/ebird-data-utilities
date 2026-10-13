@@ -8,20 +8,20 @@ const COMMON_OSTRICH_RAW_TAXON =
 describe('parseRawEbirdTaxon', () => {
   it('throws when passed a non-string value', () => {
     // @ts-ignore
-    expect(() => parseRawEbirdTaxon(0)).toThrow('Non-string argument');
+    expect(() => parseRawEbirdTaxon(0)).toThrow();
 
     // @ts-ignore
-    expect(() => parseRawEbirdTaxon(true)).toThrow('Non-string argument');
+    expect(() => parseRawEbirdTaxon(true)).toThrow();
 
     // @ts-ignore
-    expect(() => parseRawEbirdTaxon({})).toThrow('Non-string argument');
+    expect(() => parseRawEbirdTaxon({})).toThrow();
 
     // @ts-ignore
-    expect(() => parseRawEbirdTaxon(undefined)).toThrow('Non-string argument');
+    expect(() => parseRawEbirdTaxon(undefined)).toThrow();
   });
 
   it('throws when passed an empty string', () => {
-    expect(() => parseRawEbirdTaxon('')).toThrow('Empty string received');
+    expect(() => parseRawEbirdTaxon('')).toThrow();
   });
 
   it('correctly parses a raw taxon', () => {

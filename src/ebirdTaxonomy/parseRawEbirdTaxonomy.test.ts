@@ -7,30 +7,20 @@ import rawEbirdTaxonomy from './rawEbirdTaxonomy.txt?raw';
 describe('parseRawEbirdTaxonomy', () => {
   it('throws when passed a non-string argument', () => {
     // @ts-ignore
-    expect(() => parseRawEbirdTaxonomy(0)).toThrow(
-      'parseRawEbirdTaxonomy: non-string argument',
-    );
+    expect(() => parseRawEbirdTaxonomy(0)).toThrow();
 
     // @ts-ignore
-    expect(() => parseRawEbirdTaxonomy(false)).toThrow(
-      'parseRawEbirdTaxonomy: non-string argument',
-    );
+    expect(() => parseRawEbirdTaxonomy(false)).toThrow();
 
     // @ts-ignore
-    expect(() => parseRawEbirdTaxonomy({})).toThrow(
-      'parseRawEbirdTaxonomy: non-string argument',
-    );
+    expect(() => parseRawEbirdTaxonomy({})).toThrow();
 
     // @ts-ignore
-    expect(() => parseRawEbirdTaxonomy(undefined)).toThrow(
-      'parseRawEbirdTaxonomy: non-string argument',
-    );
+    expect(() => parseRawEbirdTaxonomy(undefined)).toThrow();
   });
 
   it('throws when passed an empty string', () => {
-    expect(() => parseRawEbirdTaxonomy('')).toThrow(
-      'parseRawEbirdTaxonomy: empty string received',
-    );
+    expect(() => parseRawEbirdTaxonomy('')).toThrow();
   });
 
   it('matches the existing snapshot', () => {

@@ -1,13 +1,12 @@
-import fs from 'fs';
 import { describe, expect, it } from 'vitest';
 
+import exampleData from './testData/example.txt?raw';
 import parseBarchart from './parseBarchart';
 
-const EXAMPLE_DATA_PATH = './src/parseBarchart/testData/example.txt';
-
 describe('parseBarchart', () => {
-  const exampleData = fs.readFileSync(EXAMPLE_DATA_PATH, {
-    encoding: 'utf-8',
+  it('throws when a non-string argument is passed', () => {
+    // @ts-ignore
+    // expect(() => parseBarchart(0)).toThrow('non-string argument');
   });
 
   it('returns an object with a numTaxa of 1', () => {

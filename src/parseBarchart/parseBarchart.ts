@@ -1,17 +1,6 @@
 import type Barchart from './types';
-import type { TaxonomyCategory } from '../getTaxonCategory/types';
 
-interface Options {
-  removeCategories: TaxonomyCategory[];
-}
-
-export default function parseBarchart(
-  barchartData: string,
-  options?: Options,
-): Barchart {
-  const removeCategories = options?.removeCategories ?? [];
-  console.log(removeCategories);
-
+export default function parseBarchart(barchartData: string): Barchart {
   const rows = barchartData.split('\n');
 
   const numTaxaRow = rows.find((row) => row.includes('Number of taxa'));
