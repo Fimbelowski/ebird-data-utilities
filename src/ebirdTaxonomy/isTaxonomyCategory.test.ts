@@ -5,16 +5,16 @@ import isTaxonomyCategory from './isTaxonomyCategory';
 describe('isTaxonomyCategory', () => {
   it('throws when passed a non-string value', () => {
     // @ts-ignore
-    expect(() => isTaxonomyCategory(0)).toThrow();
+    expect(() => isTaxonomyCategory(0)).toThrow('Non-string argument');
 
     // @ts-ignore
-    expect(() => isTaxonomyCategory(false)).toThrow();
+    expect(() => isTaxonomyCategory(false)).toThrow('Non-string argument');
 
     // @ts-ignore
-    expect(() => isTaxonomyCategory({})).toThrow();
+    expect(() => isTaxonomyCategory({})).toThrow('Non-string argument');
 
     // @ts-ignore
-    expect(() => isTaxonomyCategory(undefined)).toThrow();
+    expect(() => isTaxonomyCategory(undefined)).toThrow('Non-string argument');
   });
 
   it('returns false when passed an empty string', () => {
