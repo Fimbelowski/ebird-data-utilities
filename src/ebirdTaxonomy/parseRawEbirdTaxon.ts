@@ -5,6 +5,14 @@ const NUM_SAFE_ELEMENTS_AT_START = 9;
 const NUM_SAFE_ELEMENTS_AT_END = 5;
 
 export default function parseRawEbirdTaxon(rawEbirdTaxon: string): EbirdTaxon {
+  if (typeof rawEbirdTaxon !== 'string') {
+    throw new Error(`Non-string argument ${rawEbirdTaxon} received.`);
+  }
+
+  if (rawEbirdTaxon === '') {
+    throw new Error('Empty string received.');
+  }
+
   const columns = rawEbirdTaxon.split(',');
   const [
     scientificName,
@@ -47,13 +55,15 @@ export default function parseRawEbirdTaxon(rawEbirdTaxon: string): EbirdTaxon {
   }
 
   const [
-    familyScientificName,
+    rawFamilyScientificName,
     rawReportAs,
     rawExtinct,
     rawExtinctYear,
     rawFamilyCode,
   ] = columns.slice(columns.length - NUM_SAFE_ELEMENTS_AT_END);
 
+  const familyScientificName =
+    rawFamilyScientificName === '' ? undefined : rawFamilyScientificName;
   const reportAs = rawReportAs === '' ? undefined : rawReportAs;
   const extinct = rawExtinct === 'true';
   const familyCode = rawFamilyCode === '' ? undefined : rawFamilyCode;
