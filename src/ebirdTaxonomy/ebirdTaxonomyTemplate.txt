@@ -1,5 +1,0 @@
-import type { EbirdTaxonomy } from "./types";
-
-const ebirdTaxonomy: EbirdTaxonomy = new Map(${parsedEbirdTaxonomy});
-
-export default ebirdTaxonomy;

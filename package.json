@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "buildTaxonomy": "node ./src/ebirdTaxonomy/buildEbirdTaxonomy.ts && npx prettier ./src/ebirdTaxonomy/ebirdTaxonomy.ts --write",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest"
