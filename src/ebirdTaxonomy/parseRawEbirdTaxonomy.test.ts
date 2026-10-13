@@ -1,9 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'fs';
 
 import parseRawEbirdTaxonomy from './parseRawEbirdTaxonomy';
 
-const RAW_EBIRD_TAXONOMY_PATH = './src/ebirdTaxonomy/rawEbirdTaxonomy.txt';
+import rawEbirdTaxonomy from './rawEbirdTaxonomy.txt?raw';
 
 describe('parseRawEbirdTaxonomy', () => {
   it('throws when passed a non-string argument', () => {
@@ -35,9 +34,6 @@ describe('parseRawEbirdTaxonomy', () => {
   });
 
   it('matches the existing snapshot', () => {
-    const rawEbirdTaxonomy = readFileSync(RAW_EBIRD_TAXONOMY_PATH, {
-      encoding: 'utf-8',
-    });
     const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(rawEbirdTaxonomy);
 
     expect(parsedEbirdTaxonomy).toMatchSnapshot();
