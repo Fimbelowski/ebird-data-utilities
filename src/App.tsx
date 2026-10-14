@@ -1,12 +1,11 @@
 import { useState } from 'react';
 
 import type Barchart from './parseBarchart/types';
-import ebirdTaxonomy from './ebirdTaxonomy/ebirdTaxonomy';
+import buildYearlyRoadmap from './buildYearlyRoadmap/buildYearlyRoadmap';
 import parseBarchart from './parseBarchart/parseBarchart';
 
 function App() {
   const [fileValue, setFileValue] = useState<Barchart>();
-  console.log(ebirdTaxonomy);
 
   return (
     <input
@@ -23,19 +22,9 @@ function App() {
           const { result } = reader;
 
           if (typeof result === 'string') {
-            setFileValue(
-              parseBarchart(result, {
-                removeCategories: [
-                  'domestic',
-                  'form',
-                  'hybrid',
-                  'identifiableSubspecificGroup',
-                  'intergrade',
-                  'slash',
-                  'spuh',
-                ],
-              }),
-            );
+            const parsedBarchart = parseBarchart(result);
+            setFileValue(parsedBarchart);
+            buildYearlyRoadmap(parsedBarchart);
           }
         };
 

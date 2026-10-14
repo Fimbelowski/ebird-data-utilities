@@ -7,12 +7,12 @@ export default function parseRawEbirdTaxonomy(rawEbirdTaxonomy: string) {
   isTypeOrThrow(rawEbirdTaxonomy, 'string');
   isNonEmptyStringOrThrow(rawEbirdTaxonomy);
 
-  const speciesCommonNameToEbirdTaxon: Array<[string, EbirdTaxon]> = [];
+  const speciesCommonNameToEbirdTaxon: Map<string, EbirdTaxon> = new Map();
 
   const rows = rawEbirdTaxonomy.split('\n').slice(1, -1);
   rows.forEach((row) => {
     const parsedTaxon = parseRawEbirdTaxon(row);
-    speciesCommonNameToEbirdTaxon.push([parsedTaxon.commonName, parsedTaxon]);
+    speciesCommonNameToEbirdTaxon.set(parsedTaxon.commonName, parsedTaxon);
   });
 
   return speciesCommonNameToEbirdTaxon;
