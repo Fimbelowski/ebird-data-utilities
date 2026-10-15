@@ -37,8 +37,14 @@ describe('isValidSampleSizesOrThrow', () => {
   it('throws when an array containing non-integer values is passed in', () => {
     expect(() =>
       isValidSampleSizesOrThrow([
-        ...EXAMPLE_VALID_SAMPLE_SIZES.slice(0, -2),
+        ...EXAMPLE_VALID_SAMPLE_SIZES.slice(0, -1),
         1.5,
+      ]),
+    ).toThrow();
+
+    expect(() =>
+      isValidSampleSizesOrThrow([
+        ...EXAMPLE_VALID_SAMPLE_SIZES.slice(0, -1),
         Infinity,
       ]),
     ).toThrow();

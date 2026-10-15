@@ -29,6 +29,14 @@ describe('isValidBarchartOrThrow', () => {
     expect(() =>
       isValidBarchartOrThrow({ ...EXAMPLE_VALID_BARCHART, numTaxa: 1.5 }),
     ).toThrow();
+
+    expect(() =>
+      isValidBarchartOrThrow({ ...EXAMPLE_VALID_BARCHART, numTaxa: NaN }),
+    ).toThrow();
+
+    expect(() =>
+      isValidBarchartOrThrow({ ...EXAMPLE_VALID_BARCHART, numTaxa: Infinity }),
+    ).toThrow();
   });
 
   it('throws when sampleSizes is invalid', () => {

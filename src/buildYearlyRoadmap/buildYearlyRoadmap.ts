@@ -1,5 +1,6 @@
 import cloneBarchart from '../cloneBarchart/cloneBarchart';
 import type Barchart from '../parseBarchart/types';
+import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
 import parseRawEbirdTaxonomy from '../ebirdTaxonomy/parseRawEbirdTaxonomy';
 import rawEbirdTaxonomy from '../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
@@ -12,9 +13,10 @@ export interface Options {
 
 export default function buildYearlyRoadmap(
   barchart: Barchart,
-  options: Options,
+  { minimumFrequencyThreshold, minimumWeeksPerMonthAtThreshold }: Options,
 ): YearlyRoadmap {
-  isNotNanOrThrow(options.minimumFrequencyThreshold);
+  isNotNanOrThrow(minimumFrequencyThreshold);
+  isBoundedNumberOrThrow(minimumFrequencyThreshold, 0, 1);
 
   const modifiedBarchart = cloneBarchart(barchart);
   const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(rawEbirdTaxonomy);
@@ -30,7 +32,7 @@ export default function buildYearlyRoadmap(
     }
   });
 
-  console.log(modifiedBarchart.taxonToFrequencies);
+  // console.log(modifiedBarchart.taxonToFrequencies);
 
   return [[], [], [], [], [], [], [], [], [], [], [], []];
 }

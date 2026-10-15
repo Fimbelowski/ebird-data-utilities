@@ -1,0 +1,3 @@
+const NUM_MONTHS = 12;
+const WEEKS_PER_MONTH = 4;
+export const WEEKS_PER_YEAR = NUM_MONTHS * WEEKS_PER_MONTH;
