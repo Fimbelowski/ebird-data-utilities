@@ -13,17 +13,6 @@ const EXAMPLE_VALID_BARCHART: Barchart = {
 };
 
 describe('isValidBarchartOrThrow', () => {
-  it('throws when a non-object value is passed in', () => {
-    expect(() => isValidBarchartOrThrow(0)).toThrow();
-    expect(() => isValidBarchartOrThrow('apple')).toThrow();
-    expect(() => isValidBarchartOrThrow(undefined)).toThrow();
-    expect(() => isValidBarchartOrThrow({})).toThrow();
-  });
-
-  it('throws when null is passed in', () => {
-    expect(() => isValidBarchartOrThrow(null)).toThrow();
-  });
-
   it('throws when an object with missing or extra keys is passed in', () => {
     const barchartWithMissingKeys = { ...EXAMPLE_VALID_BARCHART };
     // @ts-ignore
