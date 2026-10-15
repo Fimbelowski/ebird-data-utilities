@@ -2,7 +2,6 @@ import cloneBarchart from '../cloneBarchart/cloneBarchart';
 import type Barchart from '../parseBarchart/types';
 import isBarchartOrThrow from '../inputValidators/isBarchartOrThrow/isBarchartOrThrow';
 import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
-import objectHasExactKeysOrThrow from '../inputValidators/objectHasExactKeysOrThrow/objectHasExactKeysOrThrow';
 import parseRawEbirdTaxonomy from '../ebirdTaxonomy/parseRawEbirdTaxonomy';
 import rawEbirdTaxonomy from '../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 import type { YearlyRoadmap } from './types';
@@ -12,17 +11,11 @@ export interface Options {
   minimumWeeksPerMonthAtThreshold: number;
 }
 
-const OPTIONS_KEYS: (keyof Options)[] = [
-  'minimumFrequencyThreshold',
-  'minimumWeeksPerMonthAtThreshold',
-];
-
 export default function buildYearlyRoadmap(
   barchart: Barchart,
   options: Options,
 ): YearlyRoadmap {
   isBarchartOrThrow(barchart);
-  objectHasExactKeysOrThrow(options, OPTIONS_KEYS);
   isNotNanOrThrow(options.minimumFrequencyThreshold);
 
   const modifiedBarchart = cloneBarchart(barchart);
