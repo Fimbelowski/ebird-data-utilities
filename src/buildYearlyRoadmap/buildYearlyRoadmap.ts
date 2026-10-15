@@ -1,7 +1,7 @@
 import cloneBarchart from '../cloneBarchart/cloneBarchart';
 import type Barchart from '../parseBarchart/types';
 import isBarchartOrThrow from '../inputValidators/isBarchartOrThrow/isBarchartOrThrow';
-import isNonNanNumberOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
+import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
 import objectHasExactKeysOrThrow from '../inputValidators/objectHasExactKeysOrThrow/objectHasExactKeysOrThrow';
 import parseRawEbirdTaxonomy from '../ebirdTaxonomy/parseRawEbirdTaxonomy';
 import rawEbirdTaxonomy from '../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
@@ -23,7 +23,7 @@ export default function buildYearlyRoadmap(
 ): YearlyRoadmap {
   isBarchartOrThrow(barchart);
   objectHasExactKeysOrThrow(options, OPTIONS_KEYS);
-  isNonNanNumberOrThrow(options.minimumFrequencyThreshold);
+  isNotNanOrThrow(options.minimumFrequencyThreshold);
 
   const modifiedBarchart = cloneBarchart(barchart);
   const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(rawEbirdTaxonomy);

@@ -1,13 +1,13 @@
-import isNonNanNumberOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
+import isNotNanOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
 
 export default function isBoundedNumberOrThrow(
   value: number,
   lowerBound: number,
   upperBound: number,
 ) {
-  isNonNanNumberOrThrow(value);
-  isNonNanNumberOrThrow(lowerBound);
-  isNonNanNumberOrThrow(upperBound);
+  isNotNanOrThrow(value);
+  isNotNanOrThrow(lowerBound);
+  isNotNanOrThrow(upperBound);
 
   if (lowerBound > upperBound) {
     throw new Error(
