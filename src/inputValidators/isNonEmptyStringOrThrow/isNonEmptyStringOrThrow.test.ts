@@ -9,5 +9,7 @@ describe('isNonEmptyStringOrThrow', () => {
 
   it('should return true when a non-empty string is passed in', () => {
     expect(isNonEmptyStringOrThrow('apple')).toBe(true);
+    expect(isNonEmptyStringOrThrow('abc')).toBe(true);
+    expect(isNonEmptyStringOrThrow('EEEEEEEEEEEEEEEEEEEEEEEEEEEE')).toBe(true);
   });
 });
