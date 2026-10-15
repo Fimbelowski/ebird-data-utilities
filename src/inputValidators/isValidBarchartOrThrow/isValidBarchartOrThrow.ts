@@ -3,6 +3,7 @@ import isBoundedNumberOrThrow from '../isBoundedNumberOrThrow/isBoundedNumberOrT
 import isNotNanOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
 import isSafeIntegerOrThrow from '../isSafeIntegerOrThrow/isSafeIntegerOrThrow';
 import isValidSampleSizesOrThrow from '../isValidSampleSizesOrThrow/isValidSampleSizesOrThrow';
+import isValidTaxonToFrequenciesOrThrow from '../isValidTaxonToFrequenciesOrThrow/isValidTaxonToFrequenciesOrThrow';
 
 export default function isValidBarchartOrThrow({
   numTaxa,
@@ -15,5 +16,7 @@ export default function isValidBarchartOrThrow({
 
   isValidSampleSizesOrThrow(sampleSizes);
 
-  // isValidTaxonToFrequenciesOrThrow
+  isValidTaxonToFrequenciesOrThrow(taxonToFrequencies);
+
+  return true;
 }

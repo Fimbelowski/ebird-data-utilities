@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 
 import type Barchart from '../../parseBarchart/types';
 import { EXAMPLE_VALID_SAMPLE_SIZES } from '../isValidSampleSizesOrThrow/isValidSampleSizesOrThrow.test';
@@ -74,5 +74,11 @@ describe('isValidBarchartOrThrow', () => {
         sampleSizes: [...EXAMPLE_VALID_SAMPLE_SIZES.slice(0, -1), 1.5],
       }),
     ).toThrow();
+  });
+
+  it('throws when taxonToFrequenciesIsInvalid', () => {});
+
+  it('returns true when a valid barchart is passed in', () => {
+    expect(isValidBarchartOrThrow(EXAMPLE_VALID_BARCHART)).toBe(true);
   });
 });
