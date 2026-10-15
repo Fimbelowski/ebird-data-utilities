@@ -1,10 +1,8 @@
 import type { EbirdTaxon } from './types.ts';
-import isNonEmptyStringOrThrow from '../isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
-import isTypeOrThrow from '../isTypeOrThrow/isTypeOrThrow.ts';
+import isNonEmptyStringOrThrow from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
 import parseRawEbirdTaxon from './parseRawEbirdTaxon.ts';
 
 export default function parseRawEbirdTaxonomy(rawEbirdTaxonomy: string) {
-  isTypeOrThrow(rawEbirdTaxonomy, 'string');
   isNonEmptyStringOrThrow(rawEbirdTaxonomy);
 
   const speciesCommonNameToEbirdTaxon: Map<string, EbirdTaxon> = new Map();

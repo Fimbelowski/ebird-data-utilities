@@ -1,8 +1,4 @@
-import isTypeOrThrow from '../isTypeOrThrow/isTypeOrThrow';
-
 export default function isNonEmptyStringOrThrow(value: string) {
-  isTypeOrThrow(value, 'string');
-
   if (value !== '') {
     return true;
   } else {

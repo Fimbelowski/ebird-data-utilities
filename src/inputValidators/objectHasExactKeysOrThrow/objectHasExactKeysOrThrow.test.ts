@@ -9,11 +9,6 @@ const EXAMPLE_OBJECT = {
 };
 
 describe('objectHasExactKeysOrThrow', () => {
-  it('throws if the object argument receives a non-object value', () => {
-    // @ts-ignore
-    expect(() => objectHasExactKeysOrThrow('apple', [])).toThrow();
-  });
-
   it('throws if the object argument receives null', () => {
     // @ts-ignore
     expect(() => objectHasExactKeysOrThrow(null, [])).toThrow();

@@ -1,13 +1,11 @@
 import type { EbirdTaxon, EbirdTaxonBase } from './types';
-import isNonEmptyStringOrThrow from '../isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
+import isNonEmptyStringOrThrow from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
 import isTaxonomyCategory from './isTaxonomyCategory.ts';
-import isTypeOrThrow from '../isTypeOrThrow/isTypeOrThrow.ts';
 
 const NUM_SAFE_ELEMENTS_AT_START = 9;
 const NUM_SAFE_ELEMENTS_AT_END = 5;
 
 export default function parseRawEbirdTaxon(rawEbirdTaxon: string): EbirdTaxon {
-  isTypeOrThrow(rawEbirdTaxon, 'string');
   isNonEmptyStringOrThrow(rawEbirdTaxon);
 
   const columns = rawEbirdTaxon.split(',');

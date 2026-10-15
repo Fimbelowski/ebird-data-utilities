@@ -1,10 +1,10 @@
-import isNonNullObjectOrThrow from '../isNonNullObjectOrThrow/isNonNullObjectOrThrow';
+import isNotNullOrThrow from '../isNotNullOrThrow/isNotNullOrThrow';
 
 export default function objectHasExactKeysOrThrow(
   object: Object,
   keys: string[],
 ) {
-  isNonNullObjectOrThrow(object);
+  isNotNullOrThrow(object);
 
   const objectKeysAsSet = new Set(Object.keys(object));
   const providedKeysAsSet = new Set(keys);

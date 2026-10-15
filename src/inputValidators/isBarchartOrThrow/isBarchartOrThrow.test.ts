@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import type Barchart from '../parseBarchart/types';
+import type Barchart from '../../parseBarchart/types';
 import isBarchartOrThrow from './isBarchartOrThrow';
 
 const EXAMPLE_BARCHART: Barchart = {
