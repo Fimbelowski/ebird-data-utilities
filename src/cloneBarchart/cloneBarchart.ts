@@ -1,9 +1,6 @@
 import type Barchart from '../parseBarchart/types';
-import isBarchartOrThrow from '../inputValidators/isBarchartOrThrow/isBarchartOrThrow';
 
 export default function cloneBarchart(barchart: Barchart): Barchart {
-  isBarchartOrThrow(barchart);
-
   const { numTaxa, sampleSizes } = barchart;
 
   const clonedBarchart: Barchart = {
