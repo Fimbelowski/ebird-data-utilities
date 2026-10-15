@@ -1,9 +1,13 @@
 import type Barchart from '../../parseBarchart/types';
+import isArrayWithExactLengthOrThrow from '../isArrayWithExactLengthOrThrow/isArrayWithExactLengthOrThrow';
 import isBoundedNumberOrThrow from '../isBoundedNumberOrThrow/isBoundedNumberOrThrow';
+import isNonEmptyStringOrThrow from '../isNonEmptyStringOrThrow/isNonEmptyStringOrThrow';
 import isNotNanOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
 import isSafeIntegerOrThrow from '../isSafeIntegerOrThrow/isSafeIntegerOrThrow';
-import isValidSampleSizesOrThrow from '../isValidSampleSizesOrThrow/isValidSampleSizesOrThrow';
-import isValidTaxonToFrequenciesOrThrow from '../isValidTaxonToFrequenciesOrThrow/isValidTaxonToFrequenciesOrThrow';
+import { NUM_WEEKS_PER_YEAR } from '../../constants';
+
+const MIN_SAMPLE_SIZE = 0;
+const MAX_SAMPLE_SIZE = Number.MAX_SAFE_INTEGER;
 
 export default function isValidBarchartOrThrow({
   numTaxa,
@@ -14,9 +18,21 @@ export default function isValidBarchartOrThrow({
   isBoundedNumberOrThrow(numTaxa, 0, Number.MAX_SAFE_INTEGER);
   isSafeIntegerOrThrow(numTaxa);
 
-  isValidSampleSizesOrThrow(sampleSizes);
+  isArrayWithExactLengthOrThrow(sampleSizes, NUM_WEEKS_PER_YEAR);
+  sampleSizes.forEach((sampleSize) => {
+    isBoundedNumberOrThrow(sampleSize, MIN_SAMPLE_SIZE, MAX_SAMPLE_SIZE);
+    isSafeIntegerOrThrow(sampleSize);
+  });
 
-  isValidTaxonToFrequenciesOrThrow(taxonToFrequencies);
+  taxonToFrequencies.forEach((frequencies, taxon) => {
+    isNonEmptyStringOrThrow(taxon);
+    isArrayWithExactLengthOrThrow(frequencies, NUM_WEEKS_PER_YEAR);
+
+    frequencies.forEach((frequency) => {
+      isNotNanOrThrow(frequency);
+      isBoundedNumberOrThrow(frequency, 0, 1);
+    });
+  });
 
   return true;
 }
