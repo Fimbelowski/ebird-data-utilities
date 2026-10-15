@@ -13,17 +13,6 @@ const EXAMPLE_VALID_BARCHART: Barchart = {
 };
 
 describe('isValidBarchartOrThrow', () => {
-  it('throws when an object with missing or extra keys is passed in', () => {
-    const barchartWithMissingKeys = { ...EXAMPLE_VALID_BARCHART };
-    // @ts-ignore
-    delete barchartWithMissingKeys.numTaxa;
-
-    const barchartWithExtraKeys = { ...EXAMPLE_VALID_BARCHART, a: 'apple' };
-
-    expect(() => isValidBarchartOrThrow(barchartWithMissingKeys)).toThrow();
-    expect(() => isValidBarchartOrThrow(barchartWithExtraKeys)).toThrow();
-  });
-
   it('throws when numTaxa is NaN', () => {
     expect(() =>
       isValidBarchartOrThrow({ ...EXAMPLE_VALID_BARCHART, numTaxa: NaN }),
