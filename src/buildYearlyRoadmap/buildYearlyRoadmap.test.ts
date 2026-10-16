@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 
 import buildYearlyRoadmap, { type Options } from './buildYearlyRoadmap';
-import { EXAMPLE_VALID_BARCHART } from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow.test';
+import exampleBarchartData from '../parseBarchart/testData/example.txt?raw';
+import parseBarchart from '../parseBarchart/parseBarchart';
+
+const EXAMPLE_VALID_BARCHART = parseBarchart(exampleBarchartData);
 
 const EXAMPLE_VALID_OPTIONS: Options = {
   minimumFrequencyThreshold: 0.05,
@@ -101,5 +104,25 @@ describe('buildYearlyRoadmap', () => {
         topNMonths: 13,
       }),
     ).toThrow();
+  });
+
+  it('matches snapshot', () => {
+    expect(
+      buildYearlyRoadmap(EXAMPLE_VALID_BARCHART, EXAMPLE_VALID_OPTIONS),
+    ).toMatchSnapshot();
+    expect(
+      buildYearlyRoadmap(EXAMPLE_VALID_BARCHART, {
+        ...EXAMPLE_VALID_OPTIONS,
+        minimumFrequencyThreshold: 0.01,
+        minimumWeeksPerMonthAtThreshold: 1,
+      }),
+    ).toMatchSnapshot();
+    expect(
+      buildYearlyRoadmap(EXAMPLE_VALID_BARCHART, {
+        ...EXAMPLE_VALID_OPTIONS,
+        minimumFrequencyThreshold: 0.1,
+        minimumWeeksPerMonthAtThreshold: 4,
+      }),
+    ).toMatchSnapshot();
   });
 });
