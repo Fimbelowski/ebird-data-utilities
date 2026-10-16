@@ -24,7 +24,11 @@ function App() {
           if (typeof result === 'string') {
             const parsedBarchart = parseBarchart(result);
             setFileValue(parsedBarchart);
-            buildYearlyRoadmap(parsedBarchart);
+            buildYearlyRoadmap(parsedBarchart, {
+              minimumFrequencyThreshold: 0.05,
+              minimumWeeksPerMonthAtThreshold: 3,
+              topNMonths: 2,
+            });
           }
         };
 

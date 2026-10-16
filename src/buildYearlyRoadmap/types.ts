@@ -1,17 +1,22 @@
-type SpeciesToFrequencies = [string, number[]];
+interface MonthlySpeciesData {
+  species: string;
+  frequencies: number[];
+}
+
+type MonthlyBucket = MonthlySpeciesData[];
 
 // One element for each month
 export type YearlyRoadmap = [
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
-  Array<SpeciesToFrequencies>,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
+  MonthlyBucket,
 ];

@@ -43,7 +43,7 @@ const EXAMPLE_VALID_TAXON_TO_FREQUENCIES: Map<string, number[]> = new Map([
   ],
 ]);
 
-const EXAMPLE_VALID_BARCHART: Barchart = {
+export const EXAMPLE_VALID_BARCHART: Barchart = {
   numTaxa: 0,
   sampleSizes: EXAMPLE_VALID_SAMPLE_SIZES,
   taxonToFrequencies: EXAMPLE_VALID_TAXON_TO_FREQUENCIES,

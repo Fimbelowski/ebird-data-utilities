@@ -1,7 +1,10 @@
-import cloneBarchart from '../cloneBarchart/cloneBarchart';
 import type Barchart from '../parseBarchart/types';
+import frequenciesComparator from './frequenciesComparator';
 import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
+import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
+import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
 import parseRawEbirdTaxonomy from '../ebirdTaxonomy/parseRawEbirdTaxonomy';
 import rawEbirdTaxonomy from '../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 import type { YearlyRoadmap } from './types';
@@ -9,30 +12,112 @@ import type { YearlyRoadmap } from './types';
 export interface Options {
   minimumFrequencyThreshold: number;
   minimumWeeksPerMonthAtThreshold: number;
+  topNMonths: number;
+}
+
+interface MonthlyTaxonData {
+  originalMonthIndex: number;
+  frequencies: number[];
 }
 
 export default function buildYearlyRoadmap(
   barchart: Barchart,
-  { minimumFrequencyThreshold, minimumWeeksPerMonthAtThreshold }: Options,
+  {
+    minimumFrequencyThreshold,
+    minimumWeeksPerMonthAtThreshold,
+    topNMonths,
+  }: Options,
 ): YearlyRoadmap {
+  isValidBarchartOrThrow(barchart);
+
   isNotNanOrThrow(minimumFrequencyThreshold);
   isBoundedNumberOrThrow(minimumFrequencyThreshold, 0, 1);
 
-  const modifiedBarchart = cloneBarchart(barchart);
-  const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(rawEbirdTaxonomy);
-  modifiedBarchart.taxonToFrequencies.forEach((value, key) => {
-    const taxon = parsedEbirdTaxonomy.get(key);
+  isNotNanOrThrow(minimumWeeksPerMonthAtThreshold);
+  isSafeIntegerOrThrow(minimumWeeksPerMonthAtThreshold);
+  isBoundedNumberOrThrow(minimumWeeksPerMonthAtThreshold, 1, 4);
 
-    if (taxon === undefined) {
-      throw new Error(`Unrecognized taxon "${key}"`);
+  isNotNanOrThrow(topNMonths);
+  isSafeIntegerOrThrow(topNMonths);
+  isBoundedNumberOrThrow(topNMonths, 1, 12);
+
+  const yearlyRoadmap: YearlyRoadmap = [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+  ];
+
+  const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(rawEbirdTaxonomy);
+
+  barchart.taxonToFrequencies.forEach((frequencies, taxon) => {
+    const ebirdTaxon = parsedEbirdTaxonomy.get(taxon);
+
+    if (ebirdTaxon === undefined) {
+      throw new Error(`Unrecognized taxon ${taxon}.`);
     }
 
-    if (taxon.category !== 'species') {
-      modifiedBarchart.taxonToFrequencies.delete(key);
+    // Only species taxa are valid for a roadmap
+    if (ebirdTaxon.category !== 'species') {
+      return;
+    }
+
+    const monthsMeetingCriteria: MonthlyTaxonData[] = [];
+
+    // For every month in the year, determine if that month meets the criteria for an acceptable target.
+    // If so, add that month to monthsMeetingCriteria, which is sorted based on cumulativeFrequency.
+    for (let i = 0; i < NUM_MONTHS_PER_YEAR; i++) {
+      const left = i * NUM_WEEKS_PER_MONTH;
+      const right = left + NUM_WEEKS_PER_MONTH;
+
+      const currentMonthFrequencies = frequencies.slice(left, right);
+
+      let numWeeksAtOrAboveThreshold = 0;
+
+      currentMonthFrequencies.forEach((frequency) => {
+        if (frequency >= minimumFrequencyThreshold) {
+          numWeeksAtOrAboveThreshold++;
+        }
+      });
+
+      if (numWeeksAtOrAboveThreshold >= minimumWeeksPerMonthAtThreshold) {
+        const currentMonthData: MonthlyTaxonData = {
+          frequencies: currentMonthFrequencies,
+          originalMonthIndex: i,
+        };
+
+        monthsMeetingCriteria.push(currentMonthData);
+      }
+    }
+
+    monthsMeetingCriteria.sort((a, b) =>
+      frequenciesComparator(a.frequencies, b.frequencies),
+    );
+
+    // If there are any months that meet the criteria, add the species and frequencies to the appropriate monthly bucket.
+    if (monthsMeetingCriteria.length > 0) {
+      monthsMeetingCriteria
+        .slice(0, topNMonths)
+        .forEach(({ frequencies, originalMonthIndex }) => {
+          yearlyRoadmap[originalMonthIndex].push({
+            species: taxon,
+            frequencies,
+          });
+        });
     }
   });
 
-  // console.log(modifiedBarchart.taxonToFrequencies);
+  yearlyRoadmap.forEach((month) => {
+    month.sort((a, b) => frequenciesComparator(a.frequencies, b.frequencies));
+  });
 
-  return [[], [], [], [], [], [], [], [], [], [], [], []];
+  return yearlyRoadmap;
 }
