@@ -41,20 +41,10 @@ export default function buildYearlyRoadmap(
   isSafeIntegerOrThrow(topNMonths);
   isBoundedNumberOrThrow(topNMonths, 1, 12);
 
-  const yearlyRoadmap: YearlyRoadmap = [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-  ];
+  const yearlyRoadmap: YearlyRoadmap = {
+    numTotalSpecies: 0,
+    monthlyBreakdown: [[], [], [], [], [], [], [], [], [], [], [], []],
+  };
 
   const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(rawEbirdTaxonomy);
 
@@ -107,7 +97,7 @@ export default function buildYearlyRoadmap(
       monthsMeetingCriteria
         .slice(0, topNMonths)
         .forEach(({ frequencies, originalMonthIndex }) => {
-          yearlyRoadmap[originalMonthIndex].push({
+          yearlyRoadmap.monthlyBreakdown[originalMonthIndex].push({
             species: taxon,
             frequencies,
           });
@@ -115,9 +105,19 @@ export default function buildYearlyRoadmap(
     }
   });
 
-  yearlyRoadmap.forEach((month) => {
+  yearlyRoadmap.monthlyBreakdown.forEach((month) => {
     month.sort((a, b) => frequenciesComparator(a.frequencies, b.frequencies));
   });
+
+  const allSpecies = new Set<string>();
+
+  yearlyRoadmap.monthlyBreakdown.forEach((month) => {
+    month.forEach(({ species }) => {
+      allSpecies.add(species);
+    });
+  });
+
+  yearlyRoadmap.numTotalSpecies = allSpecies.size;
 
   return yearlyRoadmap;
 }

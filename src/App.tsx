@@ -1,41 +1,51 @@
 import { useState } from 'react';
 
-import type Barchart from './parseBarchart/types';
 import buildYearlyRoadmap from './buildYearlyRoadmap/buildYearlyRoadmap';
 import parseBarchart from './parseBarchart/parseBarchart';
+import type { YearlyRoadmap } from './buildYearlyRoadmap/types';
+import YearlyRoadmapTable from './components/YearlyRoadmapTable/YearlyRoadmapTable';
 
 function App() {
-  const [fileValue, setFileValue] = useState<Barchart>();
+  const [yearlyRoadmap, setYearlyRoadmap] = useState<YearlyRoadmap>();
 
   return (
-    <input
-      accept=".txt"
-      onChange={(event) => {
-        const files = event.target.files;
+    <>
+      <input
+        accept=".txt"
+        onChange={(event) => {
+          const files = event.target.files;
 
-        if (files === null) {
-          return;
-        }
-
-        const reader = new FileReader();
-        reader.onload = () => {
-          const { result } = reader;
-
-          if (typeof result === 'string') {
-            const parsedBarchart = parseBarchart(result);
-            setFileValue(parsedBarchart);
-            buildYearlyRoadmap(parsedBarchart, {
-              minimumFrequencyThreshold: 0.05,
-              minimumWeeksPerMonthAtThreshold: 3,
-              topNMonths: 2,
-            });
+          if (files === null) {
+            return;
           }
-        };
 
-        reader.readAsText(files[0]);
-      }}
-      type="file"
-    />
+          const reader = new FileReader();
+          reader.onload = () => {
+            const { result } = reader;
+
+            if (typeof result === 'string') {
+              const parsedBarchart = parseBarchart(result);
+              setYearlyRoadmap(
+                buildYearlyRoadmap(parsedBarchart, {
+                  minimumFrequencyThreshold: 0.05,
+                  minimumWeeksPerMonthAtThreshold: 3,
+                  topNMonths: 2,
+                }),
+              );
+            }
+          };
+
+          reader.readAsText(files[0]);
+        }}
+        type="file"
+      />
+      {yearlyRoadmap !== undefined && (
+        <>
+          <div>Total species: {yearlyRoadmap.numTotalSpecies}</div>
+          <YearlyRoadmapTable yearlyRoadmap={yearlyRoadmap} />
+        </>
+      )}
+    </>
   );
 }
 

@@ -1,22 +1,25 @@
-interface MonthlySpeciesData {
+export interface MonthlySpeciesData {
   species: string;
   frequencies: number[];
 }
 
 type MonthlyBucket = MonthlySpeciesData[];
 
-// One element for each month
-export type YearlyRoadmap = [
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-  MonthlyBucket,
-];
+export interface YearlyRoadmap {
+  numTotalSpecies: number;
+  // One bucket for each month
+  monthlyBreakdown: [
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+  ];
+}
