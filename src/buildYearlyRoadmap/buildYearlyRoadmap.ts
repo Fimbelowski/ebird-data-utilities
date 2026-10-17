@@ -1,12 +1,11 @@
 import type Barchart from '../parseBarchart/types';
+import type { EbirdTaxonomy } from '../ebirdTaxonomy/types';
 import frequenciesComparator from './frequenciesComparator';
 import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
 import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
 import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
-import parseRawEbirdTaxonomy from '../ebirdTaxonomy/parseRawEbirdTaxonomy';
-import rawEbirdTaxonomy from '../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 import type { YearlyRoadmap } from './types';
 
 export interface Options {
@@ -22,6 +21,7 @@ interface MonthlyTaxonData {
 
 export default function buildYearlyRoadmap(
   barchart: Barchart,
+  ebirdTaxonomy: EbirdTaxonomy,
   {
     minimumFrequencyThreshold,
     minimumWeeksPerMonthAtThreshold,
@@ -46,10 +46,8 @@ export default function buildYearlyRoadmap(
     monthlyBreakdown: [[], [], [], [], [], [], [], [], [], [], [], []],
   };
 
-  const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(rawEbirdTaxonomy);
-
   barchart.taxonToFrequencies.forEach((frequencies, taxon) => {
-    const ebirdTaxon = parsedEbirdTaxonomy.get(taxon);
+    const ebirdTaxon = ebirdTaxonomy.get(taxon);
 
     if (ebirdTaxon === undefined) {
       throw new Error(`Unrecognized taxon ${taxon}.`);

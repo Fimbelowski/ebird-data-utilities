@@ -2,10 +2,13 @@ import { useState } from 'react';
 
 import buildYearlyRoadmap from './buildYearlyRoadmap/buildYearlyRoadmap';
 import parseBarchart from './parseBarchart/parseBarchart';
+import { useStore } from './useStore';
 import type { YearlyRoadmap } from './buildYearlyRoadmap/types';
 import YearlyRoadmapTable from './components/YearlyRoadmapTable/YearlyRoadmapTable';
 
 function App() {
+  const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
+
   const [yearlyRoadmap, setYearlyRoadmap] = useState<YearlyRoadmap>();
 
   return (
@@ -26,7 +29,7 @@ function App() {
             if (typeof result === 'string') {
               const parsedBarchart = parseBarchart(result);
               setYearlyRoadmap(
-                buildYearlyRoadmap(parsedBarchart, {
+                buildYearlyRoadmap(parsedBarchart, ebirdTaxonomy, {
                   minimumFrequencyThreshold: 0.05,
                   minimumWeeksPerMonthAtThreshold: 3,
                   topNMonths: 2,
