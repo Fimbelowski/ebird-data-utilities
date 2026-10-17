@@ -1,16 +1,38 @@
 import type { MonthlySpeciesData } from '../../buildYearlyRoadmap/types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
+import { useStore } from '../../useStore';
 
 interface Props {
   monthlySpeciesData?: MonthlySpeciesData;
 }
 
 export default function MonthlySpeciesData({ monthlySpeciesData }: Props) {
-  const frequencies = monthlySpeciesData?.frequencies ?? ['', '', '', ''];
+  const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
+
+  function getSpeciesPageLink(species: string | undefined) {
+    if (species === undefined) {
+      return '';
+    }
+
+    const ebirdSpecies = ebirdTaxonomy.get(species);
+
+    if (ebirdSpecies === undefined) {
+      throw new Error(`Unrecognized species: ${species}`);
+    }
+
+    return `https://ebird.org/species/${ebirdSpecies.speciesCode}/`;
+  }
 
   return (
     <>
-      <td style={{ textWrap: 'nowrap' }}>{monthlySpeciesData?.species}</td>
+      <td style={{ textWrap: 'nowrap' }}>
+        <a
+          href={getSpeciesPageLink(monthlySpeciesData?.species)}
+          target="_blank"
+        >
+          {monthlySpeciesData?.species}
+        </a>
+      </td>
       {Array(NUM_WEEKS_PER_MONTH)
         .fill(null)
         .map((_, weekIndex) => (
