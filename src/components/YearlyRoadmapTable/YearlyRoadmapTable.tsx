@@ -35,8 +35,8 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
       </colgroup>
       <thead>
         <tr>
-          {MONTHS.map((month) => (
-            <th key={month} colSpan={NUM_WEEKS_PER_MONTH + 1}>
+          {MONTHS.map((month, index) => (
+            <th key={`header_row${index}`} colSpan={NUM_WEEKS_PER_MONTH + 1}>
               {month}
             </th>
           ))}
@@ -56,6 +56,7 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
             <tr key={`row_${rowIndex}`}>
               {MONTHS.map((_, monthIndex) => (
                 <MonthlySpeciesData
+                  key={`row_${rowIndex}_month_data_${monthIndex}`}
                   monthlySpeciesData={
                     yearlyRoadmap.monthlyBreakdown[monthIndex][rowIndex]
                   }
