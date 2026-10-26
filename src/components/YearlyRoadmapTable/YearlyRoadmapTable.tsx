@@ -1,6 +1,5 @@
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import { useStore } from '../../useStore';
 import type { YearlyRoadmap } from '../../buildYearlyRoadmap/types';
 
 interface Props {
@@ -14,17 +13,10 @@ for (let i = 0; i < NUM_MONTHS_PER_YEAR; i++) {
 }
 
 export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
-  const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
-
   const numRows = yearlyRoadmap.monthlyBreakdown.reduce(
     (previousMax, currentMonth) => Math.max(previousMax, currentMonth.length),
     0,
   );
-
-  function getSpeciesPageLink(species: string) {
-    console.log(ebirdTaxonomy.get(species));
-    return 'test...';
-  }
 
   function getSubcolumnTitle(subcolumnIndex: number) {
     const remainder = subcolumnIndex % (NUM_WEEKS_PER_MONTH + 1);
@@ -34,7 +26,7 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
 
   return (
     <table>
-      <colgroup>
+      <colgroup span={NUM_MONTHS_PER_YEAR + 1}>
         {Array(NUM_WEEKS_PER_MONTH + 1)
           .fill(null)
           .map((_, colIndex) => (

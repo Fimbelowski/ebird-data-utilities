@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import buildYearlyRoadmap from './buildYearlyRoadmap/buildYearlyRoadmap';
 import parseBarchart from './parseBarchart/parseBarchart';
@@ -7,9 +7,23 @@ import type { YearlyRoadmap } from './buildYearlyRoadmap/types';
 import YearlyRoadmapTable from './components/YearlyRoadmapTable/YearlyRoadmapTable';
 
 function App() {
+  const barchart = useStore((state) => state.barchart);
   const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
+  const updateBarchart = useStore((state) => state.updateBarchart);
 
   const [yearlyRoadmap, setYearlyRoadmap] = useState<YearlyRoadmap>();
+
+  useEffect(() => {
+    if (barchart !== null) {
+      setYearlyRoadmap(
+        buildYearlyRoadmap(barchart, ebirdTaxonomy, {
+          minimumFrequencyThreshold: 0.05,
+          minimumWeeksPerMonthAtThreshold: 2,
+          topNMonths: 2,
+        }),
+      );
+    }
+  }, [barchart]);
 
   return (
     <>
@@ -27,14 +41,7 @@ function App() {
             const { result } = reader;
 
             if (typeof result === 'string') {
-              const parsedBarchart = parseBarchart(result);
-              setYearlyRoadmap(
-                buildYearlyRoadmap(parsedBarchart, ebirdTaxonomy, {
-                  minimumFrequencyThreshold: 0.05,
-                  minimumWeeksPerMonthAtThreshold: 3,
-                  topNMonths: 2,
-                }),
-              );
+              updateBarchart(parseBarchart(result));
             }
           };
 
