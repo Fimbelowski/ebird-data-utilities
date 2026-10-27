@@ -4,6 +4,7 @@ import type Barchart from './parseBarchart/types';
 import type { EbirdTaxonomy } from './ebirdTaxonomy/types';
 import parseRawEbirdTaxonomy from './ebirdTaxonomy/parseRawEbirdTaxonomy';
 import rawEbirdTaxonomy from './ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
+import type { YearlyRoadmap } from './buildYearlyRoadmap/types';
 
 interface StoreState {
   barchart: Barchart | null;
@@ -22,6 +23,8 @@ interface StoreState {
   ) => void;
   updateRawBarchart: (newRawBarchart: string) => void;
   updateTopNMonths: (newTopNMonths: number) => void;
+  updateYearlyRoadmap: (newYearlyRoadmap: YearlyRoadmap) => void;
+  yearlyRoadmap: YearlyRoadmap | null;
 }
 
 export const useStore = create<StoreState>((set) => ({
@@ -43,4 +46,7 @@ export const useStore = create<StoreState>((set) => ({
     set(() => ({ rawBarchart: newRawBarchart })),
   updateTopNMonths: (newTopNMonths) =>
     set(() => ({ topNMonths: newTopNMonths })),
+  updateYearlyRoadmap: (newYearlyRoadmap) =>
+    set(() => ({ yearlyRoadmap: newYearlyRoadmap })),
+  yearlyRoadmap: null,
 }));
