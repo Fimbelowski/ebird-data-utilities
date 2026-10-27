@@ -9,12 +9,38 @@ interface StoreState {
   barchart: Barchart | null;
   deleteBarchart: () => void;
   ebirdTaxonomy: EbirdTaxonomy;
+  minimumFrequencyThreshold: number;
+  minimumWeeksAtOrAboveThreshold: number;
+  rawBarchart: string | null;
+  topNMonths: number;
   updateBarchart: (newBarchart: Barchart) => void;
+  updateMinimumFrequencyThreshold: (
+    newMinimumFrequencyThreshold: number,
+  ) => void;
+  updateMinimumWeeksAtOrAboveThreshold: (
+    newMinimumWeeksAtOrAboveThresold: number,
+  ) => void;
+  updateRawBarchart: (newRawBarchart: string) => void;
+  updateTopNMonths: (newTopNMonths: number) => void;
 }
 
 export const useStore = create<StoreState>((set) => ({
   barchart: null,
   deleteBarchart: () => set(() => ({ barchart: null })),
   ebirdTaxonomy: parseRawEbirdTaxonomy(rawEbirdTaxonomy),
+  minimumFrequencyThreshold: 5,
+  minimumWeeksAtOrAboveThreshold: 3,
+  rawBarchart: null,
+  topNMonths: 2,
   updateBarchart: (newBarchart) => set(() => ({ barchart: newBarchart })),
+  updateMinimumFrequencyThreshold: (newMinimumFrequencyThreshold) =>
+    set(() => ({ minimumFrequencyThreshold: newMinimumFrequencyThreshold })),
+  updateMinimumWeeksAtOrAboveThreshold: (newMinimumWeeksAtOrAboveThreshold) =>
+    set(() => ({
+      minimumWeeksAtOrAboveThreshold: newMinimumWeeksAtOrAboveThreshold,
+    })),
+  updateRawBarchart: (newRawBarchart) =>
+    set(() => ({ rawBarchart: newRawBarchart })),
+  updateTopNMonths: (newTopNMonths) =>
+    set(() => ({ topNMonths: newTopNMonths })),
 }));
