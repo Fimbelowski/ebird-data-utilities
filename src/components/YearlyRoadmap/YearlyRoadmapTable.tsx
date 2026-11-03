@@ -21,9 +21,13 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
   );
 
   function getSubcolumnTitle(subcolumnIndex: number) {
-    const remainder = subcolumnIndex % (NUM_WEEKS_PER_MONTH + 1);
+    const remainder = subcolumnIndex % COL_SPAN;
 
-    return remainder === 0 ? undefined : `W${remainder}`;
+    if (remainder === 0 || remainder === 1) {
+      return undefined;
+    }
+
+    return `W${remainder - 1}`;
   }
 
   return (
