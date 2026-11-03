@@ -9,6 +9,7 @@ import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
 import type { YearlyRoadmap } from './types';
 
 export interface Options {
+  excludedSpecies: Set<string>;
   minimumFrequencyThreshold: number;
   minimumWeeksPerMonthAtThreshold: number;
   topNMonths: number;
@@ -23,6 +24,7 @@ export default function buildYearlyRoadmap(
   barchart: Barchart,
   ebirdTaxonomy: EbirdTaxonomy,
   {
+    excludedSpecies,
     minimumFrequencyThreshold,
     minimumWeeksPerMonthAtThreshold,
     topNMonths,
@@ -55,6 +57,11 @@ export default function buildYearlyRoadmap(
 
     // Only species taxa are valid for a roadmap
     if (ebirdTaxon.category !== 'species') {
+      return;
+    }
+
+    // Ignore excluded species
+    if (excludedSpecies.has(ebirdTaxon.commonName)) {
       return;
     }
 

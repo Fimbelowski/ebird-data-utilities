@@ -2,6 +2,8 @@ import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import type { YearlyRoadmap } from '../../buildYearlyRoadmap/types';
 
+const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
+
 interface Props {
   yearlyRoadmap: YearlyRoadmap;
 }
@@ -26,11 +28,11 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
 
   return (
     <table>
-      <colgroup span={NUM_MONTHS_PER_YEAR + 1}>
+      <colgroup span={NUM_MONTHS_PER_YEAR}>
         {Array(NUM_WEEKS_PER_MONTH + 1)
           .fill(null)
           .map((_, colIndex) => (
-            <col key={`col_${colIndex}`} span={NUM_WEEKS_PER_MONTH + 1} />
+            <col key={`col_${colIndex}`} span={COL_SPAN} />
           ))}
       </colgroup>
       <thead>

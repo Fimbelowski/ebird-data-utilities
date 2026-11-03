@@ -303,7 +303,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.5865154,
           0.6258755,
           0.6438941,
-          0.7052813,
+          0.7053204,
         ],
         "species": "Red-winged Blackbird",
       },
@@ -312,7 +312,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.5710233,
           0.5939689,
           0.6345004,
-          0.6649416,
+          0.6649861,
         ],
         "species": "Northern Cardinal",
       },
@@ -321,7 +321,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.5889156,
           0.5931907,
           0.5779249,
-          0.5766985,
+          0.576622,
         ],
         "species": "Song Sparrow",
       },
@@ -330,7 +330,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.5795331,
           0.5842412,
           0.5627669,
-          0.5724522,
+          0.572509,
         ],
         "species": "Canada Goose",
       },
@@ -339,7 +339,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.4863626,
           0.518677,
           0.529889,
-          0.5522824,
+          0.5522091,
         ],
         "species": "European Starling",
       },
@@ -348,7 +348,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.4165394,
           0.4715953,
           0.4395816,
-          0.4096338,
+          0.4095794,
         ],
         "species": "Ring-billed Gull",
       },
@@ -357,7 +357,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.3982108,
           0.3929961,
           0.3943211,
-          0.415207,
+          0.4151519,
         ],
         "species": "Mallard",
       },
@@ -366,7 +366,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.2267074,
           0.3690661,
           0.4225021,
-          0.4276805,
+          0.4277564,
         ],
         "species": "Northern Flicker",
       },
@@ -375,7 +375,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.3216234,
           0.288716,
           0.2717763,
-          0.2929936,
+          0.2929548,
         ],
         "species": "Turkey Vulture",
       },
@@ -384,7 +384,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1841588,
           0.2747082,
           0.3104184,
-          0.3565552,
+          0.3565079,
         ],
         "species": "Brown-headed Cowbird",
       },
@@ -393,7 +393,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1725944,
           0.2250973,
           0.2055935,
-          0.1759554,
+          0.1759321,
         ],
         "species": "Double-crested Cormorant",
       },
@@ -402,7 +402,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1913594,
           0.2177043,
           0.1863792,
-          0.1738323,
+          0.1738092,
         ],
         "species": "Eastern Phoebe",
       },
@@ -411,7 +411,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0122191,
           0.0941634,
           0.2559778,
-          0.3642516,
+          0.3642033,
         ],
         "species": "Ruby-crowned Kinglet",
       },
@@ -420,7 +420,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1828497,
           0.1669261,
           0.1912895,
-          0.1837845,
+          0.1837601,
         ],
         "species": "Red-tailed Hawk",
       },
@@ -429,7 +429,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1998691,
           0.2274319,
           0.1686593,
-          0.0960722,
+          0.0960594,
         ],
         "species": "Golden-crowned Kinglet",
       },
@@ -438,7 +438,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.2120882,
           0.2007782,
           0.1601196,
-          0.081741,
+          0.0817301,
         ],
         "species": "Bufflehead",
       },
@@ -447,7 +447,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1285184,
           0.1785992,
           0.1564902,
-          0.1244692,
+          0.1244527,
         ],
         "species": "Brown Creeper",
       },
@@ -456,7 +456,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.153393,
           0.1733463,
           0.1176345,
-          0.0660828,
+          0.066074,
         ],
         "species": "Red-breasted Merganser",
       },
@@ -465,7 +465,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1289548,
           0.1297665,
           0.1161401,
-          0.1244692,
+          0.1244527,
         ],
         "species": "Wood Duck",
       },
@@ -474,7 +474,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.110408,
           0.12607,
           0.1276687,
-          0.1224788,
+          0.1224625,
         ],
         "species": "Osprey",
       },
@@ -483,7 +483,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1455379,
           0.1223735,
           0.0954313,
-          0.0530786,
+          0.0530715,
         ],
         "species": "Ring-necked Duck",
       },
@@ -492,7 +492,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.1162994,
           0.1070039,
           0.1073868,
-          0.0663482,
+          0.0663394,
         ],
         "species": "Pied-billed Grebe",
       },
@@ -501,7 +501,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0687323,
           0.1293774,
           0.1240393,
-          0.0691348,
+          0.0691256,
         ],
         "species": "Yellow-bellied Sapsucker",
       },
@@ -510,7 +510,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0150556,
           0.0678988,
           0.1101623,
-          0.1502123,
+          0.1501924,
         ],
         "species": "Hermit Thrush",
       },
@@ -519,7 +519,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0292385,
           0.0669261,
           0.1058924,
-          0.1126592,
+          0.1126443,
         ],
         "species": "Eastern Towhee",
       },
@@ -528,7 +528,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0528038,
           0.0945525,
           0.0977797,
-          0.0574575,
+          0.0574499,
         ],
         "species": "Common Loon",
       },
@@ -537,7 +537,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0669867,
           0.0653696,
           0.0755764,
-          0.0744427,
+          0.0744328,
         ],
         "species": "Cooper's Hawk",
       },
@@ -546,7 +546,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0809513,
           0.0688716,
           0.0691716,
-          0.0538747,
+          0.0538676,
         ],
         "species": "Gadwall",
       },
@@ -555,7 +555,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0250927,
           0.0663424,
           0.0839026,
-          0.0869161,
+          0.0869046,
         ],
         "species": "Field Sparrow",
       },
@@ -564,7 +564,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.071787,
           0.0787938,
           0.0572161,
-          0.0273355,
+          0.0273318,
         ],
         "species": "Horned Grebe",
       },
@@ -573,7 +573,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0667685,
           0.0548638,
           0.0574295,
-          0.0558652,
+          0.0558578,
         ],
         "species": "Bald Eagle",
       },
@@ -582,7 +582,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0538948,
           0.0566148,
           0.0557216,
-          0.0627654,
+          0.0627571,
         ],
         "species": "Pileated Woodpecker",
       },
@@ -591,7 +591,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0290203,
           0.0509728,
           0.0700256,
-          0.0694002,
+          0.069391,
         ],
         "species": "Purple Finch",
       },
@@ -599,477 +599,477 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
     [
       {
         "frequencies": [
-          0.7834438,
+          0.7834731,
           0.7978391,
-          0.7904826,
+          0.790553,
           0.7584899,
         ],
         "species": "American Robin",
       },
       {
         "frequencies": [
-          0.7006628,
+          0.7007033,
           0.7020307,
-          0.6951404,
+          0.6952429,
           0.6668315,
         ],
         "species": "Red-winged Blackbird",
       },
       {
         "frequencies": [
-          0.6687407,
+          0.6687855,
           0.6521739,
-          0.6462082,
+          0.6463271,
           0.5975931,
         ],
         "species": "Northern Cardinal",
       },
       {
         "frequencies": [
-          0.5898823,
+          0.5899378,
           0.5938558,
-          0.5994619,
+          0.5995966,
           0.5703924,
         ],
         "species": "Song Sparrow",
       },
       {
         "frequencies": [
-          0.5457866,
+          0.5457127,
           0.5468628,
-          0.5611233,
+          0.5609346,
           0.5395648,
         ],
         "species": "European Starling",
       },
       {
         "frequencies": [
-          0.5057487,
+          0.5056803,
           0.5364488,
-          0.5390953,
+          0.5390822,
           0.4840092,
         ],
         "species": "Common Grackle",
       },
       {
         "frequencies": [
-          0.4377113,
+          0.4376522,
           0.5204374,
-          0.5448125,
+          0.5449655,
           0.4673591,
         ],
         "species": "Northern Yellow Warbler",
       },
       {
         "frequencies": [
-          0.3418098,
+          0.3417636,
           0.5016923,
-          0.581806,
+          0.5819465,
           0.5379163,
         ],
         "species": "Gray Catbird",
       },
       {
         "frequencies": [
-          0.3564182,
+          0.35637,
           0.5481645,
-          0.5633092,
+          0.563456,
           0.4366963,
         ],
         "species": "Baltimore Oriole",
       },
       {
         "frequencies": [
-          0.3965914,
+          0.3965377,
           0.4047123,
-          0.4072642,
+          0.4072953,
           0.3710847,
         ],
         "species": "Red-bellied Woodpecker",
       },
       {
         "frequencies": [
-          0.4375761,
+          0.4376522,
           0.3898724,
-          0.3527829,
+          0.3526643,
           0.3008572,
         ],
         "species": "Chipping Sparrow",
       },
       {
         "frequencies": [
-          0.3666982,
+          0.3666486,
           0.3392346,
-          0.3364722,
+          0.3363591,
           0.2980547,
         ],
         "species": "Brown-headed Cowbird",
       },
       {
         "frequencies": [
-          0.2671446,
+          0.2671085,
           0.3158032,
-          0.3317639,
+          0.3318205,
           0.3151995,
         ],
         "species": "Northern House Wren",
       },
       {
         "frequencies": [
-          0.2860814,
+          0.2860427,
           0.261911,
-          0.2868673,
+          0.286939,
           0.2537092,
         ],
         "species": "Tree Swallow",
       },
       {
         "frequencies": [
-          0.1863925,
+          0.1863673,
           0.2728456,
-          0.3211703,
+          0.3212305,
           0.2701945,
         ],
         "species": "Eastern Warbling Vireo",
       },
       {
         "frequencies": [
-          0.2909509,
+          0.2909115,
           0.2770112,
-          0.2666891,
+          0.2665994,
           0.202275,
         ],
         "species": "Turkey Vulture",
       },
       {
         "frequencies": [
-          0.3734614,
+          0.3734109,
           0.3353293,
-          0.2017824,
+          0.2018827,
           0.0351137,
         ],
         "species": "Yellow-rumped Warbler",
       },
       {
         "frequencies": [
-          0.0976599,
+          0.0976467,
           0.2137464,
-          0.2813183,
+          0.2815599,
           0.2588197,
         ],
         "species": "Common Yellowthroat",
       },
       {
         "frequencies": [
-          0.4240498,
+          0.4239924,
           0.294064,
-          0.1052632,
+          0.1053959,
           0.0138477,
         ],
         "species": "White-throated Sparrow",
       },
       {
         "frequencies": [
-          0.1821994,
+          0.1821747,
           0.2715439,
-          0.2239785,
+          0.2239032,
           0.1333663,
         ],
         "species": "Rose-breasted Grosbeak",
       },
       {
         "frequencies": [
-          0.0722305,
+          0.0722207,
           0.1468368,
-          0.2436523,
+          0.2437384,
           0.2514013,
         ],
         "species": "Great Crested Flycatcher",
       },
       {
         "frequencies": [
-          0.05397,
+          0.0539627,
           0.1690966,
-          0.2594586,
+          0.2597075,
           0.1773821,
         ],
         "species": "American Redstart",
       },
       {
         "frequencies": [
-          0.0181253,
+          0.0181228,
           0.0971101,
-          0.233395,
+          0.2336527,
           0.2889878,
         ],
         "species": "Red-eyed Vireo",
       },
       {
         "frequencies": [
-          0.2963614,
+          0.2964566,
           0.2212965,
-          0.0911384,
+          0.0912758,
           0.0028025,
         ],
         "species": "Palm Warbler",
       },
       {
         "frequencies": [
-          0.1558231,
+          0.155802,
           0.1569904,
-          0.1531865,
+          0.153135,
           0.1264425,
         ],
         "species": "Eastern Phoebe",
       },
       {
         "frequencies": [
-          0.1037468,
+          0.1037328,
           0.1461859,
-          0.165966,
+          0.1660783,
           0.1434224,
         ],
         "species": "Chimney Swift",
       },
       {
         "frequencies": [
-          0.1973488,
+          0.1973222,
           0.2047644,
-          0.0904658,
+          0.0904354,
           0.0065941,
         ],
         "species": "White-crowned Sparrow",
       },
       {
         "frequencies": [
-          0.0470716,
+          0.0470652,
           0.1644103,
-          0.2111989,
+          0.211296,
           0.0713815,
         ],
         "species": "Magnolia Warbler",
       },
       {
         "frequencies": [
-          0.111051,
+          0.111036,
           0.1275709,
-          0.137212,
+          0.1371659,
           0.1086383,
         ],
         "species": "Spotted Sandpiper",
       },
       {
         "frequencies": [
-          0.1209252,
+          0.1209088,
           0.1191096,
-          0.1309904,
+          0.1309464,
           0.1091329,
         ],
         "species": "Northern Rough-winged Swallow",
       },
       {
         "frequencies": [
-          0.0543758,
+          0.0543684,
           0.172351,
-          0.1871532,
+          0.1870903,
           0.0661062,
         ],
         "species": "Chestnut-sided Warbler",
       },
       {
         "frequencies": [
-          0.1555525,
+          0.1555315,
           0.1667534,
-          0.1175383,
+          0.1174987,
           0.0398945,
         ],
         "species": "Black-throated Green Warbler",
       },
       {
         "frequencies": [
-          0.1850399,
+          0.1850149,
           0.1868003,
-          0.0919791,
+          0.0919482,
           0.0097263,
         ],
         "species": "Nashville Warbler",
       },
       {
         "frequencies": [
-          0.1853104,
+          0.1854206,
           0.1772976,
-          0.0956785,
+          0.0956463,
           0.0117046,
         ],
         "species": "Black-and-white Warbler",
       },
       {
         "frequencies": [
-          0.0784526,
+          0.078442,
           0.1123405,
-          0.1301497,
+          0.1301059,
           0.1121002,
         ],
         "species": "Wood Thrush",
       },
       {
         "frequencies": [
-          0.1289057,
+          0.1288883,
           0.1101276,
-          0.1055995,
+          0.1057321,
           0.0870425,
         ],
         "species": "Swamp Sparrow",
       },
       {
         "frequencies": [
-          0.1113215,
+          0.1113065,
           0.1650612,
-          0.1257777,
+          0.1257354,
           0.0140125,
         ],
         "species": "Black-throated Blue Warbler",
       },
       {
         "frequencies": [
-          0.0684431,
+          0.0684339,
           0.1359021,
-          0.1331764,
+          0.1331316,
           0.0502803,
         ],
         "species": "Blackburnian Warbler",
       },
       {
         "frequencies": [
-          0.0837279,
+          0.0837165,
           0.08956,
-          0.1024046,
+          0.1023701,
           0.1104517,
         ],
         "species": "Eastern Bluebird",
       },
       {
         "frequencies": [
-          0.0620858,
+          0.0620774,
           0.1163759,
-          0.1323356,
+          0.1324592,
           0.053907,
         ],
         "species": "Least Flycatcher",
       },
       {
         "frequencies": [
-          0.0934668,
+          0.0934542,
           0.1387659,
-          0.1156886,
+          0.1158178,
           0.0145071,
         ],
         "species": "Northern Parula",
       },
       {
         "frequencies": [
-          0.0927905,
+          0.0927779,
           0.0839625,
-          0.0908021,
+          0.0907716,
           0.0873722,
         ],
         "species": "Common Tern",
       },
       {
         "frequencies": [
-          0.0198837,
+          0.019881,
           0.0792762,
-          0.1723558,
+          0.172466,
           0.0736894,
         ],
         "species": "Tennessee Warbler",
       },
       {
         "frequencies": [
-          0.1145678,
+          0.1145523,
           0.0768029,
-          0.0682697,
+          0.0684149,
           0.0644576,
         ],
         "species": "Brown Thrasher",
       },
       {
         "frequencies": [
-          0.0674963,
+          0.0674872,
           0.103749,
-          0.080713,
+          0.0806858,
           0.041543,
         ],
         "species": "Ovenbird",
       },
       {
         "frequencies": [
-          0.0045989,
+          0.0045983,
           0.0781047,
-          0.1535228,
+          0.1534712,
           0.05061,
         ],
         "species": "Bay-breasted Warbler",
       },
       {
         "frequencies": [
-          0.1005005,
+          0.1004869,
           0.0670398,
-          0.0556583,
+          0.0558077,
           0.0548961,
         ],
         "species": "Eastern Towhee",
       },
       {
         "frequencies": [
-          0.0234005,
+          0.0233973,
           0.0850039,
-          0.1035816,
+          0.1037149,
           0.0656116,
         ],
         "species": "Scarlet Tanager",
       },
       {
         "frequencies": [
-          0.1061815,
+          0.1061672,
           0.0928144,
-          0.0581806,
+          0.058161,
           0.019123,
         ],
         "species": "Blue-headed Vireo",
       },
       {
         "frequencies": [
-          0.0906263,
+          0.090614,
           0.0738089,
-          0.0681016,
+          0.0680787,
           0.041543,
         ],
         "species": "Blue-gray Gnatcatcher",
       },
       {
         "frequencies": [
-          0.0666847,
+          0.0666757,
           0.114163,
-          0.0820582,
+          0.0820306,
           0.0093966,
         ],
         "species": "Cape May Warbler",
       },
       {
         "frequencies": [
-          0.0123089,
+          0.0123073,
           0.0605311,
-          0.1148478,
+          0.1148092,
           0.0580284,
         ],
         "species": "Swainson's Thrush",
       },
       {
         "frequencies": [
-          0.0515352,
+          0.0515283,
           0.0527206,
-          0.0637296,
+          0.0638763,
           0.0598417,
         ],
         "species": "Pileated Woodpecker",
@@ -1308,7 +1308,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0542769,
           0.0514684,
         ],
-        "species": "Marsh Wren",
+        "species": "Eastern Marsh Wren",
       },
     ],
     [
@@ -1445,14 +1445,14 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
           0.0636088,
           0.0598836,
         ],
-        "species": "Marsh Wren",
+        "species": "Eastern Marsh Wren",
       },
     ],
     [
       {
         "frequencies": [
           0.7200489,
-          0.7025932,
+          0.702834,
           0.6905921,
           0.6314969,
         ],
@@ -1461,7 +1461,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.4816626,
-          0.4562399,
+          0.4566802,
           0.4797242,
           0.4332121,
         ],
@@ -1470,7 +1470,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.3378158,
-          0.3375203,
+          0.3376518,
           0.3150852,
           0.2136175,
         ],
@@ -1479,7 +1479,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.2396088,
-          0.2585089,
+          0.2582996,
           0.2420925,
           0.2814449,
         ],
@@ -1488,7 +1488,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1801141,
-          0.1746353,
+          0.1744939,
           0.2137064,
           0.222973,
         ],
@@ -1497,7 +1497,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1691117,
-          0.1794976,
+          0.1797571,
           0.18897,
           0.2066008,
         ],
@@ -1506,7 +1506,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1829666,
-          0.1859806,
+          0.18583,
           0.1540957,
           0.1580042,
         ],
@@ -1515,7 +1515,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1381418,
-          0.1730146,
+          0.1728745,
           0.1618005,
           0.1834719,
         ],
@@ -1524,7 +1524,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1577017,
-          0.1628849,
+          0.162753,
           0.1731549,
           0.162422,
         ],
@@ -1533,7 +1533,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1560717,
-          0.1636953,
+          0.1635628,
           0.1670722,
           0.16658,
         ],
@@ -1542,7 +1542,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1202119,
-          0.143436,
+          0.1437247,
           0.1277372,
           0.14579,
         ],
@@ -1551,7 +1551,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1528117,
-          0.1426256,
+          0.1425101,
           0.1289538,
           0.1070686,
         ],
@@ -1560,7 +1560,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1173594,
-          0.1426256,
+          0.142915,
           0.1301703,
           0.137474,
         ],
@@ -1569,7 +1569,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.1067645,
-          0.1175041,
+          0.1178138,
           0.1127332,
           0.1114865,
         ],
@@ -1578,7 +1578,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.0623472,
-          0.0749595,
+          0.0748988,
           0.0567721,
           0.0540541,
         ],
@@ -1587,7 +1587,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       {
         "frequencies": [
           0.0537897,
-          0.0745543,
+          0.0744939,
           0.0665045,
           0.0504158,
         ],
@@ -1597,226 +1597,235 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
     [
       {
         "frequencies": [
-          0.506999,
+          0.5071672,
           0.5605031,
           0.6738274,
-          0.625183,
+          0.6252194,
         ],
         "species": "Blue Jay",
       },
       {
         "frequencies": [
-          0.528508,
+          0.5283276,
           0.5387492,
           0.5760831,
-          0.5745242,
+          0.5743125,
         ],
         "species": "Black-capped Chickadee",
       },
       {
         "frequencies": [
-          0.4175487,
+          0.4177474,
           0.4517335,
           0.4833512,
-          0.4740849,
+          0.4742539,
         ],
         "species": "Downy Woodpecker",
       },
       {
         "frequencies": [
-          0.2932742,
+          0.2935154,
           0.3419443,
           0.3920516,
-          0.3434846,
+          0.3434757,
         ],
         "species": "Northern Flicker",
       },
       {
         "frequencies": [
-          0.3014681,
+          0.3017065,
           0.3334466,
           0.3501611,
-          0.349634,
+          0.3493271,
         ],
         "species": "White-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.3086378,
+          0.3085324,
           0.2712441,
           0.2517007,
-          0.2418741,
+          0.2419544,
         ],
         "species": "Great Blue Heron",
       },
       {
         "frequencies": [
-          0.2424036,
+          0.2423208,
           0.2239973,
           0.1772288,
-          0.1756955,
+          0.1755413,
         ],
         "species": "Double-crested Cormorant",
       },
       {
         "frequencies": [
-          0.1905087,
+          0.1904437,
           0.2005438,
           0.2126745,
-          0.1481698,
+          0.1483324,
         ],
         "species": "Belted Kingfisher",
       },
       {
         "frequencies": [
-          0.1686582,
+          0.1686007,
           0.1434398,
           0.1489438,
-          0.149634,
+          0.1497952,
         ],
         "species": "Rock Pigeon",
       },
       {
         "frequencies": [
-          0.1171048,
+          0.1170648,
           0.1675731,
           0.1460795,
-          0.1224012,
+          0.1225863,
         ],
         "species": "Magnolia Warbler",
       },
       {
         "frequencies": [
-          0.136224,
+          0.1361775,
           0.171312,
           0.1299678,
-          0.077306,
+          0.0772382,
         ],
         "species": "American Redstart",
       },
       {
         "frequencies": [
-          0.1259816,
+          0.1259386,
           0.1335826,
           0.1271035,
-          0.1118594,
+          0.1123464,
         ],
         "species": "Wood Duck",
       },
       {
         "frequencies": [
-          0.0740867,
+          0.0740614,
           0.1148878,
           0.1235231,
-          0.1174231,
+          0.1173201,
         ],
         "species": "Nashville Warbler",
       },
       {
         "frequencies": [
-          0.0826221,
+          0.0825939,
           0.1332427,
           0.1260294,
-          0.0752562,
+          0.0754827,
         ],
         "species": "Bay-breasted Warbler",
       },
       {
         "frequencies": [
-          0.0928645,
+          0.0928328,
           0.1016315,
           0.1145721,
-          0.1048316,
+          0.1053248,
         ],
         "species": "Carolina Wren",
       },
       {
         "frequencies": [
-          0.0378969,
+          0.037884,
           0.1074099,
           0.1467956,
-          0.1171303,
+          0.1170275,
         ],
         "species": "Swainson's Thrush",
       },
       {
         "frequencies": [
-          0.1338341,
+          0.1337884,
           0.1138681,
           0.0891515,
-          0.0477306,
+          0.0476887,
         ],
         "species": "Green Heron",
       },
       {
         "frequencies": [
-          0.0450666,
+          0.0450512,
           0.0917743,
           0.112782,
-          0.1270864,
+          0.1272674,
         ],
         "species": "Black-throated Green Warbler",
       },
       {
         "frequencies": [
-          0.0529191,
+          0.052901,
           0.1026513,
           0.1059792,
-          0.082284,
+          0.0822118,
         ],
         "species": "Blackpoll Warbler",
       },
       {
         "frequencies": [
-          0.0546262,
+          0.0546075,
           0.0958532,
           0.094522,
-          0.0866764,
+          0.0868929,
         ],
         "species": "Tennessee Warbler",
       },
       {
         "frequencies": [
-          0.0829635,
-          0.0948334,
-          0.0798425,
-          0.0483163,
-        ],
-        "species": "Cape May Warbler",
-      },
-      {
-        "frequencies": [
-          0.0392625,
+          0.0392491,
           0.0832767,
           0.0966702,
-          0.0866764,
+          0.0871855,
         ],
         "species": "Northern Parula",
       },
       {
         "frequencies": [
-          0.0191192,
+          0.0829352,
+          0.0948334,
+          0.0798425,
+          0.0485664,
+        ],
+        "species": "Cape May Warbler",
+      },
+      {
+        "frequencies": [
+          0.0508532,
+          0.0645819,
+          0.0630147,
+          0.0708016,
+        ],
+        "species": "Cooper's Hawk",
+      },
+      {
+        "frequencies": [
+          0.0191126,
           0.0506458,
           0.0762621,
-          0.0828697,
+          0.082797,
         ],
         "species": "Palm Warbler",
       },
       {
         "frequencies": [
-          0.0536019,
+          0.0535836,
           0.0717199,
           0.0612245,
-          0.0257687,
+          0.0260386,
         ],
         "species": "Chestnut-sided Warbler",
       },
       {
         "frequencies": [
-          0.0303858,
+          0.0303754,
           0.0513256,
           0.0540637,
-          0.0562225,
+          0.0561732,
         ],
         "species": "Black-throated Blue Warbler",
       },
@@ -1824,180 +1833,171 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
     [
       {
         "frequencies": [
-          0.6097917,
-          0.577288,
-          0.5361328,
-          0.5274422,
+          0.608664,
+          0.5769347,
+          0.5324895,
+          0.5332742,
         ],
         "species": "Blue Jay",
       },
       {
         "frequencies": [
-          0.5696018,
-          0.5482094,
-          0.5317383,
-          0.553331,
+          0.5693484,
+          0.5468892,
+          0.5240506,
+          0.5560485,
         ],
         "species": "Black-capped Chickadee",
       },
       {
         "frequencies": [
-          0.4621849,
-          0.4713805,
-          0.4902344,
-          0.4929237,
+          0.4615945,
+          0.4710167,
+          0.478903,
+          0.4776693,
         ],
         "species": "American Crow",
       },
       {
         "frequencies": [
-          0.38692,
-          0.3872054,
-          0.3574219,
-          0.3624439,
+          0.3869676,
+          0.3869499,
+          0.356962,
+          0.3670512,
         ],
         "species": "Red-bellied Woodpecker",
       },
       {
         "frequencies": [
-          0.3741323,
-          0.3847567,
-          0.34375,
-          0.2954781,
+          0.3745905,
+          0.385736,
+          0.3565401,
+          0.2937001,
         ],
         "species": "White-throated Sparrow",
       },
       {
         "frequencies": [
-          0.3237121,
-          0.3235384,
-          0.3032227,
-          0.3610632,
+          0.3243538,
+          0.3229135,
+          0.2983122,
+          0.3549246,
         ],
         "species": "White-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.2374863,
-          0.2739516,
-          0.269043,
-          0.2606144,
-        ],
-        "species": "Golden-crowned Kinglet",
-      },
-      {
-        "frequencies": [
-          0.3028864,
-          0.3244567,
-          0.2563477,
-          0.1453227,
+          0.3021478,
+          0.3250379,
+          0.2544304,
+          0.1437445,
         ],
         "species": "Yellow-rumped Warbler",
       },
       {
         "frequencies": [
-          0.2444282,
-          0.2831344,
-          0.2426758,
-          0.1522264,
+          0.238806,
+          0.2737481,
+          0.2565401,
+          0.2472641,
+        ],
+        "species": "Golden-crowned Kinglet",
+      },
+      {
+        "frequencies": [
+          0.2439024,
+          0.2828528,
+          0.235443,
+          0.1398994,
         ],
         "species": "Ruby-crowned Kinglet",
       },
       {
         "frequencies": [
-          0.1465108,
-          0.1169268,
-          0.1230469,
-          0.1311702,
+          0.1467055,
+          0.1171472,
+          0.1147679,
+          0.1191955,
         ],
         "species": "Red-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.1220314,
-          0.1184573,
-          0.1005859,
-          0.0614429,
+          0.1219512,
+          0.1186646,
+          0.0978903,
+          0.0629991,
         ],
         "species": "Swamp Sparrow",
       },
       {
         "frequencies": [
-          0.0599196,
-          0.117539,
-          0.1303711,
-          0.0818088,
+          0.0604296,
+          0.1174507,
+          0.1253165,
+          0.0789707,
         ],
         "species": "Hermit Thrush",
       },
       {
         "frequencies": [
-          0.0986482,
-          0.0958066,
-          0.0961914,
-          0.0762858,
+          0.0990171,
+          0.0959029,
+          0.0936709,
+          0.0715765,
         ],
         "species": "Brown Creeper",
       },
       {
         "frequencies": [
-          0.1030325,
-          0.0835629,
-          0.081543,
-          0.0849154,
+          0.1033855,
+          0.0840668,
+          0.0805907,
+          0.086365,
         ],
         "species": "Carolina Wren",
       },
       {
         "frequencies": [
-          0.0639386,
-          0.1037649,
-          0.1049805,
-          0.0497066,
+          0.0640699,
+          0.1040971,
+          0.1008439,
+          0.0467317,
         ],
         "species": "White-crowned Sparrow",
       },
       {
         "frequencies": [
-          0.0559006,
-          0.0664218,
-          0.065918,
-          0.0652399,
-        ],
-        "species": "Cooper's Hawk",
-      },
-      {
-        "frequencies": [
-          0.0672269,
-          0.0694827,
-          0.0600586,
-          0.0517777,
+          0.0673462,
+          0.0698027,
+          0.0578059,
+          0.047619,
         ],
         "species": "Winter Wren",
       },
       {
         "frequencies": [
-          0.0303252,
-          0.0514233,
-          0.0629883,
-          0.072834,
+          0.0455042,
+          0.0506829,
+          0.0561181,
+          0.0585626,
         ],
-        "species": "Gadwall",
+        "species": "Green-winged Teal",
       },
       {
         "frequencies": [
-          0.0453051,
-          0.0508111,
-          0.0581055,
-          0.0597169,
+          0.0302148,
+          0.0509863,
+          0.0565401,
+          0.0695061,
         ],
-        "species": "Green-winged Teal",
+        "species": "Gadwall",
       },
     ],
     [
       {
         "frequencies": [
-          0.3799334,
+          0.3741965,
           0.3975506,
           0.3951613,
           0.4030724,
@@ -2006,7 +2006,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       },
       {
         "frequencies": [
-          0.169282,
+          0.1675849,
           0.1582666,
           0.1804435,
           0.203365,
@@ -2015,7 +2015,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       },
       {
         "frequencies": [
-          0.1645269,
+          0.161157,
           0.1516722,
           0.1335685,
           0.144477,
@@ -2024,7 +2024,7 @@ exports[`buildYearlyRoadmap > matches snapshot 1`] = `
       },
       {
         "frequencies": [
-          0.0456491,
+          0.0449954,
           0.0847857,
           0.0871976,
           0.1192392,
@@ -2562,6 +2562,15 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
+          0.0091859,
+          0.0087447,
+          0.0150068,
+          0.0242755,
+        ],
+        "species": "Sharp-shinned Hawk",
+      },
+      {
+        "frequencies": [
           0.0107697,
           0.0155148,
           0.0130969,
@@ -2639,7 +2648,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.5865154,
           0.6258755,
           0.6438941,
-          0.7052813,
+          0.7053204,
         ],
         "species": "Red-winged Blackbird",
       },
@@ -2648,7 +2657,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.5710233,
           0.5939689,
           0.6345004,
-          0.6649416,
+          0.6649861,
         ],
         "species": "Northern Cardinal",
       },
@@ -2657,7 +2666,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.5889156,
           0.5931907,
           0.5779249,
-          0.5766985,
+          0.576622,
         ],
         "species": "Song Sparrow",
       },
@@ -2666,7 +2675,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.5795331,
           0.5842412,
           0.5627669,
-          0.5724522,
+          0.572509,
         ],
         "species": "Canada Goose",
       },
@@ -2675,7 +2684,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.4863626,
           0.518677,
           0.529889,
-          0.5522824,
+          0.5522091,
         ],
         "species": "European Starling",
       },
@@ -2684,7 +2693,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.4165394,
           0.4715953,
           0.4395816,
-          0.4096338,
+          0.4095794,
         ],
         "species": "Ring-billed Gull",
       },
@@ -2693,7 +2702,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.3982108,
           0.3929961,
           0.3943211,
-          0.415207,
+          0.4151519,
         ],
         "species": "Mallard",
       },
@@ -2702,7 +2711,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.2267074,
           0.3690661,
           0.4225021,
-          0.4276805,
+          0.4277564,
         ],
         "species": "Northern Flicker",
       },
@@ -2711,7 +2720,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.3216234,
           0.288716,
           0.2717763,
-          0.2929936,
+          0.2929548,
         ],
         "species": "Turkey Vulture",
       },
@@ -2720,7 +2729,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1841588,
           0.2747082,
           0.3104184,
-          0.3565552,
+          0.3565079,
         ],
         "species": "Brown-headed Cowbird",
       },
@@ -2729,7 +2738,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1725944,
           0.2250973,
           0.2055935,
-          0.1759554,
+          0.1759321,
         ],
         "species": "Double-crested Cormorant",
       },
@@ -2738,7 +2747,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1913594,
           0.2177043,
           0.1863792,
-          0.1738323,
+          0.1738092,
         ],
         "species": "Eastern Phoebe",
       },
@@ -2747,7 +2756,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0122191,
           0.0941634,
           0.2559778,
-          0.3642516,
+          0.3642033,
         ],
         "species": "Ruby-crowned Kinglet",
       },
@@ -2756,7 +2765,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1828497,
           0.1669261,
           0.1912895,
-          0.1837845,
+          0.1837601,
         ],
         "species": "Red-tailed Hawk",
       },
@@ -2765,7 +2774,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1998691,
           0.2274319,
           0.1686593,
-          0.0960722,
+          0.0960594,
         ],
         "species": "Golden-crowned Kinglet",
       },
@@ -2774,7 +2783,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.2120882,
           0.2007782,
           0.1601196,
-          0.081741,
+          0.0817301,
         ],
         "species": "Bufflehead",
       },
@@ -2783,7 +2792,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1285184,
           0.1785992,
           0.1564902,
-          0.1244692,
+          0.1244527,
         ],
         "species": "Brown Creeper",
       },
@@ -2792,7 +2801,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.153393,
           0.1733463,
           0.1176345,
-          0.0660828,
+          0.066074,
         ],
         "species": "Red-breasted Merganser",
       },
@@ -2801,7 +2810,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1289548,
           0.1297665,
           0.1161401,
-          0.1244692,
+          0.1244527,
         ],
         "species": "Wood Duck",
       },
@@ -2810,7 +2819,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.110408,
           0.12607,
           0.1276687,
-          0.1224788,
+          0.1224625,
         ],
         "species": "Osprey",
       },
@@ -2819,7 +2828,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1455379,
           0.1223735,
           0.0954313,
-          0.0530786,
+          0.0530715,
         ],
         "species": "Ring-necked Duck",
       },
@@ -2828,7 +2837,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.1162994,
           0.1070039,
           0.1073868,
-          0.0663482,
+          0.0663394,
         ],
         "species": "Pied-billed Grebe",
       },
@@ -2837,7 +2846,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0687323,
           0.1293774,
           0.1240393,
-          0.0691348,
+          0.0691256,
         ],
         "species": "Yellow-bellied Sapsucker",
       },
@@ -2846,7 +2855,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0150556,
           0.0678988,
           0.1101623,
-          0.1502123,
+          0.1501924,
         ],
         "species": "Hermit Thrush",
       },
@@ -2855,7 +2864,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0292385,
           0.0669261,
           0.1058924,
-          0.1126592,
+          0.1126443,
         ],
         "species": "Eastern Towhee",
       },
@@ -2864,7 +2873,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0528038,
           0.0945525,
           0.0977797,
-          0.0574575,
+          0.0574499,
         ],
         "species": "Common Loon",
       },
@@ -2873,7 +2882,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0669867,
           0.0653696,
           0.0755764,
-          0.0744427,
+          0.0744328,
         ],
         "species": "Cooper's Hawk",
       },
@@ -2882,7 +2891,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0809513,
           0.0688716,
           0.0691716,
-          0.0538747,
+          0.0538676,
         ],
         "species": "Gadwall",
       },
@@ -2891,7 +2900,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0250927,
           0.0663424,
           0.0839026,
-          0.0869161,
+          0.0869046,
         ],
         "species": "Field Sparrow",
       },
@@ -2900,7 +2909,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0058913,
           0.0379377,
           0.0809137,
-          0.1198248,
+          0.1198089,
         ],
         "species": "Brown Thrasher",
       },
@@ -2909,7 +2918,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.071787,
           0.0787938,
           0.0572161,
-          0.0273355,
+          0.0273318,
         ],
         "species": "Horned Grebe",
       },
@@ -2918,7 +2927,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0667685,
           0.0548638,
           0.0574295,
-          0.0558652,
+          0.0558578,
         ],
         "species": "Bald Eagle",
       },
@@ -2927,7 +2936,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0538948,
           0.0566148,
           0.0557216,
-          0.0627654,
+          0.0627571,
         ],
         "species": "Pileated Woodpecker",
       },
@@ -2936,7 +2945,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0290203,
           0.0509728,
           0.0700256,
-          0.0694002,
+          0.069391,
         ],
         "species": "Purple Finch",
       },
@@ -2945,7 +2954,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0475671,
           0.0509728,
           0.0599915,
-          0.0396762,
+          0.039671,
         ],
         "species": "American Coot",
       },
@@ -2954,7 +2963,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0486581,
           0.0509728,
           0.0529462,
-          0.0414013,
+          0.0413958,
         ],
         "species": "Blue-winged Teal",
       },
@@ -2963,7 +2972,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.041894,
           0.0544747,
           0.0495303,
-          0.03888,
+          0.0388749,
         ],
         "species": "Winter Wren",
       },
@@ -2972,7 +2981,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0613136,
           0.0509728,
           0.0382152,
-          0.0242834,
+          0.0242802,
         ],
         "species": "American Wigeon",
       },
@@ -2981,7 +2990,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0377482,
           0.0581712,
           0.0552946,
-          0.022293,
+          0.02229,
         ],
         "species": "Fox Sparrow",
       },
@@ -2990,7 +2999,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0063277,
           0.0225681,
           0.059351,
-          0.0801486,
+          0.080138,
         ],
         "species": "Pine Warbler",
       },
@@ -2999,7 +3008,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0301113,
           0.0441634,
           0.0469684,
-          0.0425955,
+          0.0425899,
         ],
         "species": "Rusty Blackbird",
       },
@@ -3008,7 +3017,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0549858,
           0.0492218,
           0.0345858,
-          0.0185775,
+          0.018575,
         ],
         "species": "Lesser Scaup",
       },
@@ -3017,7 +3026,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0274929,
           0.0299611,
           0.0371477,
-          0.0408705,
+          0.0408651,
         ],
         "species": "Wild Turkey",
       },
@@ -3026,7 +3035,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0381846,
           0.0346304,
           0.0301025,
-          0.0224257,
+          0.0224227,
         ],
         "species": "American Kestrel",
       },
@@ -3035,7 +3044,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0434213,
           0.0297665,
           0.0228437,
-          0.0138004,
+          0.0137986,
         ],
         "species": "Northern Shoveler",
       },
@@ -3044,7 +3053,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0261837,
           0.0307393,
           0.0258326,
-          0.0229565,
+          0.0229534,
         ],
         "species": "Common Raven",
       },
@@ -3053,7 +3062,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0233472,
           0.0254864,
           0.0279675,
-          0.0272028,
+          0.0271992,
         ],
         "species": "Sharp-shinned Hawk",
       },
@@ -3062,7 +3071,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0006546,
           0.0108949,
           0.0405636,
-          0.0427282,
+          0.0427226,
         ],
         "species": "Broad-winged Hawk",
       },
@@ -3071,7 +3080,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0226926,
           0.0274319,
           0.0232707,
-          0.0187102,
+          0.0187077,
         ],
         "species": "Northern Mockingbird",
       },
@@ -3080,7 +3089,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0189832,
           0.0252918,
           0.0209223,
-          0.0139331,
+          0.0139313,
         ],
         "species": "Ruddy Duck",
       },
@@ -3089,7 +3098,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0253109,
           0.0215953,
           0.0140905,
-          0.0069002,
+          0.0068993,
         ],
         "species": "American Woodcock",
       },
@@ -3098,7 +3107,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0091643,
           0.0142023,
           0.0132365,
-          0.024018,
+          0.0240149,
         ],
         "species": "Eastern Screech-Owl",
       },
@@ -3107,25 +3116,16 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0067641,
           0.0103113,
           0.0164389,
-          0.0237527,
+          0.0237495,
         ],
         "species": "Virginia Rail",
-      },
-      {
-        "frequencies": [
-          0.0117827,
-          0.0128405,
-          0.0119556,
-          0.019241,
-        ],
-        "species": "Pine Siskin",
       },
       {
         "frequencies": [
           0.0178922,
           0.0128405,
           0.014304,
-          0.0091561,
+          0.0091548,
         ],
         "species": "Northern Harrier",
       },
@@ -3134,7 +3134,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0150556,
           0.0143969,
           0.0125961,
-          0.0120754,
+          0.0120738,
         ],
         "species": "Wilson's Snipe",
       },
@@ -3143,7 +3143,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0172376,
           0.0097276,
           0.0106746,
-          0.0096868,
+          0.0096856,
         ],
         "species": "Red-shouldered Hawk",
       },
@@ -3152,7 +3152,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0087279,
           0.007393,
           0.0130231,
-          0.0147293,
+          0.0147273,
         ],
         "species": "Mute Swan",
       },
@@ -3161,7 +3161,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0089461,
           0.0132296,
           0.0100342,
-          0.0100849,
+          0.0100836,
         ],
         "species": "Barred Owl",
       },
@@ -3170,7 +3170,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0080733,
           0.0060311,
           0.0078992,
-          0.0140658,
+          0.014064,
         ],
         "species": "Graylag Goose",
       },
@@ -3179,7 +3179,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0002182,
           0.0011673,
           0.0076857,
-          0.0196391,
+          0.0196365,
         ],
         "species": "Sora",
       },
@@ -3188,7 +3188,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.002182,
           0.0021401,
           0.0070453,
-          0.0139331,
+          0.0139313,
         ],
         "species": "American Bittern",
       },
@@ -3197,7 +3197,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0,
           0,
           0.0117421,
-          0.0070329,
+          0.007032,
         ],
         "species": "Black-throated Gray Warbler",
       },
@@ -3214,675 +3214,675 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
     [
       {
         "frequencies": [
-          0.7834438,
+          0.7834731,
           0.7978391,
-          0.7904826,
+          0.790553,
           0.7584899,
         ],
         "species": "American Robin",
       },
       {
         "frequencies": [
-          0.7006628,
+          0.7007033,
           0.7020307,
-          0.6951404,
+          0.6952429,
           0.6668315,
         ],
         "species": "Red-winged Blackbird",
       },
       {
         "frequencies": [
-          0.6687407,
+          0.6687855,
           0.6521739,
-          0.6462082,
+          0.6463271,
           0.5975931,
         ],
         "species": "Northern Cardinal",
       },
       {
         "frequencies": [
-          0.5898823,
+          0.5899378,
           0.5938558,
-          0.5994619,
+          0.5995966,
           0.5703924,
         ],
         "species": "Song Sparrow",
       },
       {
         "frequencies": [
-          0.5457866,
+          0.5457127,
           0.5468628,
-          0.5611233,
+          0.5609346,
           0.5395648,
         ],
         "species": "European Starling",
       },
       {
         "frequencies": [
-          0.5057487,
+          0.5056803,
           0.5364488,
-          0.5390953,
+          0.5390822,
           0.4840092,
         ],
         "species": "Common Grackle",
       },
       {
         "frequencies": [
-          0.4377113,
+          0.4376522,
           0.5204374,
-          0.5448125,
+          0.5449655,
           0.4673591,
         ],
         "species": "Northern Yellow Warbler",
       },
       {
         "frequencies": [
-          0.3418098,
+          0.3417636,
           0.5016923,
-          0.581806,
+          0.5819465,
           0.5379163,
         ],
         "species": "Gray Catbird",
       },
       {
         "frequencies": [
-          0.3564182,
+          0.35637,
           0.5481645,
-          0.5633092,
+          0.563456,
           0.4366963,
         ],
         "species": "Baltimore Oriole",
       },
       {
         "frequencies": [
-          0.3965914,
+          0.3965377,
           0.4047123,
-          0.4072642,
+          0.4072953,
           0.3710847,
         ],
         "species": "Red-bellied Woodpecker",
       },
       {
         "frequencies": [
-          0.4375761,
+          0.4376522,
           0.3898724,
-          0.3527829,
+          0.3526643,
           0.3008572,
         ],
         "species": "Chipping Sparrow",
       },
       {
         "frequencies": [
-          0.3666982,
+          0.3666486,
           0.3392346,
-          0.3364722,
+          0.3363591,
           0.2980547,
         ],
         "species": "Brown-headed Cowbird",
       },
       {
         "frequencies": [
-          0.2671446,
+          0.2671085,
           0.3158032,
-          0.3317639,
+          0.3318205,
           0.3151995,
         ],
         "species": "Northern House Wren",
       },
       {
         "frequencies": [
-          0.2860814,
+          0.2860427,
           0.261911,
-          0.2868673,
+          0.286939,
           0.2537092,
         ],
         "species": "Tree Swallow",
       },
       {
         "frequencies": [
-          0.1863925,
+          0.1863673,
           0.2728456,
-          0.3211703,
+          0.3212305,
           0.2701945,
         ],
         "species": "Eastern Warbling Vireo",
       },
       {
         "frequencies": [
-          0.2909509,
+          0.2909115,
           0.2770112,
-          0.2666891,
+          0.2665994,
           0.202275,
         ],
         "species": "Turkey Vulture",
       },
       {
         "frequencies": [
-          0.3734614,
+          0.3734109,
           0.3353293,
-          0.2017824,
+          0.2018827,
           0.0351137,
         ],
         "species": "Yellow-rumped Warbler",
       },
       {
         "frequencies": [
-          0.0976599,
+          0.0976467,
           0.2137464,
-          0.2813183,
+          0.2815599,
           0.2588197,
         ],
         "species": "Common Yellowthroat",
       },
       {
         "frequencies": [
-          0.4240498,
+          0.4239924,
           0.294064,
-          0.1052632,
+          0.1053959,
           0.0138477,
         ],
         "species": "White-throated Sparrow",
       },
       {
         "frequencies": [
-          0.1821994,
+          0.1821747,
           0.2715439,
-          0.2239785,
+          0.2239032,
           0.1333663,
         ],
         "species": "Rose-breasted Grosbeak",
       },
       {
         "frequencies": [
-          0.0722305,
+          0.0722207,
           0.1468368,
-          0.2436523,
+          0.2437384,
           0.2514013,
         ],
         "species": "Great Crested Flycatcher",
       },
       {
         "frequencies": [
-          0.05397,
+          0.0539627,
           0.1690966,
-          0.2594586,
+          0.2597075,
           0.1773821,
         ],
         "species": "American Redstart",
       },
       {
         "frequencies": [
-          0.0181253,
+          0.0181228,
           0.0971101,
-          0.233395,
+          0.2336527,
           0.2889878,
         ],
         "species": "Red-eyed Vireo",
       },
       {
         "frequencies": [
-          0.2963614,
+          0.2964566,
           0.2212965,
-          0.0911384,
+          0.0912758,
           0.0028025,
         ],
         "species": "Palm Warbler",
       },
       {
         "frequencies": [
-          0.1558231,
+          0.155802,
           0.1569904,
-          0.1531865,
+          0.153135,
           0.1264425,
         ],
         "species": "Eastern Phoebe",
       },
       {
         "frequencies": [
-          0.1037468,
+          0.1037328,
           0.1461859,
-          0.165966,
+          0.1660783,
           0.1434224,
         ],
         "species": "Chimney Swift",
       },
       {
         "frequencies": [
-          0.1973488,
+          0.1973222,
           0.2047644,
-          0.0904658,
+          0.0904354,
           0.0065941,
         ],
         "species": "White-crowned Sparrow",
       },
       {
         "frequencies": [
-          0.0470716,
+          0.0470652,
           0.1644103,
-          0.2111989,
+          0.211296,
           0.0713815,
         ],
         "species": "Magnolia Warbler",
       },
       {
         "frequencies": [
-          0.111051,
+          0.111036,
           0.1275709,
-          0.137212,
+          0.1371659,
           0.1086383,
         ],
         "species": "Spotted Sandpiper",
       },
       {
         "frequencies": [
-          0.1209252,
+          0.1209088,
           0.1191096,
-          0.1309904,
+          0.1309464,
           0.1091329,
         ],
         "species": "Northern Rough-winged Swallow",
       },
       {
         "frequencies": [
-          0.0543758,
+          0.0543684,
           0.172351,
-          0.1871532,
+          0.1870903,
           0.0661062,
         ],
         "species": "Chestnut-sided Warbler",
       },
       {
         "frequencies": [
-          0.1555525,
+          0.1555315,
           0.1667534,
-          0.1175383,
+          0.1174987,
           0.0398945,
         ],
         "species": "Black-throated Green Warbler",
       },
       {
         "frequencies": [
-          0.1850399,
+          0.1850149,
           0.1868003,
-          0.0919791,
+          0.0919482,
           0.0097263,
         ],
         "species": "Nashville Warbler",
       },
       {
         "frequencies": [
-          0.1853104,
+          0.1854206,
           0.1772976,
-          0.0956785,
+          0.0956463,
           0.0117046,
         ],
         "species": "Black-and-white Warbler",
       },
       {
         "frequencies": [
-          0.0784526,
+          0.078442,
           0.1123405,
-          0.1301497,
+          0.1301059,
           0.1121002,
         ],
         "species": "Wood Thrush",
       },
       {
         "frequencies": [
-          0.1289057,
+          0.1288883,
           0.1101276,
-          0.1055995,
+          0.1057321,
           0.0870425,
         ],
         "species": "Swamp Sparrow",
       },
       {
         "frequencies": [
-          0.1113215,
+          0.1113065,
           0.1650612,
-          0.1257777,
+          0.1257354,
           0.0140125,
         ],
         "species": "Black-throated Blue Warbler",
       },
       {
         "frequencies": [
-          0.0684431,
+          0.0684339,
           0.1359021,
-          0.1331764,
+          0.1331316,
           0.0502803,
         ],
         "species": "Blackburnian Warbler",
       },
       {
         "frequencies": [
-          0.0837279,
+          0.0837165,
           0.08956,
-          0.1024046,
+          0.1023701,
           0.1104517,
         ],
         "species": "Eastern Bluebird",
       },
       {
         "frequencies": [
-          0.0620858,
+          0.0620774,
           0.1163759,
-          0.1323356,
+          0.1324592,
           0.053907,
         ],
         "species": "Least Flycatcher",
       },
       {
         "frequencies": [
-          0.0934668,
+          0.0934542,
           0.1387659,
-          0.1156886,
+          0.1158178,
           0.0145071,
         ],
         "species": "Northern Parula",
       },
       {
         "frequencies": [
-          0.0927905,
+          0.0927779,
           0.0839625,
-          0.0908021,
+          0.0907716,
           0.0873722,
         ],
         "species": "Common Tern",
       },
       {
         "frequencies": [
-          0.0198837,
+          0.019881,
           0.0792762,
-          0.1723558,
+          0.172466,
           0.0736894,
         ],
         "species": "Tennessee Warbler",
       },
       {
         "frequencies": [
-          0.1145678,
+          0.1145523,
           0.0768029,
-          0.0682697,
+          0.0684149,
           0.0644576,
         ],
         "species": "Brown Thrasher",
       },
       {
         "frequencies": [
-          0.0674963,
+          0.0674872,
           0.103749,
-          0.080713,
+          0.0806858,
           0.041543,
         ],
         "species": "Ovenbird",
       },
       {
         "frequencies": [
-          0.0045989,
+          0.0045983,
           0.0781047,
-          0.1535228,
+          0.1534712,
           0.05061,
         ],
         "species": "Bay-breasted Warbler",
       },
       {
         "frequencies": [
-          0.1005005,
+          0.1004869,
           0.0670398,
-          0.0556583,
+          0.0558077,
           0.0548961,
         ],
         "species": "Eastern Towhee",
       },
       {
         "frequencies": [
-          0.0234005,
+          0.0233973,
           0.0850039,
-          0.1035816,
+          0.1037149,
           0.0656116,
         ],
         "species": "Scarlet Tanager",
       },
       {
         "frequencies": [
-          0.1061815,
+          0.1061672,
           0.0928144,
-          0.0581806,
+          0.058161,
           0.019123,
         ],
         "species": "Blue-headed Vireo",
       },
       {
         "frequencies": [
-          0.0906263,
+          0.090614,
           0.0738089,
-          0.0681016,
+          0.0680787,
           0.041543,
         ],
         "species": "Blue-gray Gnatcatcher",
       },
       {
         "frequencies": [
-          0.0666847,
+          0.0666757,
           0.114163,
-          0.0820582,
+          0.0820306,
           0.0093966,
         ],
         "species": "Cape May Warbler",
       },
       {
         "frequencies": [
-          0.0123089,
+          0.0123073,
           0.0605311,
-          0.1148478,
+          0.1148092,
           0.0580284,
         ],
         "species": "Swainson's Thrush",
       },
       {
         "frequencies": [
-          0.0363858,
+          0.0363808,
           0.0778443,
-          0.0786951,
+          0.0786687,
           0.0392351,
         ],
         "species": "Veery",
       },
       {
         "frequencies": [
-          0.0515352,
+          0.0515283,
           0.0527206,
-          0.0637296,
+          0.0638763,
           0.0598417,
         ],
         "species": "Pileated Woodpecker",
       },
       {
         "frequencies": [
-          0.0670905,
+          0.0670814,
           0.0590992,
-          0.0448966,
+          0.0448815,
           0.0413782,
         ],
         "species": "Purple Finch",
       },
       {
         "frequencies": [
-          0.0017584,
+          0.0017582,
           0.0131476,
-          0.080713,
+          0.0806858,
           0.1158919,
         ],
         "species": "Blackpoll Warbler",
       },
       {
         "frequencies": [
-          0.0361152,
+          0.0361104,
           0.0403541,
-          0.0524634,
+          0.0524458,
           0.041543,
         ],
         "species": "Red-headed Woodpecker",
       },
       {
         "frequencies": [
-          0.0091979,
+          0.0091966,
           0.031372,
-          0.0450647,
+          0.0450496,
           0.042697,
         ],
         "species": "Hooded Warbler",
       },
       {
         "frequencies": [
-          0.0285405,
+          0.0285367,
           0.025384,
-          0.032117,
+          0.0321062,
           0.0402242,
         ],
         "species": "Eastern Meadowlark",
       },
       {
         "frequencies": [
-          0.0156905,
+          0.0156884,
           0.0242124,
-          0.0378342,
+          0.0378215,
           0.0478075,
         ],
         "species": "Bobolink",
       },
       {
         "frequencies": [
-          0.0388205,
+          0.0388153,
           0.0342359,
-          0.0356482,
+          0.0356362,
           0.0120343,
         ],
         "species": "Northern Waterthrush",
       },
       {
         "frequencies": [
-          0.0039226,
+          0.0039221,
           0.025384,
-          0.0546494,
+          0.054631,
           0.0354435,
         ],
         "species": "Wilson's Warbler",
       },
       {
         "frequencies": [
-          0.0592452,
+          0.0592372,
           0.027597,
-          0.0153018,
+          0.0152967,
           0.0159908,
         ],
         "species": "Pine Warbler",
       },
       {
         "frequencies": [
-          0.0305695,
+          0.0305653,
           0.0257745,
-          0.0294266,
+          0.0294167,
           0.0304979,
         ],
         "species": "Blue-winged Warbler",
       },
       {
         "frequencies": [
-          0.0373326,
+          0.0373276,
           0.0394429,
-          0.0275769,
+          0.0275677,
           0.0029674,
         ],
         "species": "Solitary Sandpiper",
       },
       {
         "frequencies": [
-          0.0254295,
+          0.025426,
           0.0227805,
-          0.026568,
+          0.0265591,
           0.0311573,
         ],
         "species": "Savannah Sparrow",
       },
       {
         "frequencies": [
-          0.0162316,
+          0.0162294,
           0.0430877,
-          0.0337986,
+          0.0337872,
           0.0037916,
         ],
         "species": "Lincoln's Sparrow",
       },
       {
         "frequencies": [
-          0.0010821,
+          0.001082,
           0.0131476,
-          0.0405246,
+          0.040511,
           0.0242334,
         ],
         "species": "Canada Warbler",
       },
       {
         "frequencies": [
-          0.0178547,
+          0.0178523,
           0.0229107,
-          0.0213553,
+          0.0213481,
           0.0166502,
         ],
         "species": "Northern Mockingbird",
       },
       {
         "frequencies": [
-          0.0254295,
+          0.025426,
           0.0227805,
-          0.0141248,
+          0.01412,
           0.0062644,
         ],
         "species": "Graylag Goose",
       },
       {
         "frequencies": [
-          0.0001353,
+          0.0001352,
           0.0101536,
-          0.0369934,
+          0.036981,
           0.0207715,
         ],
         "species": "Philadelphia Vireo",
       },
       {
         "frequencies": [
-          0.0208305,
+          0.0208277,
           0.0137985,
-          0.0141248,
+          0.01412,
           0.0085724,
         ],
         "species": "Virginia Rail",
       },
       {
         "frequencies": [
-          0.0094684,
+          0.0094671,
           0.0151002,
-          0.0183286,
+          0.0183224,
           0.013518,
         ],
         "species": "Yellow-throated Vireo",
       },
       {
         "frequencies": [
-          0.0178547,
+          0.0178523,
           0.0115855,
-          0.0097528,
+          0.0097495,
           0.0093966,
         ],
         "species": "Broad-winged Hawk",
       },
       {
         "frequencies": [
-          0.013391,
+          0.0133892,
           0.0165322,
-          0.0095847,
+          0.0095814,
           0.007913,
         ],
         "species": "Orchard Oriole",
@@ -3891,7 +3891,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
         "frequencies": [
           0,
           0.0013017,
-          0.0105936,
+          0.01059,
           0.0342895,
         ],
         "species": "Alder Flycatcher",
@@ -3900,25 +3900,25 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
         "frequencies": [
           0.0002705,
           0.0054673,
-          0.0144611,
+          0.0144562,
           0.0153314,
         ],
         "species": "Mourning Warbler",
       },
       {
         "frequencies": [
-          0.0193426,
+          0.01934,
           0.0083312,
-          0.0042038,
+          0.0042024,
           0.0028025,
         ],
         "species": "Sora",
       },
       {
         "frequencies": [
-          0.0060868,
+          0.006086,
           0.0072898,
-          0.0075668,
+          0.0075643,
           0.0118694,
         ],
         "species": "Louisiana Waterthrush",
@@ -3927,7 +3927,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
         "frequencies": [
           0.0002705,
           0.0016923,
-          0.0147974,
+          0.0147924,
           0.0148368,
         ],
         "species": "Gray-cheeked Thrush",
@@ -3936,34 +3936,34 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
         "frequencies": [
           0,
           0.000781,
-          0.0112662,
+          0.0112624,
           0.0189581,
         ],
         "species": "Common Nighthawk",
       },
       {
         "frequencies": [
-          0.0006763,
+          0.0006762,
           0.0042958,
-          0.0102573,
+          0.0102538,
           0.0154962,
         ],
         "species": "Black-billed Cuckoo",
       },
       {
         "frequencies": [
-          0.0073042,
+          0.0073032,
           0.0061182,
-          0.0105936,
+          0.01059,
           0.0059347,
         ],
         "species": "Mute Swan",
       },
       {
         "frequencies": [
-          0.0033816,
+          0.0033811,
           0.0046863,
-          0.0062216,
+          0.0062195,
           0.0100561,
         ],
         "species": "Grasshopper Sparrow",
@@ -3972,7 +3972,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
         "frequencies": [
           0,
           0.000781,
-          0.004372,
+          0.0043705,
           0.0118694,
         ],
         "species": "Yellow-billed Cuckoo",
@@ -4211,7 +4211,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0542769,
           0.0514684,
         ],
-        "species": "Marsh Wren",
+        "species": "Eastern Marsh Wren",
       },
       {
         "frequencies": [
@@ -4501,7 +4501,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0.0636088,
           0.0598836,
         ],
-        "species": "Marsh Wren",
+        "species": "Eastern Marsh Wren",
       },
       {
         "frequencies": [
@@ -4589,7 +4589,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.7200489,
-          0.7025932,
+          0.702834,
           0.6905921,
           0.6314969,
         ],
@@ -4598,7 +4598,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.4816626,
-          0.4562399,
+          0.4566802,
           0.4797242,
           0.4332121,
         ],
@@ -4607,7 +4607,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.3378158,
-          0.3375203,
+          0.3376518,
           0.3150852,
           0.2136175,
         ],
@@ -4616,7 +4616,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.2396088,
-          0.2585089,
+          0.2582996,
           0.2420925,
           0.2814449,
         ],
@@ -4625,7 +4625,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1801141,
-          0.1746353,
+          0.1744939,
           0.2137064,
           0.222973,
         ],
@@ -4634,7 +4634,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1691117,
-          0.1794976,
+          0.1797571,
           0.18897,
           0.2066008,
         ],
@@ -4643,7 +4643,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1829666,
-          0.1859806,
+          0.18583,
           0.1540957,
           0.1580042,
         ],
@@ -4652,7 +4652,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1381418,
-          0.1730146,
+          0.1728745,
           0.1618005,
           0.1834719,
         ],
@@ -4661,7 +4661,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1577017,
-          0.1628849,
+          0.162753,
           0.1731549,
           0.162422,
         ],
@@ -4670,7 +4670,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1560717,
-          0.1636953,
+          0.1635628,
           0.1670722,
           0.16658,
         ],
@@ -4679,7 +4679,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1202119,
-          0.143436,
+          0.1437247,
           0.1277372,
           0.14579,
         ],
@@ -4688,7 +4688,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1528117,
-          0.1426256,
+          0.1425101,
           0.1289538,
           0.1070686,
         ],
@@ -4697,7 +4697,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1173594,
-          0.1426256,
+          0.142915,
           0.1301703,
           0.137474,
         ],
@@ -4706,7 +4706,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.1067645,
-          0.1175041,
+          0.1178138,
           0.1127332,
           0.1114865,
         ],
@@ -4715,7 +4715,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0623472,
-          0.0749595,
+          0.0748988,
           0.0567721,
           0.0540541,
         ],
@@ -4724,7 +4724,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0537897,
-          0.0745543,
+          0.0744939,
           0.0665045,
           0.0504158,
         ],
@@ -4733,7 +4733,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0415648,
-          0.0393031,
+          0.0392713,
           0.041768,
           0.0686071,
         ],
@@ -4742,7 +4742,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0313773,
-          0.0380875,
+          0.0380567,
           0.0506894,
           0.0517152,
         ],
@@ -4751,7 +4751,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0647922,
-          0.0494327,
+          0.0493927,
           0.0287916,
           0.0213098,
         ],
@@ -4760,7 +4760,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0325998,
-          0.0401135,
+          0.040081,
           0.0356853,
           0.039501,
         ],
@@ -4769,7 +4769,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0232274,
-          0.0461912,
+          0.0461538,
           0.0356853,
           0.0309252,
         ],
@@ -4778,7 +4778,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0207824,
-          0.0275527,
+          0.0275304,
           0.040146,
           0.0350832,
         ],
@@ -4787,7 +4787,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0444173,
-          0.028363,
+          0.0283401,
           0.0218978,
           0.0163721,
         ],
@@ -4796,7 +4796,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0236349,
-          0.0226904,
+          0.0226721,
           0.0218978,
           0.0176715,
         ],
@@ -4805,7 +4805,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.00815,
-          0.0060778,
+          0.0060729,
           0.0198702,
           0.0337838,
         ],
@@ -4814,7 +4814,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.007335,
-          0.0162075,
+          0.0161943,
           0.0137875,
           0.0220894,
         ],
@@ -4823,7 +4823,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0150774,
-          0.0141815,
+          0.01417,
           0.0064882,
           0.0101351,
         ],
@@ -4832,7 +4832,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0122249,
-          0.0076985,
+          0.0076923,
           0.0093268,
           0.0140333,
         ],
@@ -4841,7 +4841,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.000815,
-          0.0032415,
+          0.0032389,
           0.0121655,
           0.0194906,
         ],
@@ -4850,7 +4850,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0,
-          0.0040519,
+          0.0040486,
           0.0145985,
           0.0142931,
         ],
@@ -4868,7 +4868,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0052975,
-          0.0040519,
+          0.0040486,
           0.0032441,
           0.0101351,
         ],
@@ -4877,7 +4877,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.00489,
-          0.0166126,
+          0.0165992,
           0,
           0.0002599,
         ],
@@ -4886,7 +4886,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.0134474,
-          0.006483,
+          0.0064777,
           0,
           0,
         ],
@@ -4895,452 +4895,461 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       {
         "frequencies": [
           0.000815,
-          0.0117504,
+          0.0117409,
           0.0036496,
           0.0010395,
         ],
-        "species": "Willet",
+        "species": "Prairie Willet",
       },
     ],
     [
       {
         "frequencies": [
-          0.506999,
+          0.5071672,
           0.5605031,
           0.6738274,
-          0.625183,
+          0.6252194,
         ],
         "species": "Blue Jay",
       },
       {
         "frequencies": [
-          0.528508,
+          0.5283276,
           0.5387492,
           0.5760831,
-          0.5745242,
+          0.5743125,
         ],
         "species": "Black-capped Chickadee",
       },
       {
         "frequencies": [
-          0.4175487,
+          0.4177474,
           0.4517335,
           0.4833512,
-          0.4740849,
+          0.4742539,
         ],
         "species": "Downy Woodpecker",
       },
       {
         "frequencies": [
-          0.2932742,
+          0.2935154,
           0.3419443,
           0.3920516,
-          0.3434846,
+          0.3434757,
         ],
         "species": "Northern Flicker",
       },
       {
         "frequencies": [
-          0.3014681,
+          0.3017065,
           0.3334466,
           0.3501611,
-          0.349634,
+          0.3493271,
         ],
         "species": "White-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.3086378,
+          0.3085324,
           0.2712441,
           0.2517007,
-          0.2418741,
+          0.2419544,
         ],
         "species": "Great Blue Heron",
       },
       {
         "frequencies": [
-          0.2424036,
+          0.2423208,
           0.2239973,
           0.1772288,
-          0.1756955,
+          0.1755413,
         ],
         "species": "Double-crested Cormorant",
       },
       {
         "frequencies": [
-          0.1905087,
+          0.1904437,
           0.2005438,
           0.2126745,
-          0.1481698,
+          0.1483324,
         ],
         "species": "Belted Kingfisher",
       },
       {
         "frequencies": [
-          0.1686582,
+          0.1686007,
           0.1434398,
           0.1489438,
-          0.149634,
+          0.1497952,
         ],
         "species": "Rock Pigeon",
       },
       {
         "frequencies": [
-          0.1171048,
+          0.1170648,
           0.1675731,
           0.1460795,
-          0.1224012,
+          0.1225863,
         ],
         "species": "Magnolia Warbler",
       },
       {
         "frequencies": [
-          0.136224,
+          0.1361775,
           0.171312,
           0.1299678,
-          0.077306,
+          0.0772382,
         ],
         "species": "American Redstart",
       },
       {
         "frequencies": [
-          0.1259816,
+          0.1259386,
           0.1335826,
           0.1271035,
-          0.1118594,
+          0.1123464,
         ],
         "species": "Wood Duck",
       },
       {
         "frequencies": [
-          0.0740867,
+          0.0740614,
           0.1148878,
           0.1235231,
-          0.1174231,
+          0.1173201,
         ],
         "species": "Nashville Warbler",
       },
       {
         "frequencies": [
-          0.0826221,
+          0.0825939,
           0.1332427,
           0.1260294,
-          0.0752562,
+          0.0754827,
         ],
         "species": "Bay-breasted Warbler",
       },
       {
         "frequencies": [
-          0.0928645,
+          0.0928328,
           0.1016315,
           0.1145721,
-          0.1048316,
+          0.1053248,
         ],
         "species": "Carolina Wren",
       },
       {
         "frequencies": [
-          0.0378969,
+          0.037884,
           0.1074099,
           0.1467956,
-          0.1171303,
+          0.1170275,
         ],
         "species": "Swainson's Thrush",
       },
       {
         "frequencies": [
-          0.1338341,
+          0.1337884,
           0.1138681,
           0.0891515,
-          0.0477306,
+          0.0476887,
         ],
         "species": "Green Heron",
       },
       {
         "frequencies": [
-          0.0450666,
+          0.0450512,
           0.0917743,
           0.112782,
-          0.1270864,
+          0.1272674,
         ],
         "species": "Black-throated Green Warbler",
       },
       {
         "frequencies": [
-          0.0529191,
+          0.052901,
           0.1026513,
           0.1059792,
-          0.082284,
+          0.0822118,
         ],
         "species": "Blackpoll Warbler",
       },
       {
         "frequencies": [
-          0.0546262,
+          0.0546075,
           0.0958532,
           0.094522,
-          0.0866764,
+          0.0868929,
         ],
         "species": "Tennessee Warbler",
       },
       {
         "frequencies": [
-          0.0829635,
-          0.0948334,
-          0.0798425,
-          0.0483163,
-        ],
-        "species": "Cape May Warbler",
-      },
-      {
-        "frequencies": [
-          0.0392625,
+          0.0392491,
           0.0832767,
           0.0966702,
-          0.0866764,
+          0.0871855,
         ],
         "species": "Northern Parula",
       },
       {
         "frequencies": [
-          0.0191192,
+          0.0829352,
+          0.0948334,
+          0.0798425,
+          0.0485664,
+        ],
+        "species": "Cape May Warbler",
+      },
+      {
+        "frequencies": [
+          0.0508532,
+          0.0645819,
+          0.0630147,
+          0.0708016,
+        ],
+        "species": "Cooper's Hawk",
+      },
+      {
+        "frequencies": [
+          0.0191126,
           0.0506458,
           0.0762621,
-          0.0828697,
+          0.082797,
         ],
         "species": "Palm Warbler",
       },
       {
         "frequencies": [
-          0.0536019,
+          0.0535836,
           0.0717199,
           0.0612245,
-          0.0257687,
+          0.0260386,
         ],
         "species": "Chestnut-sided Warbler",
       },
       {
         "frequencies": [
-          0.0433595,
+          0.0433447,
           0.0764786,
           0.0511994,
-          0.0257687,
+          0.0257461,
         ],
         "species": "Wilson's Warbler",
       },
       {
         "frequencies": [
-          0.0303858,
+          0.0303754,
           0.0513256,
           0.0540637,
-          0.0562225,
+          0.0561732,
         ],
         "species": "Black-throated Blue Warbler",
       },
       {
         "frequencies": [
-          0.0437009,
+          0.043686,
           0.0686608,
           0.0451128,
-          0.0310395,
+          0.0310123,
         ],
         "species": "Black-and-white Warbler",
       },
       {
         "frequencies": [
-          0.0426767,
+          0.0426621,
           0.0594833,
           0.0458289,
-          0.0313324,
+          0.0313049,
         ],
         "species": "Blackburnian Warbler",
       },
       {
         "frequencies": [
-          0.0279959,
+          0.0279863,
           0.0414684,
           0.0451128,
-          0.0480234,
+          0.0485664,
         ],
         "species": "Green-winged Teal",
       },
       {
         "frequencies": [
-          0.0706726,
+          0.0706485,
           0.0605031,
           0.0214823,
-          0.0090776,
+          0.0090696,
         ],
         "species": "Semipalmated Plover",
       },
       {
         "frequencies": [
-          0.025606,
+          0.0255973,
           0.0486064,
           0.0443967,
-          0.0392387,
+          0.0394968,
         ],
         "species": "Philadelphia Vireo",
       },
       {
         "frequencies": [
-          0.0440423,
+          0.0440273,
           0.0469069,
           0.028643,
-          0.0254758,
+          0.0260386,
         ],
         "species": "Black-crowned Night Heron",
       },
       {
         "frequencies": [
-          0.035507,
+          0.0354949,
           0.0367097,
           0.0332975,
-          0.0281113,
+          0.0286717,
         ],
         "species": "Blue-winged Teal",
       },
       {
         "frequencies": [
-          0.0286787,
+          0.0286689,
           0.0390891,
           0.0329395,
-          0.0307467,
+          0.0307197,
         ],
         "species": "Wild Turkey",
       },
       {
         "frequencies": [
-          0.0307272,
+          0.0307167,
           0.032291,
           0.0347297,
-          0.0295754,
+          0.0295494,
         ],
         "species": "Merlin",
       },
       {
         "frequencies": [
-          0.0447252,
+          0.0447099,
           0.0421482,
           0.0261368,
-          0.0099561,
+          0.0099473,
         ],
         "species": "Least Flycatcher",
       },
       {
         "frequencies": [
-          0.0034141,
+          0.003413,
           0.0146159,
           0.0411744,
-          0.0468521,
+          0.046811,
         ],
         "species": "Gray-cheeked Thrush",
       },
       {
         "frequencies": [
-          0.0361898,
+          0.0361775,
           0.0390891,
           0.0132474,
-          0.0102489,
+          0.0102399,
         ],
         "species": "Sanderling",
       },
       {
         "frequencies": [
-          0.0235575,
+          0.0235495,
           0.0224337,
           0.0214823,
-          0.0155198,
+          0.0157987,
         ],
         "species": "Peregrine Falcon",
       },
       {
         "frequencies": [
-          0.0361898,
+          0.0361775,
           0.0197145,
           0.0042965,
-          0.0029283,
+          0.0029257,
         ],
         "species": "Semipalmated Sandpiper",
       },
       {
         "frequencies": [
-          0.009901,
+          0.0098976,
           0.0149558,
           0.0157537,
-          0.0190337,
+          0.019017,
         ],
         "species": "Black-bellied Plover",
       },
       {
         "frequencies": [
-          0.0221919,
+          0.0221843,
           0.0183549,
           0.009309,
-          0.0087848,
+          0.0087771,
         ],
         "species": "Lesser Yellowlegs",
       },
       {
         "frequencies": [
-          0.0146808,
+          0.0146758,
           0.021414,
           0.0139635,
-          0.0023426,
+          0.0023406,
         ],
         "species": "Yellow-bellied Flycatcher",
       },
       {
         "frequencies": [
-          0.019802,
+          0.0197952,
           0.0081577,
           0.0075188,
-          0.0149341,
+          0.014921,
         ],
         "species": "Greater Yellowlegs",
       },
       {
         "frequencies": [
-          0.0126323,
+          0.012628,
           0.0132563,
           0.0100251,
-          0.0084919,
+          0.0084845,
         ],
         "species": "Common Gallinule",
       },
       {
         "frequencies": [
-          0.0170707,
+          0.0170648,
           0.0067981,
           0.0042965,
-          0.0055637,
+          0.0055588,
         ],
         "species": "American Golden-Plover",
       },
       {
         "frequencies": [
-          0.0105838,
+          0.0105802,
           0.0098572,
           0.0085929,
-          0.0040996,
+          0.004096,
         ],
         "species": "Northern Waterthrush",
       },
       {
         "frequencies": [
-          0.0177535,
+          0.0177474,
           0.0095173,
           0.0039384,
-          0.001757,
+          0.0017554,
         ],
         "species": "Common Nighthawk",
       },
       {
         "frequencies": [
-          0.0003414,
+          0.0003413,
           0.003399,
           0.0100251,
-          0.0190337,
+          0.019017,
         ],
         "species": "Orange-crowned Warbler",
       },
@@ -5349,22 +5358,22 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
           0,
           0.0084976,
           0.0153956,
-          0.0052709,
+          0.0052662,
         ],
         "species": "Black-headed Gull",
       },
       {
         "frequencies": [
-          0.0136565,
+          0.0136519,
           0.007138,
           0.0071608,
-          0.0011713,
+          0.0011703,
         ],
         "species": "Ruddy Turnstone",
       },
       {
         "frequencies": [
-          0.0116081,
+          0.0116041,
           0.0101971,
           0.0050125,
           0.0015,
@@ -5373,19 +5382,19 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0006828,
+          0.0006826,
           0.003739,
           0.0060866,
-          0.0102489,
+          0.0102399,
         ],
         "species": "American Pipit",
       },
       {
         "frequencies": [
-          0.0013657,
+          0.0013652,
           0.0101971,
           0.0046545,
-          0.0032211,
+          0.0032183,
         ],
         "species": "Lesser Black-backed Gull",
       },
@@ -5393,361 +5402,343 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
     [
       {
         "frequencies": [
-          0.6097917,
-          0.577288,
-          0.5361328,
-          0.5274422,
+          0.608664,
+          0.5769347,
+          0.5324895,
+          0.5332742,
         ],
         "species": "Blue Jay",
       },
       {
         "frequencies": [
-          0.5696018,
-          0.5482094,
-          0.5317383,
-          0.553331,
+          0.5693484,
+          0.5468892,
+          0.5240506,
+          0.5560485,
         ],
         "species": "Black-capped Chickadee",
       },
       {
         "frequencies": [
-          0.4621849,
-          0.4713805,
-          0.4902344,
-          0.4929237,
+          0.4615945,
+          0.4710167,
+          0.478903,
+          0.4776693,
         ],
         "species": "American Crow",
       },
       {
         "frequencies": [
-          0.38692,
-          0.3872054,
-          0.3574219,
-          0.3624439,
+          0.3869676,
+          0.3869499,
+          0.356962,
+          0.3670512,
         ],
         "species": "Red-bellied Woodpecker",
       },
       {
         "frequencies": [
-          0.3741323,
-          0.3847567,
-          0.34375,
-          0.2954781,
+          0.3745905,
+          0.385736,
+          0.3565401,
+          0.2937001,
         ],
         "species": "White-throated Sparrow",
       },
       {
         "frequencies": [
-          0.3237121,
-          0.3235384,
-          0.3032227,
-          0.3610632,
+          0.3243538,
+          0.3229135,
+          0.2983122,
+          0.3549246,
         ],
         "species": "White-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.2374863,
-          0.2739516,
-          0.269043,
-          0.2606144,
-        ],
-        "species": "Golden-crowned Kinglet",
-      },
-      {
-        "frequencies": [
-          0.3028864,
-          0.3244567,
-          0.2563477,
-          0.1453227,
+          0.3021478,
+          0.3250379,
+          0.2544304,
+          0.1437445,
         ],
         "species": "Yellow-rumped Warbler",
       },
       {
         "frequencies": [
-          0.2444282,
-          0.2831344,
-          0.2426758,
-          0.1522264,
+          0.238806,
+          0.2737481,
+          0.2565401,
+          0.2472641,
+        ],
+        "species": "Golden-crowned Kinglet",
+      },
+      {
+        "frequencies": [
+          0.2439024,
+          0.2828528,
+          0.235443,
+          0.1398994,
         ],
         "species": "Ruby-crowned Kinglet",
       },
       {
         "frequencies": [
-          0.1465108,
-          0.1169268,
-          0.1230469,
-          0.1311702,
+          0.1467055,
+          0.1171472,
+          0.1147679,
+          0.1191955,
         ],
         "species": "Red-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.1220314,
-          0.1184573,
-          0.1005859,
-          0.0614429,
+          0.1219512,
+          0.1186646,
+          0.0978903,
+          0.0629991,
         ],
         "species": "Swamp Sparrow",
       },
       {
         "frequencies": [
-          0.0599196,
-          0.117539,
-          0.1303711,
-          0.0818088,
+          0.0604296,
+          0.1174507,
+          0.1253165,
+          0.0789707,
         ],
         "species": "Hermit Thrush",
       },
       {
         "frequencies": [
-          0.0986482,
-          0.0958066,
-          0.0961914,
-          0.0762858,
+          0.0990171,
+          0.0959029,
+          0.0936709,
+          0.0715765,
         ],
         "species": "Brown Creeper",
       },
       {
         "frequencies": [
-          0.1030325,
-          0.0835629,
-          0.081543,
-          0.0849154,
+          0.1033855,
+          0.0840668,
+          0.0805907,
+          0.086365,
         ],
         "species": "Carolina Wren",
       },
       {
         "frequencies": [
-          0.0639386,
-          0.1037649,
-          0.1049805,
-          0.0497066,
+          0.0640699,
+          0.1040971,
+          0.1008439,
+          0.0467317,
         ],
         "species": "White-crowned Sparrow",
       },
       {
         "frequencies": [
-          0.1706248,
-          0.087236,
-          0.0424805,
-          0.016914,
+          0.1703677,
+          0.0867982,
+          0.0400844,
+          0.0162674,
         ],
         "species": "Yellow-bellied Sapsucker",
       },
       {
         "frequencies": [
-          0.0559006,
-          0.0664218,
-          0.065918,
-          0.0652399,
-        ],
-        "species": "Cooper's Hawk",
-      },
-      {
-        "frequencies": [
-          0.0672269,
-          0.0694827,
-          0.0600586,
-          0.0517777,
+          0.0673462,
+          0.0698027,
+          0.0578059,
+          0.047619,
         ],
         "species": "Winter Wren",
       },
       {
         "frequencies": [
-          0.0453051,
-          0.0508111,
-          0.0581055,
-          0.0597169,
+          0.0455042,
+          0.0506829,
+          0.0561181,
+          0.0585626,
         ],
         "species": "Green-winged Teal",
       },
       {
         "frequencies": [
-          0.044209,
-          0.0480563,
-          0.0561523,
-          0.0507421,
+          0.0440481,
+          0.0479514,
+          0.0514768,
+          0.0490979,
         ],
         "species": "Pied-billed Grebe",
       },
       {
         "frequencies": [
-          0.0149799,
-          0.0462198,
-          0.0493164,
-          0.0545392,
+          0.0149254,
+          0.0467375,
+          0.0443038,
+          0.0517598,
         ],
         "species": "American Coot",
       },
       {
         "frequencies": [
-          0.0515163,
-          0.0462198,
-          0.0244141,
-          0.0082844,
+          0.0513287,
+          0.045827,
+          0.0236287,
+          0.0073943,
         ],
         "species": "Blue-headed Vireo",
       },
       {
         "frequencies": [
-          0.0292291,
-          0.0281604,
-          0.0263672,
-          0.0379703,
+          0.0291227,
+          0.0282246,
+          0.0295359,
+          0.0393375,
         ],
         "species": "Common Raven",
       },
       {
         "frequencies": [
-          0.0113263,
-          0.037037,
-          0.0361328,
-          0.0296859,
+          0.011285,
+          0.0376328,
+          0.035865,
+          0.0275067,
         ],
         "species": "Surf Scoter",
       },
       {
         "frequencies": [
-          0.0303252,
-          0.0296908,
-          0.0200195,
-          0.0245081,
+          0.0302148,
+          0.0294385,
+          0.0227848,
+          0.0236616,
         ],
         "species": "Merlin",
       },
       {
         "frequencies": [
-          0.0058458,
-          0.0211203,
-          0.0302734,
-          0.0214014,
+          0.0058245,
+          0.0212443,
+          0.0320675,
+          0.0207039,
         ],
         "species": "White-winged Scoter",
       },
       {
         "frequencies": [
-          0.0116916,
-          0.020202,
-          0.0170898,
-          0.0217466,
+          0.0116491,
+          0.0203338,
+          0.0168776,
+          0.0209997,
         ],
         "species": "Rusty Blackbird",
       },
       {
         "frequencies": [
-          0.0332481,
-          0.0205081,
-          0.0117188,
-          0.0048326,
+          0.033127,
+          0.0206373,
+          0.0109705,
+          0.0050281,
         ],
         "species": "Lincoln's Sparrow",
       },
       {
         "frequencies": [
-          0.0153453,
-          0.0131619,
-          0.0151367,
-          0.0138074,
+          0.0029123,
+          0.0130501,
+          0.0185654,
+          0.0269151,
         ],
-        "species": "Sharp-shinned Hawk",
+        "species": "Pine Siskin",
       },
       {
         "frequencies": [
-          0.0076726,
-          0.0140802,
-          0.0166016,
-          0.013117,
+          0.0080087,
+          0.0139605,
+          0.0156118,
+          0.0133097,
         ],
         "species": "Northern Pintail",
       },
       {
         "frequencies": [
-          0.0182682,
-          0.0146924,
-          0.0136719,
-          0.0031067,
+          0.0182017,
+          0.0145675,
+          0.0139241,
+          0.0041408,
         ],
         "species": "Orange-crowned Warbler",
       },
       {
         "frequencies": [
-          0.0091341,
-          0.0119376,
-          0.0136719,
-          0.013117,
+          0.0091008,
+          0.0118361,
+          0.0130802,
+          0.0124224,
         ],
         "species": "American Pipit",
       },
       {
         "frequencies": [
-          0.0025575,
-          0.0009183,
-          0.0004883,
-          0.0365896,
+          0.0029123,
+          0.0009105,
+          0.0008439,
+          0.0325348,
         ],
         "species": "Broad-billed Hummingbird",
       },
       {
         "frequencies": [
-          0.0179028,
-          0.0082645,
-          0.0048828,
-          0.0017259,
-        ],
-        "species": "Neotropic Cormorant",
-      },
-      {
-        "frequencies": [
-          0.0007307,
-          0.0070401,
-          0.0126953,
-          0.0120815,
+          0.0007281,
+          0.0072838,
+          0.0139241,
+          0.0112393,
         ],
         "species": "Black Scoter",
       },
       {
         "frequencies": [
-          0.0021922,
-          0.0183655,
-          0.0063477,
-          0.0017259,
+          0.0178376,
+          0.0081942,
+          0.0042194,
+          0.0014789,
+        ],
+        "species": "Neotropic Cormorant",
+      },
+      {
+        "frequencies": [
+          0.0021842,
+          0.0182094,
+          0.0054852,
+          0.0014789,
         ],
         "species": "American Avocet",
       },
       {
         "frequencies": [
-          0.0062112,
-          0.0052036,
-          0.0112305,
-          0.0048326,
+          0.0061886,
+          0.0051593,
+          0.0118143,
+          0.0041408,
         ],
         "species": "Little Gull",
       },
       {
         "frequencies": [
-          0.0018268,
-          0.0146924,
-          0.0043945,
-          0.0003452,
+          0.0018202,
+          0.0145675,
+          0.0037975,
+          0.0002958,
         ],
         "species": "Brown Booby",
       },
       {
         "frequencies": [
-          0.0029229,
-          0.0015305,
-          0.0048828,
-          0.0103555,
-        ],
-        "species": "Dunlin",
-      },
-      {
-        "frequencies": [
           0,
           0.0015,
-          0.0004883,
-          0.0162237,
+          0.0004219,
+          0.0139012,
         ],
         "species": "Glossy Ibis",
       },
@@ -5755,8 +5746,8 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
         "frequencies": [
           0,
           0,
-          0.0131836,
-          0.0017259,
+          0.0113924,
+          0.0014789,
         ],
         "species": "Western Kingbird",
       },
@@ -5764,7 +5755,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
     [
       {
         "frequencies": [
-          0.3799334,
+          0.3741965,
           0.3975506,
           0.3951613,
           0.4030724,
@@ -5773,7 +5764,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.169282,
+          0.1675849,
           0.1582666,
           0.1804435,
           0.203365,
@@ -5782,7 +5773,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.1645269,
+          0.161157,
           0.1516722,
           0.1335685,
           0.144477,
@@ -5791,7 +5782,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0456491,
+          0.0449954,
           0.0847857,
           0.0871976,
           0.1192392,
@@ -5800,7 +5791,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0280552,
+          0.0280073,
           0.0395667,
           0.0534274,
           0.0541331,
@@ -5809,7 +5800,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0294817,
+          0.0293848,
           0.0471032,
           0.0453629,
           0.0530358,
@@ -5818,7 +5809,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0233,
+          0.023416,
           0.0240226,
           0.0347782,
           0.0234089,
@@ -5827,7 +5818,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0323348,
+          0.0316804,
           0.0221385,
           0.0257056,
           0.0080468,
@@ -5836,7 +5827,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.020447,
+          0.020202,
           0.0197833,
           0.0196573,
           0.0226774,
@@ -5845,7 +5836,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0175939,
+          0.0169881,
           0.0141309,
           0.0136089,
           0.0270666,
@@ -5854,7 +5845,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0147408,
+          0.0174472,
           0.0178992,
           0.0211694,
           0.0076811,
@@ -5863,7 +5854,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0166429,
+          0.0160698,
           0.0193123,
           0.0095766,
           0.0142648,
@@ -5872,7 +5863,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0175939,
+          0.0174472,
           0.0136599,
           0.0095766,
           0.0098756,
@@ -5881,7 +5872,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0175939,
+          0.0174472,
           0.0136599,
           0.0055444,
           0.0058522,
@@ -5890,7 +5881,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0023776,
+          0.0022957,
           0.014602,
           0.0050403,
           0.0179225,
@@ -5899,7 +5890,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0028531,
+          0.0027548,
           0.0169571,
           0.0131048,
           0.0069495,
@@ -5917,7 +5908,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0080837,
+          0.0078053,
           0.0113048,
           0.0141129,
           0.0032919,
@@ -5935,15 +5926,6 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0123633,
-          0.0075365,
-          0.0050403,
-          0.0043892,
-        ],
-        "species": "Black Scoter",
-      },
-      {
-        "frequencies": [
           0,
           0.0009421,
           0.0120968,
@@ -5953,7 +5935,16 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0023776,
+          0.0119376,
+          0.0075365,
+          0.0050403,
+          0.0043892,
+        ],
+        "species": "Black Scoter",
+      },
+      {
+        "frequencies": [
+          0.0022957,
           0.0023552,
           0.0015,
           0.020117,
@@ -5962,7 +5953,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0023776,
+          0.0022957,
           0.0108337,
           0.0055444,
           0.006218,
@@ -5980,7 +5971,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
       {
         "frequencies": [
-          0.0047551,
+          0.0045914,
           0.0015,
           0.0110887,
           0.0007315,
@@ -6054,7 +6045,7 @@ exports[`buildYearlyRoadmap > matches snapshot 2`] = `
       },
     ],
   ],
-  "numTotalSpecies": 240,
+  "numTotalSpecies": 239,
 }
 `;
 
@@ -6226,7 +6217,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.5865154,
           0.6258755,
           0.6438941,
-          0.7052813,
+          0.7053204,
         ],
         "species": "Red-winged Blackbird",
       },
@@ -6235,7 +6226,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.5710233,
           0.5939689,
           0.6345004,
-          0.6649416,
+          0.6649861,
         ],
         "species": "Northern Cardinal",
       },
@@ -6244,7 +6235,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.5889156,
           0.5931907,
           0.5779249,
-          0.5766985,
+          0.576622,
         ],
         "species": "Song Sparrow",
       },
@@ -6253,7 +6244,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.5795331,
           0.5842412,
           0.5627669,
-          0.5724522,
+          0.572509,
         ],
         "species": "Canada Goose",
       },
@@ -6262,7 +6253,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.4863626,
           0.518677,
           0.529889,
-          0.5522824,
+          0.5522091,
         ],
         "species": "European Starling",
       },
@@ -6271,7 +6262,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.4165394,
           0.4715953,
           0.4395816,
-          0.4096338,
+          0.4095794,
         ],
         "species": "Ring-billed Gull",
       },
@@ -6280,7 +6271,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.3982108,
           0.3929961,
           0.3943211,
-          0.415207,
+          0.4151519,
         ],
         "species": "Mallard",
       },
@@ -6289,7 +6280,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.2267074,
           0.3690661,
           0.4225021,
-          0.4276805,
+          0.4277564,
         ],
         "species": "Northern Flicker",
       },
@@ -6298,7 +6289,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.3216234,
           0.288716,
           0.2717763,
-          0.2929936,
+          0.2929548,
         ],
         "species": "Turkey Vulture",
       },
@@ -6307,7 +6298,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.1841588,
           0.2747082,
           0.3104184,
-          0.3565552,
+          0.3565079,
         ],
         "species": "Brown-headed Cowbird",
       },
@@ -6316,7 +6307,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.1725944,
           0.2250973,
           0.2055935,
-          0.1759554,
+          0.1759321,
         ],
         "species": "Double-crested Cormorant",
       },
@@ -6325,7 +6316,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.1913594,
           0.2177043,
           0.1863792,
-          0.1738323,
+          0.1738092,
         ],
         "species": "Eastern Phoebe",
       },
@@ -6334,7 +6325,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.1828497,
           0.1669261,
           0.1912895,
-          0.1837845,
+          0.1837601,
         ],
         "species": "Red-tailed Hawk",
       },
@@ -6343,7 +6334,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.1285184,
           0.1785992,
           0.1564902,
-          0.1244692,
+          0.1244527,
         ],
         "species": "Brown Creeper",
       },
@@ -6352,7 +6343,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.1289548,
           0.1297665,
           0.1161401,
-          0.1244692,
+          0.1244527,
         ],
         "species": "Wood Duck",
       },
@@ -6361,7 +6352,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
           0.110408,
           0.12607,
           0.1276687,
-          0.1224788,
+          0.1224625,
         ],
         "species": "Osprey",
       },
@@ -6369,189 +6360,189 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
     [
       {
         "frequencies": [
-          0.7834438,
+          0.7834731,
           0.7978391,
-          0.7904826,
+          0.790553,
           0.7584899,
         ],
         "species": "American Robin",
       },
       {
         "frequencies": [
-          0.7006628,
+          0.7007033,
           0.7020307,
-          0.6951404,
+          0.6952429,
           0.6668315,
         ],
         "species": "Red-winged Blackbird",
       },
       {
         "frequencies": [
-          0.6687407,
+          0.6687855,
           0.6521739,
-          0.6462082,
+          0.6463271,
           0.5975931,
         ],
         "species": "Northern Cardinal",
       },
       {
         "frequencies": [
-          0.5898823,
+          0.5899378,
           0.5938558,
-          0.5994619,
+          0.5995966,
           0.5703924,
         ],
         "species": "Song Sparrow",
       },
       {
         "frequencies": [
-          0.5457866,
+          0.5457127,
           0.5468628,
-          0.5611233,
+          0.5609346,
           0.5395648,
         ],
         "species": "European Starling",
       },
       {
         "frequencies": [
-          0.5057487,
+          0.5056803,
           0.5364488,
-          0.5390953,
+          0.5390822,
           0.4840092,
         ],
         "species": "Common Grackle",
       },
       {
         "frequencies": [
-          0.4377113,
+          0.4376522,
           0.5204374,
-          0.5448125,
+          0.5449655,
           0.4673591,
         ],
         "species": "Northern Yellow Warbler",
       },
       {
         "frequencies": [
-          0.3418098,
+          0.3417636,
           0.5016923,
-          0.581806,
+          0.5819465,
           0.5379163,
         ],
         "species": "Gray Catbird",
       },
       {
         "frequencies": [
-          0.3564182,
+          0.35637,
           0.5481645,
-          0.5633092,
+          0.563456,
           0.4366963,
         ],
         "species": "Baltimore Oriole",
       },
       {
         "frequencies": [
-          0.3965914,
+          0.3965377,
           0.4047123,
-          0.4072642,
+          0.4072953,
           0.3710847,
         ],
         "species": "Red-bellied Woodpecker",
       },
       {
         "frequencies": [
-          0.4375761,
+          0.4376522,
           0.3898724,
-          0.3527829,
+          0.3526643,
           0.3008572,
         ],
         "species": "Chipping Sparrow",
       },
       {
         "frequencies": [
-          0.3666982,
+          0.3666486,
           0.3392346,
-          0.3364722,
+          0.3363591,
           0.2980547,
         ],
         "species": "Brown-headed Cowbird",
       },
       {
         "frequencies": [
-          0.2671446,
+          0.2671085,
           0.3158032,
-          0.3317639,
+          0.3318205,
           0.3151995,
         ],
         "species": "Northern House Wren",
       },
       {
         "frequencies": [
-          0.2860814,
+          0.2860427,
           0.261911,
-          0.2868673,
+          0.286939,
           0.2537092,
         ],
         "species": "Tree Swallow",
       },
       {
         "frequencies": [
-          0.1863925,
+          0.1863673,
           0.2728456,
-          0.3211703,
+          0.3212305,
           0.2701945,
         ],
         "species": "Eastern Warbling Vireo",
       },
       {
         "frequencies": [
-          0.2909509,
+          0.2909115,
           0.2770112,
-          0.2666891,
+          0.2665994,
           0.202275,
         ],
         "species": "Turkey Vulture",
       },
       {
         "frequencies": [
-          0.1821994,
+          0.1821747,
           0.2715439,
-          0.2239785,
+          0.2239032,
           0.1333663,
         ],
         "species": "Rose-breasted Grosbeak",
       },
       {
         "frequencies": [
-          0.1558231,
+          0.155802,
           0.1569904,
-          0.1531865,
+          0.153135,
           0.1264425,
         ],
         "species": "Eastern Phoebe",
       },
       {
         "frequencies": [
-          0.1037468,
+          0.1037328,
           0.1461859,
-          0.165966,
+          0.1660783,
           0.1434224,
         ],
         "species": "Chimney Swift",
       },
       {
         "frequencies": [
-          0.111051,
+          0.111036,
           0.1275709,
-          0.137212,
+          0.1371659,
           0.1086383,
         ],
         "species": "Spotted Sandpiper",
       },
       {
         "frequencies": [
-          0.1209252,
+          0.1209088,
           0.1191096,
-          0.1309904,
+          0.1309464,
           0.1091329,
         ],
         "species": "Northern Rough-winged Swallow",
@@ -6817,7 +6808,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.7200489,
-          0.7025932,
+          0.702834,
           0.6905921,
           0.6314969,
         ],
@@ -6826,7 +6817,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.4816626,
-          0.4562399,
+          0.4566802,
           0.4797242,
           0.4332121,
         ],
@@ -6835,7 +6826,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.3378158,
-          0.3375203,
+          0.3376518,
           0.3150852,
           0.2136175,
         ],
@@ -6844,7 +6835,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.2396088,
-          0.2585089,
+          0.2582996,
           0.2420925,
           0.2814449,
         ],
@@ -6853,7 +6844,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1801141,
-          0.1746353,
+          0.1744939,
           0.2137064,
           0.222973,
         ],
@@ -6862,7 +6853,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1691117,
-          0.1794976,
+          0.1797571,
           0.18897,
           0.2066008,
         ],
@@ -6871,7 +6862,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1829666,
-          0.1859806,
+          0.18583,
           0.1540957,
           0.1580042,
         ],
@@ -6880,7 +6871,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1381418,
-          0.1730146,
+          0.1728745,
           0.1618005,
           0.1834719,
         ],
@@ -6889,7 +6880,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1577017,
-          0.1628849,
+          0.162753,
           0.1731549,
           0.162422,
         ],
@@ -6898,7 +6889,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1560717,
-          0.1636953,
+          0.1635628,
           0.1670722,
           0.16658,
         ],
@@ -6907,7 +6898,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1202119,
-          0.143436,
+          0.1437247,
           0.1277372,
           0.14579,
         ],
@@ -6916,7 +6907,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1528117,
-          0.1426256,
+          0.1425101,
           0.1289538,
           0.1070686,
         ],
@@ -6925,7 +6916,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1173594,
-          0.1426256,
+          0.142915,
           0.1301703,
           0.137474,
         ],
@@ -6934,7 +6925,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       {
         "frequencies": [
           0.1067645,
-          0.1175041,
+          0.1178138,
           0.1127332,
           0.1114865,
         ],
@@ -6944,100 +6935,100 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
     [
       {
         "frequencies": [
-          0.506999,
+          0.5071672,
           0.5605031,
           0.6738274,
-          0.625183,
+          0.6252194,
         ],
         "species": "Blue Jay",
       },
       {
         "frequencies": [
-          0.528508,
+          0.5283276,
           0.5387492,
           0.5760831,
-          0.5745242,
+          0.5743125,
         ],
         "species": "Black-capped Chickadee",
       },
       {
         "frequencies": [
-          0.4175487,
+          0.4177474,
           0.4517335,
           0.4833512,
-          0.4740849,
+          0.4742539,
         ],
         "species": "Downy Woodpecker",
       },
       {
         "frequencies": [
-          0.2932742,
+          0.2935154,
           0.3419443,
           0.3920516,
-          0.3434846,
+          0.3434757,
         ],
         "species": "Northern Flicker",
       },
       {
         "frequencies": [
-          0.3014681,
+          0.3017065,
           0.3334466,
           0.3501611,
-          0.349634,
+          0.3493271,
         ],
         "species": "White-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.3086378,
+          0.3085324,
           0.2712441,
           0.2517007,
-          0.2418741,
+          0.2419544,
         ],
         "species": "Great Blue Heron",
       },
       {
         "frequencies": [
-          0.2424036,
+          0.2423208,
           0.2239973,
           0.1772288,
-          0.1756955,
+          0.1755413,
         ],
         "species": "Double-crested Cormorant",
       },
       {
         "frequencies": [
-          0.1905087,
+          0.1904437,
           0.2005438,
           0.2126745,
-          0.1481698,
+          0.1483324,
         ],
         "species": "Belted Kingfisher",
       },
       {
         "frequencies": [
-          0.1686582,
+          0.1686007,
           0.1434398,
           0.1489438,
-          0.149634,
+          0.1497952,
         ],
         "species": "Rock Pigeon",
       },
       {
         "frequencies": [
-          0.1171048,
+          0.1170648,
           0.1675731,
           0.1460795,
-          0.1224012,
+          0.1225863,
         ],
         "species": "Magnolia Warbler",
       },
       {
         "frequencies": [
-          0.1259816,
+          0.1259386,
           0.1335826,
           0.1271035,
-          0.1118594,
+          0.1123464,
         ],
         "species": "Wood Duck",
       },
@@ -7045,91 +7036,91 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
     [
       {
         "frequencies": [
-          0.6097917,
-          0.577288,
-          0.5361328,
-          0.5274422,
+          0.608664,
+          0.5769347,
+          0.5324895,
+          0.5332742,
         ],
         "species": "Blue Jay",
       },
       {
         "frequencies": [
-          0.5696018,
-          0.5482094,
-          0.5317383,
-          0.553331,
+          0.5693484,
+          0.5468892,
+          0.5240506,
+          0.5560485,
         ],
         "species": "Black-capped Chickadee",
       },
       {
         "frequencies": [
-          0.4621849,
-          0.4713805,
-          0.4902344,
-          0.4929237,
+          0.4615945,
+          0.4710167,
+          0.478903,
+          0.4776693,
         ],
         "species": "American Crow",
       },
       {
         "frequencies": [
-          0.38692,
-          0.3872054,
-          0.3574219,
-          0.3624439,
+          0.3869676,
+          0.3869499,
+          0.356962,
+          0.3670512,
         ],
         "species": "Red-bellied Woodpecker",
       },
       {
         "frequencies": [
-          0.3741323,
-          0.3847567,
-          0.34375,
-          0.2954781,
+          0.3745905,
+          0.385736,
+          0.3565401,
+          0.2937001,
         ],
         "species": "White-throated Sparrow",
       },
       {
         "frequencies": [
-          0.3237121,
-          0.3235384,
-          0.3032227,
-          0.3610632,
+          0.3243538,
+          0.3229135,
+          0.2983122,
+          0.3549246,
         ],
         "species": "White-breasted Nuthatch",
       },
       {
         "frequencies": [
-          0.2374863,
-          0.2739516,
-          0.269043,
-          0.2606144,
-        ],
-        "species": "Golden-crowned Kinglet",
-      },
-      {
-        "frequencies": [
-          0.3028864,
-          0.3244567,
-          0.2563477,
-          0.1453227,
+          0.3021478,
+          0.3250379,
+          0.2544304,
+          0.1437445,
         ],
         "species": "Yellow-rumped Warbler",
       },
       {
         "frequencies": [
-          0.2444282,
-          0.2831344,
-          0.2426758,
-          0.1522264,
+          0.238806,
+          0.2737481,
+          0.2565401,
+          0.2472641,
+        ],
+        "species": "Golden-crowned Kinglet",
+      },
+      {
+        "frequencies": [
+          0.2439024,
+          0.2828528,
+          0.235443,
+          0.1398994,
         ],
         "species": "Ruby-crowned Kinglet",
       },
       {
         "frequencies": [
-          0.1465108,
-          0.1169268,
-          0.1230469,
-          0.1311702,
+          0.1467055,
+          0.1171472,
+          0.1147679,
+          0.1191955,
         ],
         "species": "Red-breasted Nuthatch",
       },
@@ -7137,7 +7128,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
     [
       {
         "frequencies": [
-          0.3799334,
+          0.3741965,
           0.3975506,
           0.3951613,
           0.4030724,
@@ -7146,7 +7137,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       },
       {
         "frequencies": [
-          0.169282,
+          0.1675849,
           0.1582666,
           0.1804435,
           0.203365,
@@ -7155,7 +7146,7 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
       },
       {
         "frequencies": [
-          0.1645269,
+          0.161157,
           0.1516722,
           0.1335685,
           0.144477,
@@ -7203,5 +7194,2044 @@ exports[`buildYearlyRoadmap > matches snapshot 3`] = `
     ],
   ],
   "numTotalSpecies": 70,
+}
+`;
+
+exports[`buildYearlyRoadmap > matches snapshot 4`] = `
+{
+  "monthlyBreakdown": [
+    [
+      {
+        "frequencies": [
+          0.3792581,
+          0.3713481,
+          0.4321125,
+          0.4350299,
+        ],
+        "species": "Dark-eyed Junco",
+      },
+      {
+        "frequencies": [
+          0.1670452,
+          0.1714185,
+          0.1875694,
+          0.195509,
+        ],
+        "species": "Hairy Woodpecker",
+      },
+      {
+        "frequencies": [
+          0.1127933,
+          0.157339,
+          0.1439142,
+          0.147006,
+        ],
+        "species": "Common Goldeneye",
+      },
+      {
+        "frequencies": [
+          0.1286904,
+          0.1182682,
+          0.1465039,
+          0.1377246,
+        ],
+        "species": "American Tree Sparrow",
+      },
+      {
+        "frequencies": [
+          0.0802422,
+          0.1017247,
+          0.1109878,
+          0.111976,
+        ],
+        "species": "Greater Scaup",
+      },
+      {
+        "frequencies": [
+          0.0681302,
+          0.0869412,
+          0.09101,
+          0.0931138,
+        ],
+        "species": "Redhead",
+      },
+      {
+        "frequencies": [
+          0.0820086,
+          0.092221,
+          0.0836108,
+          0.0802395,
+        ],
+        "species": "Great Black-backed Gull",
+      },
+      {
+        "frequencies": [
+          0.0338128,
+          0.0682858,
+          0.0850906,
+          0.1020958,
+        ],
+        "species": "Canvasback",
+      },
+      {
+        "frequencies": [
+          0.0499621,
+          0.0549102,
+          0.0540141,
+          0.054491,
+        ],
+        "species": "American Black Duck",
+      },
+      {
+        "frequencies": [
+          0.0275044,
+          0.0524463,
+          0.0669626,
+          0.0661677,
+        ],
+        "species": "Tundra Swan",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.4363636,
+          0.4429799,
+          0.4814278,
+          0.4097198,
+        ],
+        "species": "Downy Woodpecker",
+      },
+      {
+        "frequencies": [
+          0.4020661,
+          0.4759312,
+          0.4932053,
+          0.3472863,
+        ],
+        "species": "Dark-eyed Junco",
+      },
+      {
+        "frequencies": [
+          0.2119835,
+          0.2524355,
+          0.2895452,
+          0.2213551,
+        ],
+        "species": "Tufted Titmouse",
+      },
+      {
+        "frequencies": [
+          0.1880165,
+          0.1979943,
+          0.2288458,
+          0.1617595,
+        ],
+        "species": "Hairy Woodpecker",
+      },
+      {
+        "frequencies": [
+          0.15,
+          0.1040115,
+          0.0978438,
+          0.1716921,
+        ],
+        "species": "Common Merganser",
+      },
+      {
+        "frequencies": [
+          0.1177686,
+          0.1406877,
+          0.1579996,
+          0.1007449,
+        ],
+        "species": "Red-breasted Nuthatch",
+      },
+      {
+        "frequencies": [
+          0.135124,
+          0.1361032,
+          0.1297336,
+          0.1131607,
+        ],
+        "species": "American Tree Sparrow",
+      },
+      {
+        "frequencies": [
+          0.1475207,
+          0.1054441,
+          0.0858851,
+          0.1507627,
+        ],
+        "species": "Common Goldeneye",
+      },
+      {
+        "frequencies": [
+          0.1219008,
+          0.0830946,
+          0.065954,
+          0.1358638,
+        ],
+        "species": "Greater Scaup",
+      },
+      {
+        "frequencies": [
+          0.1070248,
+          0.0679083,
+          0.060337,
+          0.1163533,
+        ],
+        "species": "Canvasback",
+      },
+      {
+        "frequencies": [
+          0.0954545,
+          0.0584527,
+          0.0496467,
+          0.0908123,
+        ],
+        "species": "Great Black-backed Gull",
+      },
+      {
+        "frequencies": [
+          0.0698347,
+          0.0484241,
+          0.0507338,
+          0.0783966,
+        ],
+        "species": "Tundra Swan",
+      },
+      {
+        "frequencies": [
+          0.0681818,
+          0.0515759,
+          0.0418554,
+          0.0709471,
+        ],
+        "species": "Bald Eagle",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.5115616,
+          0.5015515,
+          0.5170532,
+          0.5056455,
+        ],
+        "species": "American Crow",
+      },
+      {
+        "frequencies": [
+          0.3427304,
+          0.3842031,
+          0.4005457,
+          0.4331953,
+        ],
+        "species": "Ring-billed Gull",
+      },
+      {
+        "frequencies": [
+          0.1685144,
+          0.1737659,
+          0.1972715,
+          0.1842303,
+        ],
+        "species": "Red-tailed Hawk",
+      },
+      {
+        "frequencies": [
+          0.1396896,
+          0.1210155,
+          0.1495225,
+          0.1810312,
+        ],
+        "species": "Bufflehead",
+      },
+      {
+        "frequencies": [
+          0.1653468,
+          0.1320169,
+          0.1402456,
+          0.1232593,
+        ],
+        "species": "Common Merganser",
+      },
+      {
+        "frequencies": [
+          0.0750713,
+          0.1021157,
+          0.1598909,
+          0.1469703,
+        ],
+        "species": "Hooded Merganser",
+      },
+      {
+        "frequencies": [
+          0.0468799,
+          0.0880113,
+          0.1396999,
+          0.1462175,
+        ],
+        "species": "Ring-necked Duck",
+      },
+      {
+        "frequencies": [
+          0.1032626,
+          0.0789845,
+          0.091678,
+          0.0705683,
+        ],
+        "species": "Redhead",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.5865154,
+          0.6258755,
+          0.6438941,
+          0.7053204,
+        ],
+        "species": "Red-winged Blackbird",
+      },
+      {
+        "frequencies": [
+          0.5710233,
+          0.5939689,
+          0.6345004,
+          0.6649861,
+        ],
+        "species": "Northern Cardinal",
+      },
+      {
+        "frequencies": [
+          0.5889156,
+          0.5931907,
+          0.5779249,
+          0.576622,
+        ],
+        "species": "Song Sparrow",
+      },
+      {
+        "frequencies": [
+          0.4863626,
+          0.518677,
+          0.529889,
+          0.5522091,
+        ],
+        "species": "European Starling",
+      },
+      {
+        "frequencies": [
+          0.4165394,
+          0.4715953,
+          0.4395816,
+          0.4095794,
+        ],
+        "species": "Ring-billed Gull",
+      },
+      {
+        "frequencies": [
+          0.2267074,
+          0.3690661,
+          0.4225021,
+          0.4277564,
+        ],
+        "species": "Northern Flicker",
+      },
+      {
+        "frequencies": [
+          0.3216234,
+          0.288716,
+          0.2717763,
+          0.2929548,
+        ],
+        "species": "Turkey Vulture",
+      },
+      {
+        "frequencies": [
+          0.1841588,
+          0.2747082,
+          0.3104184,
+          0.3565079,
+        ],
+        "species": "Brown-headed Cowbird",
+      },
+      {
+        "frequencies": [
+          0.1725944,
+          0.2250973,
+          0.2055935,
+          0.1759321,
+        ],
+        "species": "Double-crested Cormorant",
+      },
+      {
+        "frequencies": [
+          0.1913594,
+          0.2177043,
+          0.1863792,
+          0.1738092,
+        ],
+        "species": "Eastern Phoebe",
+      },
+      {
+        "frequencies": [
+          0.0122191,
+          0.0941634,
+          0.2559778,
+          0.3642033,
+        ],
+        "species": "Ruby-crowned Kinglet",
+      },
+      {
+        "frequencies": [
+          0.1828497,
+          0.1669261,
+          0.1912895,
+          0.1837601,
+        ],
+        "species": "Red-tailed Hawk",
+      },
+      {
+        "frequencies": [
+          0.1998691,
+          0.2274319,
+          0.1686593,
+          0.0960594,
+        ],
+        "species": "Golden-crowned Kinglet",
+      },
+      {
+        "frequencies": [
+          0.2120882,
+          0.2007782,
+          0.1601196,
+          0.0817301,
+        ],
+        "species": "Bufflehead",
+      },
+      {
+        "frequencies": [
+          0.1285184,
+          0.1785992,
+          0.1564902,
+          0.1244527,
+        ],
+        "species": "Brown Creeper",
+      },
+      {
+        "frequencies": [
+          0.153393,
+          0.1733463,
+          0.1176345,
+          0.066074,
+        ],
+        "species": "Red-breasted Merganser",
+      },
+      {
+        "frequencies": [
+          0.1289548,
+          0.1297665,
+          0.1161401,
+          0.1244527,
+        ],
+        "species": "Wood Duck",
+      },
+      {
+        "frequencies": [
+          0.110408,
+          0.12607,
+          0.1276687,
+          0.1224625,
+        ],
+        "species": "Osprey",
+      },
+      {
+        "frequencies": [
+          0.1455379,
+          0.1223735,
+          0.0954313,
+          0.0530715,
+        ],
+        "species": "Ring-necked Duck",
+      },
+      {
+        "frequencies": [
+          0.1162994,
+          0.1070039,
+          0.1073868,
+          0.0663394,
+        ],
+        "species": "Pied-billed Grebe",
+      },
+      {
+        "frequencies": [
+          0.0687323,
+          0.1293774,
+          0.1240393,
+          0.0691256,
+        ],
+        "species": "Yellow-bellied Sapsucker",
+      },
+      {
+        "frequencies": [
+          0.0150556,
+          0.0678988,
+          0.1101623,
+          0.1501924,
+        ],
+        "species": "Hermit Thrush",
+      },
+      {
+        "frequencies": [
+          0.0292385,
+          0.0669261,
+          0.1058924,
+          0.1126443,
+        ],
+        "species": "Eastern Towhee",
+      },
+      {
+        "frequencies": [
+          0.0528038,
+          0.0945525,
+          0.0977797,
+          0.0574499,
+        ],
+        "species": "Common Loon",
+      },
+      {
+        "frequencies": [
+          0.0669867,
+          0.0653696,
+          0.0755764,
+          0.0744328,
+        ],
+        "species": "Cooper's Hawk",
+      },
+      {
+        "frequencies": [
+          0.0809513,
+          0.0688716,
+          0.0691716,
+          0.0538676,
+        ],
+        "species": "Gadwall",
+      },
+      {
+        "frequencies": [
+          0.0250927,
+          0.0663424,
+          0.0839026,
+          0.0869046,
+        ],
+        "species": "Field Sparrow",
+      },
+      {
+        "frequencies": [
+          0.071787,
+          0.0787938,
+          0.0572161,
+          0.0273318,
+        ],
+        "species": "Horned Grebe",
+      },
+      {
+        "frequencies": [
+          0.0667685,
+          0.0548638,
+          0.0574295,
+          0.0558578,
+        ],
+        "species": "Bald Eagle",
+      },
+      {
+        "frequencies": [
+          0.0538948,
+          0.0566148,
+          0.0557216,
+          0.0627571,
+        ],
+        "species": "Pileated Woodpecker",
+      },
+      {
+        "frequencies": [
+          0.0290203,
+          0.0509728,
+          0.0700256,
+          0.069391,
+        ],
+        "species": "Purple Finch",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.7834731,
+          0.7978391,
+          0.790553,
+          0.7584899,
+        ],
+        "species": "American Robin",
+      },
+      {
+        "frequencies": [
+          0.7007033,
+          0.7020307,
+          0.6952429,
+          0.6668315,
+        ],
+        "species": "Red-winged Blackbird",
+      },
+      {
+        "frequencies": [
+          0.6687855,
+          0.6521739,
+          0.6463271,
+          0.5975931,
+        ],
+        "species": "Northern Cardinal",
+      },
+      {
+        "frequencies": [
+          0.5899378,
+          0.5938558,
+          0.5995966,
+          0.5703924,
+        ],
+        "species": "Song Sparrow",
+      },
+      {
+        "frequencies": [
+          0.5457127,
+          0.5468628,
+          0.5609346,
+          0.5395648,
+        ],
+        "species": "European Starling",
+      },
+      {
+        "frequencies": [
+          0.5056803,
+          0.5364488,
+          0.5390822,
+          0.4840092,
+        ],
+        "species": "Common Grackle",
+      },
+      {
+        "frequencies": [
+          0.4376522,
+          0.5204374,
+          0.5449655,
+          0.4673591,
+        ],
+        "species": "Northern Yellow Warbler",
+      },
+      {
+        "frequencies": [
+          0.3417636,
+          0.5016923,
+          0.5819465,
+          0.5379163,
+        ],
+        "species": "Gray Catbird",
+      },
+      {
+        "frequencies": [
+          0.35637,
+          0.5481645,
+          0.563456,
+          0.4366963,
+        ],
+        "species": "Baltimore Oriole",
+      },
+      {
+        "frequencies": [
+          0.3965377,
+          0.4047123,
+          0.4072953,
+          0.3710847,
+        ],
+        "species": "Red-bellied Woodpecker",
+      },
+      {
+        "frequencies": [
+          0.4376522,
+          0.3898724,
+          0.3526643,
+          0.3008572,
+        ],
+        "species": "Chipping Sparrow",
+      },
+      {
+        "frequencies": [
+          0.3666486,
+          0.3392346,
+          0.3363591,
+          0.2980547,
+        ],
+        "species": "Brown-headed Cowbird",
+      },
+      {
+        "frequencies": [
+          0.2671085,
+          0.3158032,
+          0.3318205,
+          0.3151995,
+        ],
+        "species": "Northern House Wren",
+      },
+      {
+        "frequencies": [
+          0.2860427,
+          0.261911,
+          0.286939,
+          0.2537092,
+        ],
+        "species": "Tree Swallow",
+      },
+      {
+        "frequencies": [
+          0.1863673,
+          0.2728456,
+          0.3212305,
+          0.2701945,
+        ],
+        "species": "Eastern Warbling Vireo",
+      },
+      {
+        "frequencies": [
+          0.2909115,
+          0.2770112,
+          0.2665994,
+          0.202275,
+        ],
+        "species": "Turkey Vulture",
+      },
+      {
+        "frequencies": [
+          0.3734109,
+          0.3353293,
+          0.2018827,
+          0.0351137,
+        ],
+        "species": "Yellow-rumped Warbler",
+      },
+      {
+        "frequencies": [
+          0.0976467,
+          0.2137464,
+          0.2815599,
+          0.2588197,
+        ],
+        "species": "Common Yellowthroat",
+      },
+      {
+        "frequencies": [
+          0.4239924,
+          0.294064,
+          0.1053959,
+          0.0138477,
+        ],
+        "species": "White-throated Sparrow",
+      },
+      {
+        "frequencies": [
+          0.1821747,
+          0.2715439,
+          0.2239032,
+          0.1333663,
+        ],
+        "species": "Rose-breasted Grosbeak",
+      },
+      {
+        "frequencies": [
+          0.0722207,
+          0.1468368,
+          0.2437384,
+          0.2514013,
+        ],
+        "species": "Great Crested Flycatcher",
+      },
+      {
+        "frequencies": [
+          0.0539627,
+          0.1690966,
+          0.2597075,
+          0.1773821,
+        ],
+        "species": "American Redstart",
+      },
+      {
+        "frequencies": [
+          0.0181228,
+          0.0971101,
+          0.2336527,
+          0.2889878,
+        ],
+        "species": "Red-eyed Vireo",
+      },
+      {
+        "frequencies": [
+          0.2964566,
+          0.2212965,
+          0.0912758,
+          0.0028025,
+        ],
+        "species": "Palm Warbler",
+      },
+      {
+        "frequencies": [
+          0.155802,
+          0.1569904,
+          0.153135,
+          0.1264425,
+        ],
+        "species": "Eastern Phoebe",
+      },
+      {
+        "frequencies": [
+          0.1037328,
+          0.1461859,
+          0.1660783,
+          0.1434224,
+        ],
+        "species": "Chimney Swift",
+      },
+      {
+        "frequencies": [
+          0.1973222,
+          0.2047644,
+          0.0904354,
+          0.0065941,
+        ],
+        "species": "White-crowned Sparrow",
+      },
+      {
+        "frequencies": [
+          0.0470652,
+          0.1644103,
+          0.211296,
+          0.0713815,
+        ],
+        "species": "Magnolia Warbler",
+      },
+      {
+        "frequencies": [
+          0.111036,
+          0.1275709,
+          0.1371659,
+          0.1086383,
+        ],
+        "species": "Spotted Sandpiper",
+      },
+      {
+        "frequencies": [
+          0.1209088,
+          0.1191096,
+          0.1309464,
+          0.1091329,
+        ],
+        "species": "Northern Rough-winged Swallow",
+      },
+      {
+        "frequencies": [
+          0.0543684,
+          0.172351,
+          0.1870903,
+          0.0661062,
+        ],
+        "species": "Chestnut-sided Warbler",
+      },
+      {
+        "frequencies": [
+          0.1555315,
+          0.1667534,
+          0.1174987,
+          0.0398945,
+        ],
+        "species": "Black-throated Green Warbler",
+      },
+      {
+        "frequencies": [
+          0.1850149,
+          0.1868003,
+          0.0919482,
+          0.0097263,
+        ],
+        "species": "Nashville Warbler",
+      },
+      {
+        "frequencies": [
+          0.1854206,
+          0.1772976,
+          0.0956463,
+          0.0117046,
+        ],
+        "species": "Black-and-white Warbler",
+      },
+      {
+        "frequencies": [
+          0.078442,
+          0.1123405,
+          0.1301059,
+          0.1121002,
+        ],
+        "species": "Wood Thrush",
+      },
+      {
+        "frequencies": [
+          0.1288883,
+          0.1101276,
+          0.1057321,
+          0.0870425,
+        ],
+        "species": "Swamp Sparrow",
+      },
+      {
+        "frequencies": [
+          0.1113065,
+          0.1650612,
+          0.1257354,
+          0.0140125,
+        ],
+        "species": "Black-throated Blue Warbler",
+      },
+      {
+        "frequencies": [
+          0.0684339,
+          0.1359021,
+          0.1331316,
+          0.0502803,
+        ],
+        "species": "Blackburnian Warbler",
+      },
+      {
+        "frequencies": [
+          0.0837165,
+          0.08956,
+          0.1023701,
+          0.1104517,
+        ],
+        "species": "Eastern Bluebird",
+      },
+      {
+        "frequencies": [
+          0.0620774,
+          0.1163759,
+          0.1324592,
+          0.053907,
+        ],
+        "species": "Least Flycatcher",
+      },
+      {
+        "frequencies": [
+          0.0934542,
+          0.1387659,
+          0.1158178,
+          0.0145071,
+        ],
+        "species": "Northern Parula",
+      },
+      {
+        "frequencies": [
+          0.0927779,
+          0.0839625,
+          0.0907716,
+          0.0873722,
+        ],
+        "species": "Common Tern",
+      },
+      {
+        "frequencies": [
+          0.019881,
+          0.0792762,
+          0.172466,
+          0.0736894,
+        ],
+        "species": "Tennessee Warbler",
+      },
+      {
+        "frequencies": [
+          0.1145523,
+          0.0768029,
+          0.0684149,
+          0.0644576,
+        ],
+        "species": "Brown Thrasher",
+      },
+      {
+        "frequencies": [
+          0.0674872,
+          0.103749,
+          0.0806858,
+          0.041543,
+        ],
+        "species": "Ovenbird",
+      },
+      {
+        "frequencies": [
+          0.0045983,
+          0.0781047,
+          0.1534712,
+          0.05061,
+        ],
+        "species": "Bay-breasted Warbler",
+      },
+      {
+        "frequencies": [
+          0.1004869,
+          0.0670398,
+          0.0558077,
+          0.0548961,
+        ],
+        "species": "Eastern Towhee",
+      },
+      {
+        "frequencies": [
+          0.0233973,
+          0.0850039,
+          0.1037149,
+          0.0656116,
+        ],
+        "species": "Scarlet Tanager",
+      },
+      {
+        "frequencies": [
+          0.1061672,
+          0.0928144,
+          0.058161,
+          0.019123,
+        ],
+        "species": "Blue-headed Vireo",
+      },
+      {
+        "frequencies": [
+          0.090614,
+          0.0738089,
+          0.0680787,
+          0.041543,
+        ],
+        "species": "Blue-gray Gnatcatcher",
+      },
+      {
+        "frequencies": [
+          0.0666757,
+          0.114163,
+          0.0820306,
+          0.0093966,
+        ],
+        "species": "Cape May Warbler",
+      },
+      {
+        "frequencies": [
+          0.0123073,
+          0.0605311,
+          0.1148092,
+          0.0580284,
+        ],
+        "species": "Swainson's Thrush",
+      },
+      {
+        "frequencies": [
+          0.0515283,
+          0.0527206,
+          0.0638763,
+          0.0598417,
+        ],
+        "species": "Pileated Woodpecker",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.7720565,
+          0.7877152,
+          0.7602199,
+          0.7599152,
+        ],
+        "species": "American Robin",
+      },
+      {
+        "frequencies": [
+          0.4963893,
+          0.4981438,
+          0.50292,
+          0.4810778,
+        ],
+        "species": "Gray Catbird",
+      },
+      {
+        "frequencies": [
+          0.4706436,
+          0.4552818,
+          0.4366197,
+          0.4147744,
+        ],
+        "species": "Common Grackle",
+      },
+      {
+        "frequencies": [
+          0.4235479,
+          0.4225447,
+          0.3964273,
+          0.3272782,
+        ],
+        "species": "Northern Yellow Warbler",
+      },
+      {
+        "frequencies": [
+          0.3594976,
+          0.3854202,
+          0.3435246,
+          0.2770209,
+        ],
+        "species": "Baltimore Oriole",
+      },
+      {
+        "frequencies": [
+          0.3353218,
+          0.3334458,
+          0.3390587,
+          0.3511959,
+        ],
+        "species": "House Sparrow",
+      },
+      {
+        "frequencies": [
+          0.322135,
+          0.3378333,
+          0.3194778,
+          0.3045716,
+        ],
+        "species": "Northern House Wren",
+      },
+      {
+        "frequencies": [
+          0.2923077,
+          0.323996,
+          0.3170732,
+          0.315168,
+        ],
+        "species": "Chipping Sparrow",
+      },
+      {
+        "frequencies": [
+          0.2854003,
+          0.3098211,
+          0.3043628,
+          0.2945807,
+        ],
+        "species": "Cedar Waxwing",
+      },
+      {
+        "frequencies": [
+          0.2163265,
+          0.2224097,
+          0.2346273,
+          0.2431123,
+        ],
+        "species": "House Finch",
+      },
+      {
+        "frequencies": [
+          0.2593407,
+          0.2426595,
+          0.2222604,
+          0.1883137,
+        ],
+        "species": "Eastern Wood-Pewee",
+      },
+      {
+        "frequencies": [
+          0.2354788,
+          0.2170098,
+          0.2205428,
+          0.2167726,
+        ],
+        "species": "Common Yellowthroat",
+      },
+      {
+        "frequencies": [
+          0.233595,
+          0.2278097,
+          0.2260392,
+          0.2007266,
+        ],
+        "species": "Tree Swallow",
+      },
+      {
+        "frequencies": [
+          0.222292,
+          0.2075599,
+          0.1927173,
+          0.1537996,
+        ],
+        "species": "Eastern Warbling Vireo",
+      },
+      {
+        "frequencies": [
+          0.2160126,
+          0.1943976,
+          0.1889385,
+          0.1583409,
+        ],
+        "species": "Red-eyed Vireo",
+      },
+      {
+        "frequencies": [
+          0.2229199,
+          0.1869727,
+          0.1597389,
+          0.1286709,
+        ],
+        "species": "Great Crested Flycatcher",
+      },
+      {
+        "frequencies": [
+          0.1799058,
+          0.1694229,
+          0.168327,
+          0.1586437,
+        ],
+        "species": "Killdeer",
+      },
+      {
+        "frequencies": [
+          0.1416013,
+          0.1289234,
+          0.1205771,
+          0.1144414,
+        ],
+        "species": "Chimney Swift",
+      },
+      {
+        "frequencies": [
+          0.0960754,
+          0.1167735,
+          0.1157678,
+          0.1077808,
+        ],
+        "species": "Rose-breasted Grosbeak",
+      },
+      {
+        "frequencies": [
+          0.1252747,
+          0.1096861,
+          0.1051185,
+          0.0956706,
+        ],
+        "species": "Eastern Kingbird",
+      },
+      {
+        "frequencies": [
+          0.1017268,
+          0.1110361,
+          0.1154243,
+          0.0990009,
+        ],
+        "species": "Eastern Bluebird",
+      },
+      {
+        "frequencies": [
+          0.1171115,
+          0.1106986,
+          0.0886293,
+          0.0554042,
+        ],
+        "species": "Willow Flycatcher",
+      },
+      {
+        "frequencies": [
+          0.0882261,
+          0.0901114,
+          0.0869117,
+          0.0887072,
+        ],
+        "species": "Wood Thrush",
+      },
+      {
+        "frequencies": [
+          0.0656201,
+          0.0637867,
+          0.0714531,
+          0.0838632,
+        ],
+        "species": "Indigo Bunting",
+      },
+      {
+        "frequencies": [
+          0.0609105,
+          0.0604117,
+          0.0690484,
+          0.0547987,
+        ],
+        "species": "Field Sparrow",
+      },
+      {
+        "frequencies": [
+          0.0527473,
+          0.0671617,
+          0.0542769,
+          0.0514684,
+        ],
+        "species": "Eastern Marsh Wren",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.6114723,
+          0.6708696,
+          0.6750325,
+          0.7011367,
+        ],
+        "species": "American Goldfinch",
+      },
+      {
+        "frequencies": [
+          0.4413002,
+          0.4478261,
+          0.4478581,
+          0.4327696,
+        ],
+        "species": "Mourning Dove",
+      },
+      {
+        "frequencies": [
+          0.3533461,
+          0.336087,
+          0.3466032,
+          0.3279734,
+        ],
+        "species": "House Sparrow",
+      },
+      {
+        "frequencies": [
+          0.292543,
+          0.3056522,
+          0.313717,
+          0.3010812,
+        ],
+        "species": "Barn Swallow",
+      },
+      {
+        "frequencies": [
+          0.2910134,
+          0.316087,
+          0.3041973,
+          0.2874965,
+        ],
+        "species": "Cedar Waxwing",
+      },
+      {
+        "frequencies": [
+          0.2328872,
+          0.2343478,
+          0.2410212,
+          0.2331577,
+        ],
+        "species": "House Finch",
+      },
+      {
+        "frequencies": [
+          0.1525813,
+          0.1521739,
+          0.1518823,
+          0.1594123,
+        ],
+        "species": "Ruby-throated Hummingbird",
+      },
+      {
+        "frequencies": [
+          0.1139579,
+          0.1295652,
+          0.1406318,
+          0.1316884,
+        ],
+        "species": "Eastern Kingbird",
+      },
+      {
+        "frequencies": [
+          0.1208413,
+          0.133913,
+          0.1241887,
+          0.1264208,
+        ],
+        "species": "Great Egret",
+      },
+      {
+        "frequencies": [
+          0.0875717,
+          0.1034783,
+          0.1194288,
+          0.1333518,
+        ],
+        "species": "Caspian Tern",
+      },
+      {
+        "frequencies": [
+          0.1185468,
+          0.1147826,
+          0.1042839,
+          0.0698642,
+        ],
+        "species": "Northern Rough-winged Swallow",
+      },
+      {
+        "frequencies": [
+          0.1120459,
+          0.0947826,
+          0.0804846,
+          0.0737455,
+        ],
+        "species": "Common Tern",
+      },
+      {
+        "frequencies": [
+          0.0799235,
+          0.0882609,
+          0.0861099,
+          0.0887164,
+        ],
+        "species": "Indigo Bunting",
+      },
+      {
+        "frequencies": [
+          0.0550669,
+          0.0617391,
+          0.0770229,
+          0.0876074,
+        ],
+        "species": "Willow Flycatcher",
+      },
+      {
+        "frequencies": [
+          0.0539197,
+          0.0578261,
+          0.0636088,
+          0.0598836,
+        ],
+        "species": "Eastern Marsh Wren",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.7200489,
+          0.702834,
+          0.6905921,
+          0.6314969,
+        ],
+        "species": "American Goldfinch",
+      },
+      {
+        "frequencies": [
+          0.4816626,
+          0.4566802,
+          0.4797242,
+          0.4332121,
+        ],
+        "species": "Mourning Dove",
+      },
+      {
+        "frequencies": [
+          0.3378158,
+          0.3376518,
+          0.3150852,
+          0.2136175,
+        ],
+        "species": "Barn Swallow",
+      },
+      {
+        "frequencies": [
+          0.2396088,
+          0.2582996,
+          0.2420925,
+          0.2814449,
+        ],
+        "species": "Great Blue Heron",
+      },
+      {
+        "frequencies": [
+          0.1801141,
+          0.1744939,
+          0.2137064,
+          0.222973,
+        ],
+        "species": "Ruby-throated Hummingbird",
+      },
+      {
+        "frequencies": [
+          0.1691117,
+          0.1797571,
+          0.18897,
+          0.2066008,
+        ],
+        "species": "Eastern Wood-Pewee",
+      },
+      {
+        "frequencies": [
+          0.1829666,
+          0.18583,
+          0.1540957,
+          0.1580042,
+        ],
+        "species": "Killdeer",
+      },
+      {
+        "frequencies": [
+          0.1381418,
+          0.1728745,
+          0.1618005,
+          0.1834719,
+        ],
+        "species": "Belted Kingfisher",
+      },
+      {
+        "frequencies": [
+          0.1577017,
+          0.162753,
+          0.1731549,
+          0.162422,
+        ],
+        "species": "Rock Pigeon",
+      },
+      {
+        "frequencies": [
+          0.1560717,
+          0.1635628,
+          0.1670722,
+          0.16658,
+        ],
+        "species": "Caspian Tern",
+      },
+      {
+        "frequencies": [
+          0.1202119,
+          0.1437247,
+          0.1277372,
+          0.14579,
+        ],
+        "species": "Green Heron",
+      },
+      {
+        "frequencies": [
+          0.1528117,
+          0.1425101,
+          0.1289538,
+          0.1070686,
+        ],
+        "species": "Spotted Sandpiper",
+      },
+      {
+        "frequencies": [
+          0.1173594,
+          0.142915,
+          0.1301703,
+          0.137474,
+        ],
+        "species": "Osprey",
+      },
+      {
+        "frequencies": [
+          0.1067645,
+          0.1178138,
+          0.1127332,
+          0.1114865,
+        ],
+        "species": "Great Egret",
+      },
+      {
+        "frequencies": [
+          0.0623472,
+          0.0748988,
+          0.0567721,
+          0.0540541,
+        ],
+        "species": "Solitary Sandpiper",
+      },
+      {
+        "frequencies": [
+          0.0537897,
+          0.0744939,
+          0.0665045,
+          0.0504158,
+        ],
+        "species": "Least Sandpiper",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.5071672,
+          0.5605031,
+          0.6738274,
+          0.6252194,
+        ],
+        "species": "Blue Jay",
+      },
+      {
+        "frequencies": [
+          0.5283276,
+          0.5387492,
+          0.5760831,
+          0.5743125,
+        ],
+        "species": "Black-capped Chickadee",
+      },
+      {
+        "frequencies": [
+          0.4177474,
+          0.4517335,
+          0.4833512,
+          0.4742539,
+        ],
+        "species": "Downy Woodpecker",
+      },
+      {
+        "frequencies": [
+          0.2935154,
+          0.3419443,
+          0.3920516,
+          0.3434757,
+        ],
+        "species": "Northern Flicker",
+      },
+      {
+        "frequencies": [
+          0.3017065,
+          0.3334466,
+          0.3501611,
+          0.3493271,
+        ],
+        "species": "White-breasted Nuthatch",
+      },
+      {
+        "frequencies": [
+          0.3085324,
+          0.2712441,
+          0.2517007,
+          0.2419544,
+        ],
+        "species": "Great Blue Heron",
+      },
+      {
+        "frequencies": [
+          0.2423208,
+          0.2239973,
+          0.1772288,
+          0.1755413,
+        ],
+        "species": "Double-crested Cormorant",
+      },
+      {
+        "frequencies": [
+          0.1904437,
+          0.2005438,
+          0.2126745,
+          0.1483324,
+        ],
+        "species": "Belted Kingfisher",
+      },
+      {
+        "frequencies": [
+          0.1686007,
+          0.1434398,
+          0.1489438,
+          0.1497952,
+        ],
+        "species": "Rock Pigeon",
+      },
+      {
+        "frequencies": [
+          0.1170648,
+          0.1675731,
+          0.1460795,
+          0.1225863,
+        ],
+        "species": "Magnolia Warbler",
+      },
+      {
+        "frequencies": [
+          0.1361775,
+          0.171312,
+          0.1299678,
+          0.0772382,
+        ],
+        "species": "American Redstart",
+      },
+      {
+        "frequencies": [
+          0.1259386,
+          0.1335826,
+          0.1271035,
+          0.1123464,
+        ],
+        "species": "Wood Duck",
+      },
+      {
+        "frequencies": [
+          0.0740614,
+          0.1148878,
+          0.1235231,
+          0.1173201,
+        ],
+        "species": "Nashville Warbler",
+      },
+      {
+        "frequencies": [
+          0.0825939,
+          0.1332427,
+          0.1260294,
+          0.0754827,
+        ],
+        "species": "Bay-breasted Warbler",
+      },
+      {
+        "frequencies": [
+          0.0928328,
+          0.1016315,
+          0.1145721,
+          0.1053248,
+        ],
+        "species": "Carolina Wren",
+      },
+      {
+        "frequencies": [
+          0.037884,
+          0.1074099,
+          0.1467956,
+          0.1170275,
+        ],
+        "species": "Swainson's Thrush",
+      },
+      {
+        "frequencies": [
+          0.1337884,
+          0.1138681,
+          0.0891515,
+          0.0476887,
+        ],
+        "species": "Green Heron",
+      },
+      {
+        "frequencies": [
+          0.0450512,
+          0.0917743,
+          0.112782,
+          0.1272674,
+        ],
+        "species": "Black-throated Green Warbler",
+      },
+      {
+        "frequencies": [
+          0.052901,
+          0.1026513,
+          0.1059792,
+          0.0822118,
+        ],
+        "species": "Blackpoll Warbler",
+      },
+      {
+        "frequencies": [
+          0.0546075,
+          0.0958532,
+          0.094522,
+          0.0868929,
+        ],
+        "species": "Tennessee Warbler",
+      },
+      {
+        "frequencies": [
+          0.0392491,
+          0.0832767,
+          0.0966702,
+          0.0871855,
+        ],
+        "species": "Northern Parula",
+      },
+      {
+        "frequencies": [
+          0.0829352,
+          0.0948334,
+          0.0798425,
+          0.0485664,
+        ],
+        "species": "Cape May Warbler",
+      },
+      {
+        "frequencies": [
+          0.0508532,
+          0.0645819,
+          0.0630147,
+          0.0708016,
+        ],
+        "species": "Cooper's Hawk",
+      },
+      {
+        "frequencies": [
+          0.0191126,
+          0.0506458,
+          0.0762621,
+          0.082797,
+        ],
+        "species": "Palm Warbler",
+      },
+      {
+        "frequencies": [
+          0.0535836,
+          0.0717199,
+          0.0612245,
+          0.0260386,
+        ],
+        "species": "Chestnut-sided Warbler",
+      },
+      {
+        "frequencies": [
+          0.0303754,
+          0.0513256,
+          0.0540637,
+          0.0561732,
+        ],
+        "species": "Black-throated Blue Warbler",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.608664,
+          0.5769347,
+          0.5324895,
+          0.5332742,
+        ],
+        "species": "Blue Jay",
+      },
+      {
+        "frequencies": [
+          0.5693484,
+          0.5468892,
+          0.5240506,
+          0.5560485,
+        ],
+        "species": "Black-capped Chickadee",
+      },
+      {
+        "frequencies": [
+          0.4615945,
+          0.4710167,
+          0.478903,
+          0.4776693,
+        ],
+        "species": "American Crow",
+      },
+      {
+        "frequencies": [
+          0.3869676,
+          0.3869499,
+          0.356962,
+          0.3670512,
+        ],
+        "species": "Red-bellied Woodpecker",
+      },
+      {
+        "frequencies": [
+          0.3745905,
+          0.385736,
+          0.3565401,
+          0.2937001,
+        ],
+        "species": "White-throated Sparrow",
+      },
+      {
+        "frequencies": [
+          0.3243538,
+          0.3229135,
+          0.2983122,
+          0.3549246,
+        ],
+        "species": "White-breasted Nuthatch",
+      },
+      {
+        "frequencies": [
+          0.3021478,
+          0.3250379,
+          0.2544304,
+          0.1437445,
+        ],
+        "species": "Yellow-rumped Warbler",
+      },
+      {
+        "frequencies": [
+          0.238806,
+          0.2737481,
+          0.2565401,
+          0.2472641,
+        ],
+        "species": "Golden-crowned Kinglet",
+      },
+      {
+        "frequencies": [
+          0.2439024,
+          0.2828528,
+          0.235443,
+          0.1398994,
+        ],
+        "species": "Ruby-crowned Kinglet",
+      },
+      {
+        "frequencies": [
+          0.1467055,
+          0.1171472,
+          0.1147679,
+          0.1191955,
+        ],
+        "species": "Red-breasted Nuthatch",
+      },
+      {
+        "frequencies": [
+          0.1219512,
+          0.1186646,
+          0.0978903,
+          0.0629991,
+        ],
+        "species": "Swamp Sparrow",
+      },
+      {
+        "frequencies": [
+          0.0604296,
+          0.1174507,
+          0.1253165,
+          0.0789707,
+        ],
+        "species": "Hermit Thrush",
+      },
+      {
+        "frequencies": [
+          0.0990171,
+          0.0959029,
+          0.0936709,
+          0.0715765,
+        ],
+        "species": "Brown Creeper",
+      },
+      {
+        "frequencies": [
+          0.1033855,
+          0.0840668,
+          0.0805907,
+          0.086365,
+        ],
+        "species": "Carolina Wren",
+      },
+      {
+        "frequencies": [
+          0.0640699,
+          0.1040971,
+          0.1008439,
+          0.0467317,
+        ],
+        "species": "White-crowned Sparrow",
+      },
+      {
+        "frequencies": [
+          0.0673462,
+          0.0698027,
+          0.0578059,
+          0.047619,
+        ],
+        "species": "Winter Wren",
+      },
+      {
+        "frequencies": [
+          0.0455042,
+          0.0506829,
+          0.0561181,
+          0.0585626,
+        ],
+        "species": "Green-winged Teal",
+      },
+      {
+        "frequencies": [
+          0.0302148,
+          0.0509863,
+          0.0565401,
+          0.0695061,
+        ],
+        "species": "Gadwall",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.1675849,
+          0.1582666,
+          0.1804435,
+          0.203365,
+        ],
+        "species": "American Herring Gull",
+      },
+      {
+        "frequencies": [
+          0.161157,
+          0.1516722,
+          0.1335685,
+          0.144477,
+        ],
+        "species": "Bonaparte's Gull",
+      },
+      {
+        "frequencies": [
+          0.0449954,
+          0.0847857,
+          0.0871976,
+          0.1192392,
+        ],
+        "species": "Hooded Merganser",
+      },
+    ],
+    [
+      {
+        "frequencies": [
+          0.2028329,
+          0.1960022,
+          0.2110276,
+          0.2223792,
+        ],
+        "species": "Tufted Titmouse",
+      },
+      {
+        "frequencies": [
+          0.1694051,
+          0.1871183,
+          0.1779449,
+          0.1734953,
+        ],
+        "species": "American Herring Gull",
+      },
+      {
+        "frequencies": [
+          0.1501416,
+          0.1399223,
+          0.1192982,
+          0.1144391,
+        ],
+        "species": "Red-breasted Merganser",
+      },
+      {
+        "frequencies": [
+          0.1076487,
+          0.0732926,
+          0.0746867,
+          0.0517095,
+        ],
+        "species": "Bonaparte's Gull",
+      },
+    ],
+  ],
+  "numTotalSpecies": 121,
 }
 `;

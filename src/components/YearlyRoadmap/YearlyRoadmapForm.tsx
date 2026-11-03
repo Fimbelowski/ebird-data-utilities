@@ -9,6 +9,7 @@ import { useStore } from '../../useStore';
 export default function YearlyRoadmapForm() {
   const barchart = useStore((state) => state.barchart);
   const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
+  const excludedSpecies = useStore((state) => state.excludedSpecies);
   const minimumFrequencyThreshold = useStore(
     (state) => state.minimumFrequencyThreshold,
   );
@@ -43,6 +44,7 @@ export default function YearlyRoadmapForm() {
     buildNewYearlyRoadmap();
   }, [
     barchart,
+    excludedSpecies,
     minimumFrequencyThreshold,
     minimumWeeksAtOrAboveThreshold,
     topNMonths,
@@ -58,6 +60,7 @@ export default function YearlyRoadmapForm() {
 
   function buildNewYearlyRoadmap() {
     const newYearlyRoadmap = buildYearlyRoadmap(barchart!, ebirdTaxonomy, {
+      excludedSpecies,
       minimumFrequencyThreshold: minimumFrequencyThreshold / 100,
       minimumWeeksPerMonthAtThreshold: minimumWeeksAtOrAboveThreshold,
       topNMonths,

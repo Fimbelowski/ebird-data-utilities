@@ -8,6 +8,7 @@ interface Props {
 
 export default function MonthlySpeciesData({ monthlySpeciesData }: Props) {
   const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
+  const addExcludedSpecies = useStore((state) => state.addExcludedSpecies);
 
   function getSpeciesPageLink(species: string | undefined) {
     if (species === undefined) {
@@ -32,6 +33,16 @@ export default function MonthlySpeciesData({ monthlySpeciesData }: Props) {
         >
           {monthlySpeciesData?.species}
         </a>
+      </td>
+      <td>
+        {monthlySpeciesData && (
+          <button
+            onClick={() => addExcludedSpecies(monthlySpeciesData.species)}
+            style={{ textWrap: 'nowrap' }}
+          >
+            Exclude Species
+          </button>
+        )}
       </td>
       {Array(NUM_WEEKS_PER_MONTH)
         .fill(null)

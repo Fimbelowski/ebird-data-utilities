@@ -9,6 +9,7 @@ import rawEbirdTaxonomy from '../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 const EXAMPLE_VALID_BARCHART = parseBarchart(exampleBarchartData);
 
 const EXAMPLE_VALID_OPTIONS: Options = {
+  excludedSpecies: new Set(),
   minimumFrequencyThreshold: 0.05,
   minimumWeeksPerMonthAtThreshold: 3,
   topNMonths: 2,
@@ -118,6 +119,7 @@ describe('buildYearlyRoadmap', () => {
         EXAMPLE_VALID_OPTIONS,
       ),
     ).toMatchSnapshot();
+
     expect(
       buildYearlyRoadmap(EXAMPLE_VALID_BARCHART, ebirdTaxonomy, {
         ...EXAMPLE_VALID_OPTIONS,
@@ -125,11 +127,19 @@ describe('buildYearlyRoadmap', () => {
         minimumWeeksPerMonthAtThreshold: 1,
       }),
     ).toMatchSnapshot();
+
     expect(
       buildYearlyRoadmap(EXAMPLE_VALID_BARCHART, ebirdTaxonomy, {
         ...EXAMPLE_VALID_OPTIONS,
         minimumFrequencyThreshold: 0.1,
         minimumWeeksPerMonthAtThreshold: 4,
+      }),
+    ).toMatchSnapshot();
+
+    expect(
+      buildYearlyRoadmap(EXAMPLE_VALID_BARCHART, ebirdTaxonomy, {
+        ...EXAMPLE_VALID_OPTIONS,
+        excludedSpecies: new Set(['Canada Goose', 'Mallard']),
       }),
     ).toMatchSnapshot();
   });
