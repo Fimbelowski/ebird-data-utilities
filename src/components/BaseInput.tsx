@@ -1,9 +1,11 @@
-import type { ChangeEvent, HTMLInputTypeAttribute } from 'react';
+import type { ChangeEvent, HTMLInputTypeAttribute, Ref } from 'react';
 
 interface BaseProps {
   id: string;
   label: string;
   onChange: (event: ChangeEvent<HTMLInputElement>) => void;
+  ref?: Ref<HTMLInputElement>;
+  required?: boolean;
   type: Extract<HTMLInputTypeAttribute, 'file' | 'number'>;
   value: string;
 }
