@@ -1,4 +1,4 @@
-import { type ChangeEvent, useEffect } from 'react';
+import { type ChangeEvent, useEffect, type RefObject, useRef } from 'react';
 
 import buildYearlyRoadmap from '../../buildYearlyRoadmap/buildYearlyRoadmap';
 import FileInput from '../FileInput';
@@ -27,8 +27,16 @@ export default function YearlyRoadmapForm() {
   const updateTopNMonths = useStore((state) => state.updateTopNMonths);
   const updateYearlyRoadmap = useStore((state) => state.updateYearlyRoadmap);
 
+  const minimumFrequencyThresholdInputRef = useRef<HTMLInputElement>(null);
+  const minimumWeeksAtOrAboveThresholdInputRef = useRef<HTMLInputElement>(null);
+  const topNMonthsInputRef = useRef<HTMLInputElement>(null);
+
   useEffect(() => {
     if (barchart === null) {
+      return;
+    }
+
+    if (!areAllInputsValid()) {
       return;
     }
 
@@ -40,6 +48,14 @@ export default function YearlyRoadmapForm() {
     topNMonths,
   ]);
 
+  function areAllInputsValid() {
+    return (
+      isInputValid(minimumFrequencyThresholdInputRef) &&
+      isInputValid(minimumWeeksAtOrAboveThresholdInputRef) &&
+      isInputValid(topNMonthsInputRef)
+    );
+  }
+
   function buildNewYearlyRoadmap() {
     const newYearlyRoadmap = buildYearlyRoadmap(barchart!, ebirdTaxonomy, {
       minimumFrequencyThreshold: minimumFrequencyThreshold / 100,
@@ -50,12 +66,13 @@ export default function YearlyRoadmapForm() {
     updateYearlyRoadmap(newYearlyRoadmap);
   }
 
-  function isInputValid(event: ChangeEvent<HTMLInputElement>) {
-    console.log(event.target.validity);
-    return event.target.validity.valid;
+  function isInputValid(inputRef: RefObject<HTMLInputElement | null>) {
+    return inputRef.current?.validity.valid ?? false;
   }
 
   function onBarchartChange(event: ChangeEvent<HTMLInputElement>) {
+    updateYearlyRoadmap(null);
+
     const files = event.target.files;
 
     if (files === null) {
@@ -67,8 +84,12 @@ export default function YearlyRoadmapForm() {
       const { result } = reader;
 
       if (typeof result === 'string') {
-        updateRawBarchart(result);
-        updateBarchart(parseBarchart(result));
+        try {
+          const parsedBarchart = parseBarchart(result);
+
+          updateRawBarchart(result);
+          updateBarchart(parsedBarchart);
+        } catch (e) {}
       }
     };
 
@@ -78,10 +99,8 @@ export default function YearlyRoadmapForm() {
   function onMinimumFrequencyThresholdChange(
     event: ChangeEvent<HTMLInputElement>,
   ) {
-    if (isInputValid(event)) {
-      const valueAsNumber = parseFloat(event.target.value);
-      updateMinimumFrequencyThreshold(valueAsNumber);
-    }
+    const valueAsNumber = parseFloat(event.target.value);
+    updateMinimumFrequencyThreshold(valueAsNumber);
   }
 
   function onMinimumWeeksPerMonthAtOrAboveThresholdChange(
@@ -106,10 +125,12 @@ export default function YearlyRoadmapForm() {
       />
       <NumberInput
         id="frequency_threshold"
-        label="Frequency Threshold"
+        label="Minimum Frequency Threshold"
         max={100}
         min={0}
         onChange={onMinimumFrequencyThresholdChange}
+        ref={minimumFrequencyThresholdInputRef}
+        required
         step={0.1}
         value={minimumFrequencyThreshold.toString()}
       />
@@ -119,6 +140,8 @@ export default function YearlyRoadmapForm() {
         max={4}
         min={1}
         onChange={onMinimumWeeksPerMonthAtOrAboveThresholdChange}
+        ref={minimumWeeksAtOrAboveThresholdInputRef}
+        required
         value={minimumWeeksAtOrAboveThreshold.toString()}
       />
       <NumberInput
@@ -127,6 +150,8 @@ export default function YearlyRoadmapForm() {
         max={12}
         min={1}
         onChange={onTopNMonthsChange}
+        ref={topNMonthsInputRef}
+        required
         value={topNMonths.toString()}
       />
     </form>
