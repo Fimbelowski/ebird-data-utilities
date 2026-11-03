@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest",
-    "test:browser": "vitest --config=vitest.browser.config.ts"
+    "test:browser": "vitest --config=vitest.browser.config.ts",
+    "update-taxonomy": "node src/ebirdTaxonomy/updateEbirdTaxonomy.ts"
   },
   "dependencies": {
     "react": "^19.2.8",
