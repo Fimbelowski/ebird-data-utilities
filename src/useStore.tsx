@@ -23,7 +23,7 @@ interface StoreState {
   ) => void;
   updateRawBarchart: (newRawBarchart: string) => void;
   updateTopNMonths: (newTopNMonths: number) => void;
-  updateYearlyRoadmap: (newYearlyRoadmap: YearlyRoadmap) => void;
+  updateYearlyRoadmap: (newYearlyRoadmap: YearlyRoadmap | null) => void;
   yearlyRoadmap: YearlyRoadmap | null;
 }
 
