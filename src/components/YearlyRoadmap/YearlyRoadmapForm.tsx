@@ -4,29 +4,30 @@ import buildYearlyRoadmap from '../../buildYearlyRoadmap/buildYearlyRoadmap';
 import FileInput from '../FileInput';
 import NumberInput from '../NumberInput';
 import parseBarchart from '../../parseBarchart/parseBarchart';
-import { useStore } from '../../useStore';
+import useBoundStore from '../../store/useBoundStore';
 
 export default function YearlyRoadmapForm() {
-  const barchart = useStore((state) => state.barchart);
-  const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
-  const excludedSpecies = useStore((state) => state.excludedSpecies);
-  const minimumFrequencyThreshold = useStore(
+  const barchart = useBoundStore((state) => state.barchart);
+  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
+  const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
+  const minimumFrequencyThreshold = useBoundStore(
     (state) => state.minimumFrequencyThreshold,
   );
-  const minimumWeeksAtOrAboveThreshold = useStore(
+  const minimumWeeksAtOrAboveThreshold = useBoundStore(
     (state) => state.minimumWeeksAtOrAboveThreshold,
   );
-  const topNMonths = useStore((state) => state.topNMonths);
-  const updateBarchart = useStore((state) => state.updateBarchart);
-  const updateMinimumFrequencyThreshold = useStore(
+  const topNMonths = useBoundStore((state) => state.topNMonths);
+  const updateBarchart = useBoundStore((state) => state.updateBarchart);
+  const updateMinimumFrequencyThreshold = useBoundStore(
     (state) => state.updateMinimumFrequencyThreshold,
   );
-  const updateMinimumWeeksAtOrAboveThreshold = useStore(
+  const updateMinimumWeeksAtOrAboveThreshold = useBoundStore(
     (state) => state.updateMinimumWeeksAtOrAboveThreshold,
   );
-  const updateRawBarchart = useStore((state) => state.updateRawBarchart);
-  const updateTopNMonths = useStore((state) => state.updateTopNMonths);
-  const updateYearlyRoadmap = useStore((state) => state.updateYearlyRoadmap);
+  const updateTopNMonths = useBoundStore((state) => state.updateTopNMonths);
+  const updateYearlyRoadmap = useBoundStore(
+    (state) => state.updateYearlyRoadmap,
+  );
 
   const minimumFrequencyThresholdInputRef = useRef<HTMLInputElement>(null);
   const minimumWeeksAtOrAboveThresholdInputRef = useRef<HTMLInputElement>(null);
@@ -90,7 +91,6 @@ export default function YearlyRoadmapForm() {
         try {
           const parsedBarchart = parseBarchart(result);
 
-          updateRawBarchart(result);
           updateBarchart(parsedBarchart);
         } catch (e) {}
       }

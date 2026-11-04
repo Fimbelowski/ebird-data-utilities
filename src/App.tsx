@@ -1,11 +1,13 @@
-import { useStore } from './useStore';
+import useBoundStore from './store/useBoundStore';
 import YearlyRoadmapForm from './components/YearlyRoadmap/YearlyRoadmapForm';
 import YearlyRoadmapTable from './components/YearlyRoadmap/YearlyRoadmapTable';
 
 function App() {
-  const excludedSpecies = useStore((state) => state.excludedSpecies);
-  const resetExcludedSpecies = useStore((state) => state.resetExcludedSpecies);
-  const yearlyRoadmap = useStore((state) => state.yearlyRoadmap);
+  const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
+  const resetExcludedSpecies = useBoundStore(
+    (state) => state.resetExcludedSpecies,
+  );
+  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   return (
     <>

@@ -1,14 +1,14 @@
 import type { MonthlySpeciesData } from '../../buildYearlyRoadmap/types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
-import { useStore } from '../../useStore';
+import useBoundStore from '../../store/useBoundStore';
 
 interface Props {
   monthlySpeciesData?: MonthlySpeciesData;
 }
 
 export default function MonthlySpeciesData({ monthlySpeciesData }: Props) {
-  const ebirdTaxonomy = useStore((state) => state.ebirdTaxonomy);
-  const addExcludedSpecies = useStore((state) => state.addExcludedSpecies);
+  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
+  const addExcludedSpecies = useBoundStore((state) => state.addExcludedSpecies);
 
   function getSpeciesPageLink(species: string | undefined) {
     if (species === undefined) {
