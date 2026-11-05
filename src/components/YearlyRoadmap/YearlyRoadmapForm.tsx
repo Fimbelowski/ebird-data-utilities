@@ -88,9 +88,9 @@ export default function YearlyRoadmapForm() {
     }
 
     const fileName = files.item(0)?.name ?? '';
-    // TODO: Resolve variable shadow
-    const locationCode = getLocationCodeFromBarchartFileName(fileName);
-    updateLocationCode(locationCode ?? '');
+    const locationCodeFromFileName =
+      getLocationCodeFromBarchartFileName(fileName);
+    updateLocationCode(locationCodeFromFileName ?? '');
 
     const reader = new FileReader();
     reader.onload = () => {
