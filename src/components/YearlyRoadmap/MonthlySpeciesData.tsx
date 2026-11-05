@@ -7,8 +7,9 @@ interface Props {
 }
 
 export default function MonthlySpeciesData({ monthlySpeciesData }: Props) {
-  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const addExcludedSpecies = useBoundStore((state) => state.addExcludedSpecies);
+  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
+  const locationCode = useBoundStore((state) => state.locationCode);
 
   function getSpeciesPageLink(species: string | undefined) {
     if (species === undefined) {
@@ -21,7 +22,7 @@ export default function MonthlySpeciesData({ monthlySpeciesData }: Props) {
       throw new Error(`Unrecognized species: ${species}`);
     }
 
-    return `https://ebird.org/species/${ebirdSpecies.speciesCode}/`;
+    return `https://ebird.org/species/${ebirdSpecies.speciesCode}/${locationCode}`;
   }
 
   return (

@@ -6,7 +6,7 @@ interface BaseProps {
   onChange: (event: ChangeEvent<HTMLInputElement>) => void;
   ref?: Ref<HTMLInputElement>;
   required?: boolean;
-  type: Extract<HTMLInputTypeAttribute, 'file' | 'number'>;
+  type: Extract<HTMLInputTypeAttribute, 'file' | 'number' | 'text'>;
   value: string;
 }
 
@@ -20,7 +20,10 @@ export interface TypeNumberSpecificProps extends BaseProps {
   step?: number;
 }
 
-export type Props = TypeFileSpecificProps | TypeNumberSpecificProps;
+export interface TypeTextSpecificProps extends BaseProps {}
+
+export type Props =
+  TypeFileSpecificProps | TypeNumberSpecificProps | TypeTextSpecificProps;
 
 export default function BaseInput(props: Props) {
   const { id, label, ...rest } = props;

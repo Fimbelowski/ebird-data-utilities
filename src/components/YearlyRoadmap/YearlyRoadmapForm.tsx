@@ -2,14 +2,17 @@ import { type ChangeEvent, useEffect, type RefObject, useRef } from 'react';
 
 import buildYearlyRoadmap from '../../buildYearlyRoadmap/buildYearlyRoadmap';
 import FileInput from '../FileInput';
+import getLocationCodeFromBarchartFileName from '../../parseBarchart/getLocationCodeFromBarchartFileName';
 import NumberInput from '../NumberInput';
 import parseBarchart from '../../parseBarchart/parseBarchart';
+import TextInput from '../TextInput';
 import useBoundStore from '../../store/useBoundStore';
 
 export default function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
+  const locationCode = useBoundStore((state) => state.locationCode);
   const minimumFrequencyThreshold = useBoundStore(
     (state) => state.minimumFrequencyThreshold,
   );
@@ -18,6 +21,7 @@ export default function YearlyRoadmapForm() {
   );
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const updateBarchart = useBoundStore((state) => state.updateBarchart);
+  const updateLocationCode = useBoundStore((state) => state.updateLocationCode);
   const updateMinimumFrequencyThreshold = useBoundStore(
     (state) => state.updateMinimumFrequencyThreshold,
   );
@@ -83,6 +87,11 @@ export default function YearlyRoadmapForm() {
       return;
     }
 
+    const fileName = files.item(0)?.name ?? '';
+    // TODO: Resolve variable shadow
+    const locationCode = getLocationCodeFromBarchartFileName(fileName);
+    updateLocationCode(locationCode ?? '');
+
     const reader = new FileReader();
     reader.onload = () => {
       const { result } = reader;
@@ -92,11 +101,17 @@ export default function YearlyRoadmapForm() {
           const parsedBarchart = parseBarchart(result);
 
           updateBarchart(parsedBarchart);
-        } catch (e) {}
+        } catch (e) {
+          // TODO: Add error handling during parsing
+        }
       }
     };
 
     reader.readAsText(files[0]);
+  }
+
+  function onLocationCodeChange(event: ChangeEvent<HTMLInputElement>) {
+    updateLocationCode(event.target.value);
   }
 
   function onMinimumFrequencyThresholdChange(
@@ -156,6 +171,12 @@ export default function YearlyRoadmapForm() {
         ref={topNMonthsInputRef}
         required
         value={topNMonths.toString()}
+      />
+      <TextInput
+        id="location_code"
+        label="Location Code (Auto-detected)"
+        onChange={onLocationCodeChange}
+        value={locationCode}
       />
     </form>
   );

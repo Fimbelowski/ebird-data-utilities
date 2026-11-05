@@ -6,7 +6,9 @@ import type { CombinedState } from './useBoundStore';
 export interface BarchartSlice {
   barchart: Barchart | null;
   deleteBarchart: () => void;
+  locationCode: string;
   updateBarchart: (newBarchart: Barchart) => void;
+  updateLocationCode: (newLocationCode: string) => void;
 }
 
 export const createBarchartSlice: StateCreator<
@@ -17,5 +19,8 @@ export const createBarchartSlice: StateCreator<
 > = (set) => ({
   barchart: null,
   deleteBarchart: () => set(() => ({ barchart: null })),
+  locationCode: '',
   updateBarchart: (newBarchart) => set(() => ({ barchart: newBarchart })),
+  updateLocationCode: (newLocationCode) =>
+    set(() => ({ locationCode: newLocationCode })),
 });
