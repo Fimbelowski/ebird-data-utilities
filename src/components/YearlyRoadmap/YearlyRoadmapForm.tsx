@@ -19,6 +19,9 @@ export default function YearlyRoadmapForm() {
   const minimumWeeksAtOrAboveThreshold = useBoundStore(
     (state) => state.minimumWeeksAtOrAboveThreshold,
   );
+  const resetExcludedSpecies = useBoundStore(
+    (state) => state.resetExcludedSpecies,
+  );
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const updateBarchart = useBoundStore((state) => state.updateBarchart);
   const updateLocationCode = useBoundStore((state) => state.updateLocationCode);
@@ -178,6 +181,12 @@ export default function YearlyRoadmapForm() {
         onChange={onLocationCodeChange}
         value={locationCode}
       />
+      <div>
+        {excludedSpecies.size} species excluded
+        <button onClick={resetExcludedSpecies} type="button">
+          Reset
+        </button>
+      </div>
     </form>
   );
 }

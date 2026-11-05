@@ -4,9 +4,6 @@ import YearlyRoadmapTable from './components/YearlyRoadmap/YearlyRoadmapTable';
 
 function App() {
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
-  const resetExcludedSpecies = useBoundStore(
-    (state) => state.resetExcludedSpecies,
-  );
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   return (
@@ -18,7 +15,6 @@ function App() {
             Total species: {yearlyRoadmap.numTotalSpecies} (
             {excludedSpecies.size} species excluded)
           </div>
-          <button onClick={resetExcludedSpecies}>Reset excluded species</button>
           <YearlyRoadmapTable yearlyRoadmap={yearlyRoadmap} />
         </>
       )}
