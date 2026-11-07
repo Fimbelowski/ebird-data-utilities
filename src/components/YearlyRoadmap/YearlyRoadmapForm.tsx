@@ -1,6 +1,7 @@
 import { type ChangeEvent, useEffect, type RefObject, useRef } from 'react';
 
 import buildYearlyRoadmap from '../../buildYearlyRoadmap/buildYearlyRoadmap';
+import CheckboxInput from '../CheckboxInput';
 import FileInput from '../FileInput';
 import getLocationCodeFromBarchartFileName from '../../parseBarchart/getLocationCodeFromBarchartFileName';
 import NumberInput from '../NumberInput';
@@ -12,6 +13,9 @@ export default function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
+  const includeLocationCodeInLinks = useBoundStore(
+    (state) => state.includeLocationCodeInLinks,
+  );
   const locationCode = useBoundStore((state) => state.locationCode);
   const minimumFrequencyThreshold = useBoundStore(
     (state) => state.minimumFrequencyThreshold,
@@ -24,6 +28,9 @@ export default function YearlyRoadmapForm() {
   );
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const updateBarchart = useBoundStore((state) => state.updateBarchart);
+  const updateIncludeLocationCodeInLinks = useBoundStore(
+    (state) => state.updateIncludeLocationCodeInLinks,
+  );
   const updateLocationCode = useBoundStore((state) => state.updateLocationCode);
   const updateMinimumFrequencyThreshold = useBoundStore(
     (state) => state.updateMinimumFrequencyThreshold,
@@ -113,6 +120,10 @@ export default function YearlyRoadmapForm() {
     reader.readAsText(files[0]);
   }
 
+  function onIncludeLocationCodeInLink(event: ChangeEvent<HTMLInputElement>) {
+    updateIncludeLocationCodeInLinks(event.target.checked);
+  }
+
   function onLocationCodeChange(event: ChangeEvent<HTMLInputElement>) {
     updateLocationCode(event.target.value);
   }
@@ -180,6 +191,12 @@ export default function YearlyRoadmapForm() {
         label="Location Code (Auto-detected)"
         onChange={onLocationCodeChange}
         value={locationCode}
+      />
+      <CheckboxInput
+        checked={includeLocationCodeInLinks}
+        id="include_location_code_in_link"
+        label="Include Location Code in Species Page Link"
+        onChange={onIncludeLocationCodeInLink}
       />
       <div>
         {excludedSpecies.size} species excluded

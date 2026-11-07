@@ -6,11 +6,15 @@ import type { YearlyRoadmap } from '../buildYearlyRoadmap/types';
 export interface YearlyRoadmapSlice {
   addExcludedSpecies: (speciesToExclude: string) => void;
   excludedSpecies: Set<string>;
+  includeLocationCodeInLinks: boolean;
   minimumFrequencyThreshold: number;
   minimumWeeksAtOrAboveThreshold: number;
   removeExcludedSpecies: (speciesToInclude: string) => void;
   resetExcludedSpecies: () => void;
   topNMonths: number;
+  updateIncludeLocationCodeInLinks: (
+    newIncludeLocationCodeInLinks: boolean,
+  ) => void;
   updateMinimumFrequencyThreshold: (
     newMinimumFrequencyThreshold: number,
   ) => void;
@@ -36,6 +40,7 @@ export const createYearlyRoadmapSlice: StateCreator<
       return { excludedSpecies: newExcludedSpecies };
     }),
   excludedSpecies: new Set(),
+  includeLocationCodeInLinks: true,
   minimumFrequencyThreshold: 5,
   minimumWeeksAtOrAboveThreshold: 3,
   removeExcludedSpecies: (speciesToInclude) =>
@@ -48,6 +53,8 @@ export const createYearlyRoadmapSlice: StateCreator<
   resetExcludedSpecies: () =>
     set(() => ({ excludedSpecies: new Set<string>() })),
   topNMonths: 2,
+  updateIncludeLocationCodeInLinks: (newIncludeLocationInLinks) =>
+    set(() => ({ includeLocationCodeInLinks: newIncludeLocationInLinks })),
   updateMinimumFrequencyThreshold: (newMinimumFrequencyThreshold) =>
     set(() => ({ minimumFrequencyThreshold: newMinimumFrequencyThreshold })),
   updateMinimumWeeksAtOrAboveThreshold: (newMinimumWeeksAtOrAboveThreshold) =>

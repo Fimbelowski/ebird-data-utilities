@@ -1,3 +1,4 @@
+import getSpeciesPageLink from './getSpeciesPageLink';
 import type { MonthlySpeciesData } from '../../buildYearlyRoadmap/types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
@@ -9,31 +10,27 @@ interface Props {
 export default function MonthlySpeciesData({ monthlySpeciesData }: Props) {
   const addExcludedSpecies = useBoundStore((state) => state.addExcludedSpecies);
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
+  const includeLocationCodeInLinks = useBoundStore(
+    (state) => state.includeLocationCodeInLinks,
+  );
   const locationCode = useBoundStore((state) => state.locationCode);
-
-  function getSpeciesPageLink(species: string | undefined) {
-    if (species === undefined) {
-      return '';
-    }
-
-    const ebirdSpecies = ebirdTaxonomy.get(species);
-
-    if (ebirdSpecies === undefined) {
-      throw new Error(`Unrecognized species: ${species}`);
-    }
-
-    return `https://ebird.org/species/${ebirdSpecies.speciesCode}/${locationCode}`;
-  }
 
   return (
     <>
       <td style={{ textWrap: 'nowrap' }}>
-        <a
-          href={getSpeciesPageLink(monthlySpeciesData?.species)}
-          target="_blank"
-        >
-          {monthlySpeciesData?.species}
-        </a>
+        {monthlySpeciesData?.species && (
+          <a
+            href={getSpeciesPageLink(
+              monthlySpeciesData.species,
+              ebirdTaxonomy,
+              locationCode,
+              includeLocationCodeInLinks,
+            )}
+            target="_blank"
+          >
+            {monthlySpeciesData?.species}
+          </a>
+        )}
       </td>
       <td>
         {monthlySpeciesData && (
