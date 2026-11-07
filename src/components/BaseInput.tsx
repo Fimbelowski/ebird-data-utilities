@@ -6,7 +6,10 @@ interface BaseProps {
   onChange: (event: ChangeEvent<HTMLInputElement>) => void;
   ref?: Ref<HTMLInputElement>;
   required?: boolean;
-  type: Extract<HTMLInputTypeAttribute, 'file' | 'number' | 'text'>;
+  type: Extract<
+    HTMLInputTypeAttribute,
+    'checkbox' | 'file' | 'number' | 'text'
+  >;
   value: string;
 }
 
@@ -22,16 +25,24 @@ export interface TypeNumberSpecificProps extends BaseProps {
 
 export interface TypeTextSpecificProps extends BaseProps {}
 
+export interface TypeCheckboxSpecificProps extends Omit<BaseProps, 'value'> {
+  checked: boolean;
+}
+
 export type Props =
-  TypeFileSpecificProps | TypeNumberSpecificProps | TypeTextSpecificProps;
+  | TypeCheckboxSpecificProps
+  | TypeFileSpecificProps
+  | TypeNumberSpecificProps
+  | TypeTextSpecificProps;
 
 export default function BaseInput(props: Props) {
-  const { id, label, ...rest } = props;
+  const { id, label, type, ...rest } = props;
 
   return (
     <div>
-      <label htmlFor={id}>{label}</label>
-      <input id={id} {...rest} />
+      {type !== 'checkbox' && <label htmlFor={id}>{label}</label>}
+      <input id={id} type={type} {...rest} />
+      {type === 'checkbox' && <label htmlFor={id}>{label}</label>}
     </div>
   );
 }
