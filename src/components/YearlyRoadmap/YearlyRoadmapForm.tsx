@@ -43,6 +43,8 @@ export default function YearlyRoadmapForm() {
     (state) => state.updateYearlyRoadmap,
   );
 
+  const isMissingBarchart = barchart === null;
+
   const minimumFrequencyThresholdInputRef = useRef<HTMLInputElement>(null);
   const minimumWeeksAtOrAboveThresholdInputRef = useRef<HTMLInputElement>(null);
   const topNMonthsInputRef = useRef<HTMLInputElement>(null);
@@ -156,6 +158,7 @@ export default function YearlyRoadmapForm() {
         onChange={onBarchartChange}
       />
       <NumberInput
+        disabled={isMissingBarchart}
         id="frequency_threshold"
         label="Minimum Frequency Threshold"
         max={100}
@@ -167,6 +170,7 @@ export default function YearlyRoadmapForm() {
         value={minimumFrequencyThreshold.toString()}
       />
       <NumberInput
+        disabled={isMissingBarchart}
         id="min_weeks_per_month"
         label="Minimum Weeks Per Month At or Above Threshold"
         max={4}
@@ -177,6 +181,7 @@ export default function YearlyRoadmapForm() {
         value={minimumWeeksAtOrAboveThreshold.toString()}
       />
       <NumberInput
+        disabled={isMissingBarchart}
         id="top_n_months"
         label="Top N Months"
         max={12}
@@ -187,12 +192,14 @@ export default function YearlyRoadmapForm() {
         value={topNMonths.toString()}
       />
       <TextInput
+        disabled={isMissingBarchart}
         id="location_code"
         label="Location Code (Auto-detected)"
         onChange={onLocationCodeChange}
         value={locationCode}
       />
       <CheckboxInput
+        disabled={isMissingBarchart}
         checked={includeLocationCodeInLinks}
         id="include_location_code_in_link"
         label="Include Location Code in Species Page Link"
@@ -200,7 +207,11 @@ export default function YearlyRoadmapForm() {
       />
       <div>
         {excludedSpecies.size} species excluded
-        <button onClick={resetExcludedSpecies} type="button">
+        <button
+          disabled={isMissingBarchart}
+          onClick={resetExcludedSpecies}
+          type="button"
+        >
           Reset
         </button>
       </div>
