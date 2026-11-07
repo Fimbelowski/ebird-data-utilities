@@ -39,11 +39,13 @@ export type Props =
 export default function BaseInput(props: Props) {
   const { id, label, type, ...rest } = props;
 
+  const labelElement = <label htmlFor={id}>{label}</label>;
+
   return (
     <div>
-      {type !== 'checkbox' && <label htmlFor={id}>{label}</label>}
+      {type !== 'checkbox' && labelElement}
       <input id={id} type={type} {...rest} />
-      {type === 'checkbox' && <label htmlFor={id}>{label}</label>}
+      {type === 'checkbox' && labelElement}
     </div>
   );
 }
