@@ -1,6 +1,7 @@
 import type { ChangeEvent, HTMLInputTypeAttribute, Ref } from 'react';
 
 interface BaseProps {
+  disabled?: boolean;
   id: string;
   label: string;
   onChange: (event: ChangeEvent<HTMLInputElement>) => void;
