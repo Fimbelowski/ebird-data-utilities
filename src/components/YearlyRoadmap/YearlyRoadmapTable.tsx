@@ -63,6 +63,7 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
               {MONTHS.map((_, monthIndex) => (
                 <MonthlySpeciesData
                   key={`row_${rowIndex}_month_data_${monthIndex}`}
+                  monthIndex={monthIndex}
                   monthlySpeciesData={
                     yearlyRoadmap.monthlyBreakdown[monthIndex][rowIndex]
                   }

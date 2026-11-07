@@ -46,6 +46,7 @@ export default function buildYearlyRoadmap(
   const yearlyRoadmap: YearlyRoadmap = {
     numTotalSpecies: 0,
     monthlyBreakdown: [[], [], [], [], [], [], [], [], [], [], [], []],
+    speciesCommonNameToMonthIndexToMonthRank: new Map(),
   };
 
   barchart.taxonToFrequencies.forEach((frequencies, taxon) => {
@@ -101,12 +102,24 @@ export default function buildYearlyRoadmap(
     if (monthsMeetingCriteria.length > 0) {
       monthsMeetingCriteria
         .slice(0, topNMonths)
-        .forEach(({ frequencies, originalMonthIndex }) => {
-          yearlyRoadmap.monthlyBreakdown[originalMonthIndex].push({
-            species: taxon,
-            frequencies,
-          });
-        });
+        .forEach(
+          ({ frequencies, originalMonthIndex }, monthMeetingCriteriaIndex) => {
+            yearlyRoadmap.monthlyBreakdown[originalMonthIndex].push({
+              species: taxon,
+              frequencies,
+            });
+
+            const monthRank = monthMeetingCriteriaIndex + 1;
+
+            const monthIndexToMonthRank =
+              yearlyRoadmap.speciesCommonNameToMonthIndexToMonthRank.getOrInsert(
+                taxon,
+                new Map([[originalMonthIndex, monthRank]]),
+              );
+
+            monthIndexToMonthRank.set(originalMonthIndex, monthRank);
+          },
+        );
     }
   });
 

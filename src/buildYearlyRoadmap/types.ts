@@ -22,4 +22,5 @@ export interface YearlyRoadmap {
     MonthlyBucket,
     MonthlyBucket,
   ];
+  speciesCommonNameToMonthIndexToMonthRank: Map<string, Map<number, number>>;
 }
