@@ -167,6 +167,7 @@ export default function YearlyRoadmapForm() {
         ref={minimumFrequencyThresholdInputRef}
         required
         step={0.1}
+        suffixLabel="%"
         value={minimumFrequencyThreshold.toString()}
       />
       <NumberInput
