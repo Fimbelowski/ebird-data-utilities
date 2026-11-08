@@ -4,6 +4,22 @@ import { userEvent } from 'vitest/browser';
 
 import BaseInput, { type Props as BaseInputProps } from './BaseInput';
 
+const EXAMPLE_CHECKBOX_INPUT_PROPS: BaseInputProps = {
+  checked: true,
+  id: 'test_id',
+  label: 'Test Label',
+  onChange: vi.fn(),
+  type: 'checkbox',
+};
+
+const EXAMPLE_FILE_INPUT_PROPS: BaseInputProps = {
+  accept: '.txt',
+  id: 'test_id',
+  label: 'Test Label',
+  onChange: vi.fn(),
+  type: 'file',
+};
+
 const EXAMPLE_NUMBER_INPUT_PROPS: BaseInputProps = {
   id: 'test_id',
   max: 100,
@@ -13,14 +29,6 @@ const EXAMPLE_NUMBER_INPUT_PROPS: BaseInputProps = {
   step: 2,
   type: 'number',
   value: '',
-};
-
-const EXAMPLE_FILE_INPUT_PROPS: BaseInputProps = {
-  accept: '.txt',
-  id: 'test_id',
-  label: 'Test Label',
-  onChange: vi.fn(),
-  type: 'file',
 };
 
 describe('BaseInput', () => {
@@ -61,5 +69,14 @@ describe('BaseInput', () => {
     const input = screen.getByLabelText(EXAMPLE_FILE_INPUT_PROPS.label);
 
     expect(input).toHaveAttribute('accept');
+  });
+
+  it('properly binds the accept attribute when type is "checkbox"', async () => {
+    const screen = await render(
+      <BaseInput {...EXAMPLE_CHECKBOX_INPUT_PROPS} />,
+    );
+    const input = screen.getByLabelText(EXAMPLE_CHECKBOX_INPUT_PROPS.label);
+
+    expect(input).toHaveAttribute('checked');
   });
 });
