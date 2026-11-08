@@ -44,6 +44,7 @@ export default function buildYearlyRoadmap(
   isBoundedNumberOrThrow(topNMonths, 1, 12);
 
   const yearlyRoadmap: YearlyRoadmap = {
+    numTotalRows: 0,
     numTotalSpecies: 0,
     monthlyBreakdown: [[], [], [], [], [], [], [], [], [], [], [], []],
     speciesCommonNameToMonthIndexToMonthRank: new Map(),
@@ -129,6 +130,10 @@ export default function buildYearlyRoadmap(
   });
 
   yearlyRoadmap.monthlyBreakdown.forEach((month) => {
+    yearlyRoadmap.numTotalRows = Math.max(
+      yearlyRoadmap.numTotalRows,
+      month.length,
+    );
     month.sort((a, b) => frequenciesComparator(a.frequencies, b.frequencies));
   });
 

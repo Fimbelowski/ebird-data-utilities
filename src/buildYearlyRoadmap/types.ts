@@ -6,6 +6,7 @@ export interface MonthlySpeciesData {
 type MonthlyBucket = MonthlySpeciesData[];
 
 export interface YearlyRoadmap {
+  numTotalRows: number;
   numTotalSpecies: number;
   // One bucket for each month
   monthlyBreakdown: [

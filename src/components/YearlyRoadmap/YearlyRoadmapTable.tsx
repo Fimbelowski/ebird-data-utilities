@@ -1,3 +1,5 @@
+import getLocaleMonthNameLong from './getLocaleMonthNameLong';
+import getWeekTitle from './getWeekTitle';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import type { YearlyRoadmap } from '../../buildYearlyRoadmap/types';
@@ -11,25 +13,10 @@ interface Props {
 const MONTHS: string[] = [];
 
 for (let i = 0; i < NUM_MONTHS_PER_YEAR; i++) {
-  MONTHS.push(new Date(0, i).toLocaleString('default', { month: 'long' }));
+  MONTHS.push(getLocaleMonthNameLong(i));
 }
 
 export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
-  const numRows = yearlyRoadmap.monthlyBreakdown.reduce(
-    (previousMax, currentMonth) => Math.max(previousMax, currentMonth.length),
-    0,
-  );
-
-  function getSubcolumnTitle(subcolumnIndex: number) {
-    const remainder = subcolumnIndex % COL_SPAN;
-
-    if (remainder === 0 || remainder === 1) {
-      return undefined;
-    }
-
-    return `W${remainder - 1}`;
-  }
-
   return (
     <table>
       <colgroup span={NUM_MONTHS_PER_YEAR}>
@@ -51,12 +38,12 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
           {Array(NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 1))
             .fill(null)
             .map((_, index) => (
-              <th key={`subcolumn_${index}`}>{getSubcolumnTitle(index)}</th>
+              <th key={`subcolumn_${index}`}>{getWeekTitle(index, 6)}</th>
             ))}
         </tr>
       </thead>
       <tbody>
-        {Array(numRows)
+        {Array(yearlyRoadmap.numTotalRows)
           .fill(null)
           .map((_, rowIndex) => (
             <tr key={`row_${rowIndex}`}>
