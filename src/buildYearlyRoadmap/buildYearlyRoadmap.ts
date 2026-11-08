@@ -111,13 +111,18 @@ export default function buildYearlyRoadmap(
 
             const monthRank = monthMeetingCriteriaIndex + 1;
 
+            const { speciesCommonNameToMonthIndexToMonthRank } = yearlyRoadmap;
+
             const monthIndexToMonthRank =
-              yearlyRoadmap.speciesCommonNameToMonthIndexToMonthRank.getOrInsert(
-                taxon,
-                new Map([[originalMonthIndex, monthRank]]),
-              );
+              speciesCommonNameToMonthIndexToMonthRank.has(taxon)
+                ? speciesCommonNameToMonthIndexToMonthRank.get(taxon)!
+                : new Map([[originalMonthIndex, monthRank]]);
 
             monthIndexToMonthRank.set(originalMonthIndex, monthRank);
+            speciesCommonNameToMonthIndexToMonthRank.set(
+              taxon,
+              monthIndexToMonthRank,
+            );
           },
         );
     }
