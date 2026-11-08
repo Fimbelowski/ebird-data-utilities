@@ -46,7 +46,7 @@ export type Props =
   | TypeTextSpecificProps;
 
 export default function BaseInput(props: Props) {
-  const { disabled, id, label, onChange, ref, required, type } = props;
+  const { disabled, id, label, onChange, ref, required, type, ...rest } = props;
   let value;
 
   if (type !== 'checkbox' && type !== 'file') {
@@ -66,6 +66,7 @@ export default function BaseInput(props: Props) {
         required={required}
         type={type}
         value={value}
+        {...rest}
       />
       {type !== 'checkbox' && props.suffixLabel && (
         <label htmlFor={id}>{props.suffixLabel}</label>

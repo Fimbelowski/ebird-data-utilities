@@ -23,7 +23,7 @@ const EXAMPLE_FILE_INPUT_PROPS: BaseInputProps = {
   type: 'file',
 };
 
-describe('FileInput', () => {
+describe('BaseInput', () => {
   it('renders a label correctly', async () => {
     const screen = await render(<BaseInput {...EXAMPLE_NUMBER_INPUT_PROPS} />);
 
