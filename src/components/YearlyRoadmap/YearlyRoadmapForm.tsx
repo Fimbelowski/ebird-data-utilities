@@ -132,18 +132,6 @@ export default function YearlyRoadmapForm() {
     reader.readAsText(files[0]);
   }
 
-  function onIncludeLocationCodeInLink(event: ChangeEvent<HTMLInputElement>) {
-    updateIncludeLocationCodeInLinks(event.target.checked);
-  }
-
-  function onLocationCodeChange(event: ChangeEvent<HTMLInputElement>) {
-    updateLocationCode(event.target.value);
-  }
-
-  function onMakeSpeciesNamesLinksChange(event: ChangeEvent<HTMLInputElement>) {
-    updateMakeSpeciesNamesLinks(event.target.checked);
-  }
-
   function onMinimumFrequencyThresholdChange(
     event: ChangeEvent<HTMLInputElement>,
   ) {
@@ -156,10 +144,6 @@ export default function YearlyRoadmapForm() {
   ) {
     const valueAsNumber = parseInt(event.target.value, 10);
     updateMinimumWeeksAtOrAboveThreshold(valueAsNumber);
-  }
-
-  function onShowRankIndicatorsChange(event: ChangeEvent<HTMLInputElement>) {
-    updateShowRankIndicators(event.target.checked);
   }
 
   function onTopNMonthsChange(event: ChangeEvent<HTMLInputElement>) {
@@ -215,13 +199,13 @@ export default function YearlyRoadmapForm() {
         checked={showRankIndicators}
         id="show_rank_indicators"
         label="Show Rank Indicators"
-        onChange={onShowRankIndicatorsChange}
+        onChange={(event) => updateShowRankIndicators(event.target.checked)}
       />
       <TextInput
         disabled={isMissingBarchart}
         id="location_code"
         label="Location Code (Auto-detected)"
-        onChange={onLocationCodeChange}
+        onChange={(event) => updateLocationCode(event.target.value)}
         value={locationCode}
       />
       <CheckboxInput
@@ -229,14 +213,16 @@ export default function YearlyRoadmapForm() {
         checked={makeSpeciesNamesLinks}
         id="make_species_names_links"
         label="Make Species Names Links"
-        onChange={onMakeSpeciesNamesLinksChange}
+        onChange={(event) => updateMakeSpeciesNamesLinks(event.target.checked)}
       />
       <CheckboxInput
         disabled={isMissingBarchart || !makeSpeciesNamesLinks}
         checked={includeLocationCodeInLinks}
         id="include_location_code_in_link"
         label="Include Location Code in Species Page Link"
-        onChange={onIncludeLocationCodeInLink}
+        onChange={(event) =>
+          updateIncludeLocationCodeInLinks(event.target.checked)
+        }
       />
       <div>
         {excludedSpecies.size} species excluded
