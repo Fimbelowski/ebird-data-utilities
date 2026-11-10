@@ -1,0 +1,203 @@
+import type Barchart from '../parseBarchart/types';
+import type { EbirdTaxonomy } from '../ebirdTaxonomy/types';
+import frequenciesComparator from './frequenciesComparator';
+import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
+import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
+import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
+import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
+
+export interface MonthlySpeciesData {
+  frequencies: number[];
+  monthIndex: number;
+  species: string;
+}
+
+type MonthlyBucket = MonthlySpeciesData[];
+
+export interface Options {
+  excludedSpecies: Set<string>;
+  minimumFrequencyThreshold: number;
+  minimumWeeksPerMonthAtOrAboveThreshold: number;
+  topNMonths: number;
+}
+
+// TODO: Add tests
+export default class YearlyRoadmap {
+  private acceptableSpecies: Set<string> = new Set();
+  public monthlyBreakdown: [
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+    MonthlyBucket,
+  ] = [[], [], [], [], [], [], [], [], [], [], [], []];
+  private speciesCommonNameToMonthIndexToMonthRank: Map<
+    string,
+    Map<number, number>
+  > = new Map();
+
+  constructor(
+    barchart: Barchart,
+    ebirdTaxonomy: EbirdTaxonomy,
+    {
+      excludedSpecies,
+      minimumFrequencyThreshold,
+      minimumWeeksPerMonthAtOrAboveThreshold,
+      topNMonths,
+    }: Options,
+  ) {
+    isValidBarchartOrThrow(barchart);
+
+    isNotNanOrThrow(minimumFrequencyThreshold);
+    isBoundedNumberOrThrow(minimumFrequencyThreshold, 0, 1);
+
+    isNotNanOrThrow(minimumWeeksPerMonthAtOrAboveThreshold);
+    isSafeIntegerOrThrow(minimumWeeksPerMonthAtOrAboveThreshold);
+    isBoundedNumberOrThrow(minimumWeeksPerMonthAtOrAboveThreshold, 1, 4);
+
+    isNotNanOrThrow(topNMonths);
+    isSafeIntegerOrThrow(topNMonths);
+    isBoundedNumberOrThrow(topNMonths, 1, 12);
+
+    barchart.taxonToFrequencies.forEach((frequencies, taxon) => {
+      const ebirdTaxon = ebirdTaxonomy.get(taxon);
+
+      if (ebirdTaxon === undefined) {
+        throw new Error(`Unrecognized taxon ${taxon}.`);
+      }
+
+      // Only species taxa are valid for a roadmap
+      if (ebirdTaxon.category !== 'species') {
+        return;
+      }
+
+      // Ignore excluded species
+      if (excludedSpecies.has(ebirdTaxon.commonName)) {
+        return;
+      }
+
+      const monthsMeetingCriteria: MonthlySpeciesData[] = [];
+
+      // For every month in the year, determine if that month meets the criteria for an acceptable target.
+      // If so, add that month to monthsMeetingCriteria, which is sorted based on cumulativeFrequency.
+      for (let i = 0; i < NUM_MONTHS_PER_YEAR; i++) {
+        const left = i * NUM_WEEKS_PER_MONTH;
+        const right = left + NUM_WEEKS_PER_MONTH;
+
+        const currentMonthFrequencies = frequencies.slice(left, right);
+
+        let numWeeksAtOrAboveThreshold = 0;
+
+        currentMonthFrequencies.forEach((frequency) => {
+          if (frequency >= minimumFrequencyThreshold) {
+            numWeeksAtOrAboveThreshold++;
+          }
+        });
+
+        if (
+          numWeeksAtOrAboveThreshold >= minimumWeeksPerMonthAtOrAboveThreshold
+        ) {
+          this.acceptableSpecies.add(taxon);
+
+          const currentMonthData: MonthlySpeciesData = {
+            frequencies: currentMonthFrequencies,
+            monthIndex: i,
+            species: taxon,
+          };
+
+          monthsMeetingCriteria.push(currentMonthData);
+        }
+      }
+
+      monthsMeetingCriteria.sort((a, b) =>
+        frequenciesComparator(a.frequencies, b.frequencies),
+      );
+
+      // If there are any months that meet the criteria, add the species and frequencies to the appropriate monthly bucket.
+      if (monthsMeetingCriteria.length > 0) {
+        monthsMeetingCriteria
+          .slice(0, topNMonths)
+          .forEach(({ frequencies, monthIndex }, monthMeetingCriteriaIndex) => {
+            this.monthlyBreakdown[monthIndex].push({
+              frequencies,
+              monthIndex,
+              species: taxon,
+            });
+
+            const monthRank = monthMeetingCriteriaIndex + 1;
+
+            const { speciesCommonNameToMonthIndexToMonthRank } = this;
+
+            const monthIndexToMonthRank =
+              speciesCommonNameToMonthIndexToMonthRank.has(taxon)
+                ? speciesCommonNameToMonthIndexToMonthRank.get(taxon)!
+                : new Map([[monthIndex, monthRank]]);
+
+            monthIndexToMonthRank.set(monthIndex, monthRank);
+            speciesCommonNameToMonthIndexToMonthRank.set(
+              taxon,
+              monthIndexToMonthRank,
+            );
+          });
+      }
+    });
+
+    this.monthlyBreakdown.forEach((month) => {
+      month.sort((a, b) => frequenciesComparator(a.frequencies, b.frequencies));
+    });
+  }
+
+  public get numTotalRows() {
+    return this.monthlyBreakdown.reduce(
+      (currentNumTotalRows, currentMonthlyBreakdown) =>
+        Math.max(currentNumTotalRows, currentMonthlyBreakdown.length),
+      0,
+    );
+  }
+
+  public get numTotalSpecies() {
+    return this.acceptableSpecies.size;
+  }
+
+  public getSpeciesMonthRank(species: string, monthIndex: number) {
+    const monthIndexToMonthRank =
+      this.speciesCommonNameToMonthIndexToMonthRank.get(species);
+
+    if (monthIndexToMonthRank === undefined) {
+      throw new Error(
+        `Species "${species}" not found when looking for month rank.`,
+      );
+    }
+
+    const monthRank = monthIndexToMonthRank.get(monthIndex);
+
+    if (monthRank === undefined) {
+      throw new Error(
+        `Month with index ${monthIndex} not found for species "${species}".`,
+      );
+    }
+
+    return monthRank;
+  }
+
+  public getSpeciesNumAcceptableMonths(species: string) {
+    const monthIndexToMonthRank =
+      this.speciesCommonNameToMonthIndexToMonthRank.get(species);
+
+    if (monthIndexToMonthRank === undefined) {
+      throw new Error(
+        `Species "${species}" not found when looking for month rank.`,
+      );
+    }
+
+    return monthIndexToMonthRank.size;
+  }
+}

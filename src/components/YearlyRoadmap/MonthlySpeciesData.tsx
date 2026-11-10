@@ -1,6 +1,6 @@
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesPageLink from './getSpeciesPageLink';
-import type { MonthlySpeciesData } from '../../buildYearlyRoadmap/types';
+import type { MonthlySpeciesData } from '../../buildYearlyRoadmap/YearlyRoadmap';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
 
@@ -25,36 +25,6 @@ export default function MonthlySpeciesData({
   const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
-
-  function getMonthRank(species: string, monthIndex: number) {
-    const monthIndextoMonthRank =
-      yearlyRoadmap!.speciesCommonNameToMonthIndexToMonthRank.get(species);
-
-    if (monthIndextoMonthRank === undefined) {
-      throw new Error(`Species "${species}" not found in yearly roadmap.`);
-    }
-
-    const rank = monthIndextoMonthRank.get(monthIndex);
-
-    if (rank === undefined) {
-      throw new Error(
-        `Could not find rank for month ${monthIndex} for species "${species}".`,
-      );
-    }
-
-    return getOrdinalNumber(rank);
-  }
-
-  function hasFewerAcceptableMonthsThanTopNMonths(species: string) {
-    const monthIndextoMonthRank =
-      yearlyRoadmap!.speciesCommonNameToMonthIndexToMonthRank.get(species);
-
-    if (monthIndextoMonthRank === undefined) {
-      throw new Error(`Species "${species}" not found in yearly roadmap.`);
-    }
-
-    return monthIndextoMonthRank.size < topNMonths;
-  }
 
   return (
     <>
@@ -81,11 +51,18 @@ export default function MonthlySpeciesData({
               <>
                 <span>
                   {' '}
-                  ({getMonthRank(monthlySpeciesData.species, monthIndex)})
+                  (
+                  {getOrdinalNumber(
+                    yearlyRoadmap!.getSpeciesMonthRank(
+                      monthlySpeciesData.species,
+                      monthIndex,
+                    ),
+                  )}
+                  )
                 </span>
-                {hasFewerAcceptableMonthsThanTopNMonths(
+                {yearlyRoadmap!.getSpeciesNumAcceptableMonths(
                   monthlySpeciesData.species,
-                ) && <span> (!)</span>}
+                ) < topNMonths && <span> (!)</span>}
               </>
             )}
           </>

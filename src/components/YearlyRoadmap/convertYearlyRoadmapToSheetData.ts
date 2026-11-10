@@ -2,14 +2,14 @@ import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getWeekTitle from './getWeekTitle';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import type { Row, SheetData } from 'write-excel-file/browser';
-import type {
-  MonthlySpeciesData,
-  YearlyRoadmap,
-} from '../../buildYearlyRoadmap/types';
+import YearlyRoadmap, {
+  type MonthlySpeciesData,
+} from '../../buildYearlyRoadmap/YearlyRoadmap';
 
 const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
-  species: '',
   frequencies: [],
+  monthIndex: 0,
+  species: '',
 };
 
 export default function convertYearlyRoadmapToSheetData(

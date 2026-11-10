@@ -2,7 +2,7 @@ import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getWeekTitle from './getWeekTitle';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import type { YearlyRoadmap } from '../../buildYearlyRoadmap/types';
+import YearlyRoadmap from '../../buildYearlyRoadmap/YearlyRoadmap';
 
 const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
 
@@ -29,13 +29,13 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
       <thead>
         <tr>
           {MONTHS.map((month, index) => (
-            <th key={`header_row${index}`} colSpan={NUM_WEEKS_PER_MONTH + 1}>
+            <th key={`header_row${index}`} colSpan={NUM_WEEKS_PER_MONTH + 2}>
               {month}
             </th>
           ))}
         </tr>
         <tr>
-          {Array(NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 1))
+          {Array(NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 2))
             .fill(null)
             .map((_, index) => (
               <th key={`subcolumn_${index}`}>{getWeekTitle(index, 6)}</th>
