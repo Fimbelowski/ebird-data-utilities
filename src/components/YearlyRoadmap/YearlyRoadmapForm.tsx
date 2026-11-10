@@ -7,7 +7,7 @@ import NumberInput from '../NumberInput';
 import parseBarchart from '../../parseBarchart/parseBarchart';
 import TextInput from '../TextInput';
 import useBoundStore from '../../store/useBoundStore';
-import YearlyRoadmap from '../../buildYearlyRoadmap/YearlyRoadmap';
+import YearlyRoadmap from '../../YearlyRoadmap/YearlyRoadmap';
 
 export default function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);

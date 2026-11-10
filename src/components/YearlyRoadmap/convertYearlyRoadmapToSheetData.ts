@@ -4,7 +4,7 @@ import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import type { Row, SheetData } from 'write-excel-file/browser';
 import YearlyRoadmap, {
   type MonthlySpeciesData,
-} from '../../buildYearlyRoadmap/YearlyRoadmap';
+} from '../../YearlyRoadmap/YearlyRoadmap';
 
 const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
   frequencies: [],

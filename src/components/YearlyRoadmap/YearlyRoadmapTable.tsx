@@ -2,7 +2,7 @@ import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getWeekTitle from './getWeekTitle';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import YearlyRoadmap from '../../buildYearlyRoadmap/YearlyRoadmap';
+import YearlyRoadmap from '../../YearlyRoadmap/YearlyRoadmap';
 
 const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
 

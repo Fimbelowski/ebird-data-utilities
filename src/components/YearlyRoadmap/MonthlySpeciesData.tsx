@@ -1,6 +1,6 @@
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesPageLink from './getSpeciesPageLink';
-import type { MonthlySpeciesData } from '../../buildYearlyRoadmap/YearlyRoadmap';
+import type { MonthlySpeciesData } from '../../YearlyRoadmap/YearlyRoadmap';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
 
