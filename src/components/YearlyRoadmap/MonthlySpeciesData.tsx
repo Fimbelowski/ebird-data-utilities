@@ -22,6 +22,7 @@ export default function MonthlySpeciesData({
   const makeSpeciesNamesLinks = useBoundStore(
     (state) => state.makeSpeciesNamesLinks,
   );
+  const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
@@ -76,7 +77,7 @@ export default function MonthlySpeciesData({
               <span>{monthlySpeciesData.species}</span>
             )}
 
-            {topNMonths > 1 && (
+            {showRankIndicators && topNMonths > 1 && (
               <>
                 <span>
                   {' '}

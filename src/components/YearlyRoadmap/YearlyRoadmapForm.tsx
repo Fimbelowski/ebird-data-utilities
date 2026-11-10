@@ -29,6 +29,7 @@ export default function YearlyRoadmapForm() {
   const resetExcludedSpecies = useBoundStore(
     (state) => state.resetExcludedSpecies,
   );
+  const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const updateBarchart = useBoundStore((state) => state.updateBarchart);
   const updateIncludeLocationCodeInLinks = useBoundStore(
@@ -43,6 +44,9 @@ export default function YearlyRoadmapForm() {
   );
   const updateMinimumWeeksAtOrAboveThreshold = useBoundStore(
     (state) => state.updateMinimumWeeksAtOrAboveThreshold,
+  );
+  const updateShowRankIndicators = useBoundStore(
+    (state) => state.updateShowRankIndicators,
   );
   const updateTopNMonths = useBoundStore((state) => state.updateTopNMonths);
   const updateYearlyRoadmap = useBoundStore(
@@ -154,6 +158,10 @@ export default function YearlyRoadmapForm() {
     updateMinimumWeeksAtOrAboveThreshold(valueAsNumber);
   }
 
+  function onShowRankIndicatorsChange(event: ChangeEvent<HTMLInputElement>) {
+    updateShowRankIndicators(event.target.checked);
+  }
+
   function onTopNMonthsChange(event: ChangeEvent<HTMLInputElement>) {
     const valueAsNumber = parseInt(event.target.value, 10);
     updateTopNMonths(valueAsNumber);
@@ -201,6 +209,13 @@ export default function YearlyRoadmapForm() {
         ref={topNMonthsInputRef}
         required
         value={topNMonths.toString()}
+      />
+      <CheckboxInput
+        disabled={isMissingBarchart}
+        checked={showRankIndicators}
+        id="show_rank_indicators"
+        label="Show Rank Indicators"
+        onChange={onShowRankIndicatorsChange}
       />
       <TextInput
         disabled={isMissingBarchart}

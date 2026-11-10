@@ -12,6 +12,7 @@ export interface YearlyRoadmapSlice {
   minimumWeeksAtOrAboveThreshold: number;
   removeExcludedSpecies: (speciesToInclude: string) => void;
   resetExcludedSpecies: () => void;
+  showRankIndicators: boolean;
   topNMonths: number;
   updateIncludeLocationCodeInLinks: (
     newIncludeLocationCodeInLinks: boolean,
@@ -23,6 +24,7 @@ export interface YearlyRoadmapSlice {
   updateMinimumWeeksAtOrAboveThreshold: (
     newMinimumWeeksAtOrAboveThresold: number,
   ) => void;
+  updateShowRankIndicators: (newShowRankIndicators: boolean) => void;
   updateTopNMonths: (newTopNMonths: number) => void;
   updateYearlyRoadmap: (newYearlyRoadmap: YearlyRoadmap | null) => void;
   yearlyRoadmap: YearlyRoadmap | null;
@@ -55,6 +57,7 @@ export const createYearlyRoadmapSlice: StateCreator<
     }),
   resetExcludedSpecies: () =>
     set(() => ({ excludedSpecies: new Set<string>() })),
+  showRankIndicators: true,
   topNMonths: 2,
   updateIncludeLocationCodeInLinks: (newIncludeLocationInLinks) =>
     set(() => ({ includeLocationCodeInLinks: newIncludeLocationInLinks })),
@@ -66,6 +69,8 @@ export const createYearlyRoadmapSlice: StateCreator<
     set(() => ({
       minimumWeeksAtOrAboveThreshold: newMinimumWeeksAtOrAboveThreshold,
     })),
+  updateShowRankIndicators: (newShowRankIndicators) =>
+    set(() => ({ showRankIndicators: newShowRankIndicators })),
   updateTopNMonths: (newTopNMonths) =>
     set(() => ({ topNMonths: newTopNMonths })),
   updateYearlyRoadmap: (newYearlyRoadmap) =>
