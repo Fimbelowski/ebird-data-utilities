@@ -51,7 +51,7 @@ export default function convertYearlyRoadmapToSheetData(
     weekTitlesRow.push({
       align: 'center',
       fontWeight: 'bold',
-      value: getWeekTitle(i, 5),
+      value: getWeekTitle(i, 1),
     });
   }
 

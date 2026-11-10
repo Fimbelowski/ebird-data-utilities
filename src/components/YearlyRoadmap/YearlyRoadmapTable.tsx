@@ -38,7 +38,7 @@ export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
           {Array(NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 2))
             .fill(null)
             .map((_, index) => (
-              <th key={`subcolumn_${index}`}>{getWeekTitle(index, 6)}</th>
+              <th key={`subcolumn_${index}`}>{getWeekTitle(index, 2)}</th>
             ))}
         </tr>
       </thead>
