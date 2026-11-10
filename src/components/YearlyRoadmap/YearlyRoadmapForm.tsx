@@ -17,6 +17,9 @@ export default function YearlyRoadmapForm() {
     (state) => state.includeLocationCodeInLinks,
   );
   const locationCode = useBoundStore((state) => state.locationCode);
+  const makeSpeciesNamesLinks = useBoundStore(
+    (state) => state.makeSpeciesNamesLinks,
+  );
   const minimumFrequencyThreshold = useBoundStore(
     (state) => state.minimumFrequencyThreshold,
   );
@@ -32,6 +35,9 @@ export default function YearlyRoadmapForm() {
     (state) => state.updateIncludeLocationCodeInLinks,
   );
   const updateLocationCode = useBoundStore((state) => state.updateLocationCode);
+  const updateMakeSpeciesNamesLinks = useBoundStore(
+    (state) => state.updateMakeSpeciesNamesLinks,
+  );
   const updateMinimumFrequencyThreshold = useBoundStore(
     (state) => state.updateMinimumFrequencyThreshold,
   );
@@ -130,6 +136,10 @@ export default function YearlyRoadmapForm() {
     updateLocationCode(event.target.value);
   }
 
+  function onMakeSpeciesNamesLinksChange(event: ChangeEvent<HTMLInputElement>) {
+    updateMakeSpeciesNamesLinks(event.target.checked);
+  }
+
   function onMinimumFrequencyThresholdChange(
     event: ChangeEvent<HTMLInputElement>,
   ) {
@@ -201,6 +211,13 @@ export default function YearlyRoadmapForm() {
       />
       <CheckboxInput
         disabled={isMissingBarchart}
+        checked={makeSpeciesNamesLinks}
+        id="make_species_names_links"
+        label="Make Species Names Links"
+        onChange={onMakeSpeciesNamesLinksChange}
+      />
+      <CheckboxInput
+        disabled={isMissingBarchart || !makeSpeciesNamesLinks}
         checked={includeLocationCodeInLinks}
         id="include_location_code_in_link"
         label="Include Location Code in Species Page Link"

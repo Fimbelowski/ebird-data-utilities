@@ -19,6 +19,9 @@ export default function MonthlySpeciesData({
     (state) => state.includeLocationCodeInLinks,
   );
   const locationCode = useBoundStore((state) => state.locationCode);
+  const makeSpeciesNamesLinks = useBoundStore(
+    (state) => state.makeSpeciesNamesLinks,
+  );
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
@@ -57,17 +60,22 @@ export default function MonthlySpeciesData({
       <td style={{ textWrap: 'nowrap' }}>
         {monthlySpeciesData?.species && (
           <>
-            <a
-              href={getSpeciesPageLink(
-                monthlySpeciesData.species,
-                ebirdTaxonomy,
-                locationCode,
-                includeLocationCodeInLinks,
-              )}
-              target="_blank"
-            >
-              {monthlySpeciesData?.species}
-            </a>
+            {makeSpeciesNamesLinks ? (
+              <a
+                href={getSpeciesPageLink(
+                  monthlySpeciesData.species,
+                  ebirdTaxonomy,
+                  locationCode,
+                  includeLocationCodeInLinks,
+                )}
+                target="_blank"
+              >
+                {monthlySpeciesData.species}
+              </a>
+            ) : (
+              <span>{monthlySpeciesData.species}</span>
+            )}
+
             {topNMonths > 1 && (
               <>
                 <span>
