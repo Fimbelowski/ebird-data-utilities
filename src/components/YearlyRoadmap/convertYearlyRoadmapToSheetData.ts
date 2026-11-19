@@ -1,4 +1,5 @@
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
+import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getWeekTitle from './getWeekTitle';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import type { Row, SheetData } from 'write-excel-file/browser';
@@ -14,6 +15,7 @@ const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
 
 export default function convertYearlyRoadmapToSheetData(
   yearlyRoadmap: YearlyRoadmap,
+  topNMonths: number,
 ): SheetData {
   const sheetData: SheetData = [];
 
@@ -23,6 +25,7 @@ export default function convertYearlyRoadmapToSheetData(
   ];
 
   sheetData.push(numTotalSpeciesRow);
+
   // Add an empty row
   sheetData.push([]);
 
@@ -65,7 +68,22 @@ export default function convertYearlyRoadmapToSheetData(
         yearlyRoadmap.monthlyBreakdown[j][i] ??
         PLACEHOLDER_MONTHLY_SPECIES_DATA;
 
-      speciesRow.push({ value: species });
+      let cellValue = species;
+
+      if (species !== '') {
+        cellValue = `${cellValue} (${getOrdinalNumber(yearlyRoadmap.getSpeciesMonthRank(species, j))})`;
+
+        const numAcceptableMonths =
+          yearlyRoadmap.getSpeciesNumAcceptableMonths(species);
+
+        if (numAcceptableMonths < topNMonths) {
+          cellValue = `${cellValue} (!)`;
+        }
+      }
+
+      speciesRow.push({
+        value: cellValue,
+      });
 
       for (let k = 0; k < NUM_WEEKS_PER_MONTH; k++) {
         const frequency = frequencies[k];
