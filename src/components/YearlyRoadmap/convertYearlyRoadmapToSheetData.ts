@@ -1,8 +1,9 @@
+import type { Row, SheetData } from 'write-excel-file/browser';
+
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getWeekTitle from './getWeekTitle';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import type { Row, SheetData } from 'write-excel-file/browser';
 import YearlyRoadmap, {
   type MonthlySpeciesData,
 } from '../../YearlyRoadmap/YearlyRoadmap';
