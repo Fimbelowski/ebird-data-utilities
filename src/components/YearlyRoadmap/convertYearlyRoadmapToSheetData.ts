@@ -71,7 +71,7 @@ export default function convertYearlyRoadmapToSheetData(
 
       let cellValue = species;
 
-      if (species !== '') {
+      if (species !== '' && topNMonths > 1) {
         cellValue = `${cellValue} (${getOrdinalNumber(yearlyRoadmap.getSpeciesMonthRank(species, j))})`;
 
         const numAcceptableMonths =
