@@ -6,12 +6,17 @@ import YearlyRoadmapTable from './YearlyRoadmapTable';
 
 export default function YearlyRoadmap() {
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
+  const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   function onExportToXlsx() {
     writeXlsxFile(
-      convertYearlyRoadmapToSheetData(yearlyRoadmap!, topNMonths),
+      convertYearlyRoadmapToSheetData(
+        yearlyRoadmap!,
+        showRankIndicators,
+        topNMonths,
+      ),
     ).toFile('Yearly Roadmap.xlsx');
   }
 

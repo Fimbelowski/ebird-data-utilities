@@ -1,12 +1,16 @@
 import type { Row, SheetData } from 'write-excel-file/browser';
 
+import getLegendFewerThanTopNMonthsText from './getLegendFewerThanTopNMonthsText';
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getWeekTitle from './getWeekTitle';
+import { LEGEND_MONTH_RANK } from './STRINGS';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import YearlyRoadmap, {
   type MonthlySpeciesData,
 } from '../../YearlyRoadmap/YearlyRoadmap';
+
+const LEGEND_TEXT_COLUMN_SPAN = 7;
 
 const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
   frequencies: [],
@@ -16,6 +20,7 @@ const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
 
 export default function convertYearlyRoadmapToSheetData(
   yearlyRoadmap: YearlyRoadmap,
+  showRankIndicators: boolean,
   topNMonths: number,
 ): SheetData {
   const sheetData: SheetData = [];
@@ -29,6 +34,17 @@ export default function convertYearlyRoadmapToSheetData(
 
   // Add an empty row
   sheetData.push([]);
+
+  // Add two rows for legend content
+  sheetData.push([
+    { columnSpan: LEGEND_TEXT_COLUMN_SPAN, value: LEGEND_MONTH_RANK },
+  ]);
+  sheetData.push([
+    {
+      columnSpan: LEGEND_TEXT_COLUMN_SPAN,
+      value: getLegendFewerThanTopNMonthsText(topNMonths),
+    },
+  ]);
 
   const monthTitlesRow: Row = [];
 
@@ -71,7 +87,7 @@ export default function convertYearlyRoadmapToSheetData(
 
       let cellValue = species;
 
-      if (species !== '' && topNMonths > 1) {
+      if (species !== '' && showRankIndicators && topNMonths > 1) {
         cellValue = `${cellValue} (${getOrdinalNumber(yearlyRoadmap.getSpeciesMonthRank(species, j))})`;
 
         const numAcceptableMonths =
