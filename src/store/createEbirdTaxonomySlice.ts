@@ -7,6 +7,7 @@ import rawEbirdTaxonomy from '../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 
 export interface EbirdTaxonomySlice {
   ebirdTaxonomy: EbirdTaxonomy;
+  updateEbirdTaxonomy: (newEbirdTaxonomy: EbirdTaxonomy) => void;
 }
 
 export const createEbirdTaxonomySlice: StateCreator<
@@ -14,6 +15,10 @@ export const createEbirdTaxonomySlice: StateCreator<
   [],
   [],
   EbirdTaxonomySlice
-> = () => ({
+> = (set) => ({
   ebirdTaxonomy: parseRawEbirdTaxonomy(rawEbirdTaxonomy),
+  updateEbirdTaxonomy: (newEbirdTaxonomy) =>
+    set(() => ({
+      ebirdTaxonomy: newEbirdTaxonomy,
+    })),
 });
