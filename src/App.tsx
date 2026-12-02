@@ -1,3 +1,4 @@
+import BarchartError from './components/BarchartError';
 import useFetchEbirdTaxonomy from './ebirdTaxonomy/useFetchEbirdTaxonomy';
 import YearlyRoadmapForm from './components/YearlyRoadmap/YearlyRoadmapForm';
 import YearlyRoadmap from './components/YearlyRoadmap/YearlyRoadmap';
@@ -8,6 +9,7 @@ function App() {
   return (
     <>
       <YearlyRoadmapForm />
+      <BarchartError />
       <YearlyRoadmap />
     </>
   );

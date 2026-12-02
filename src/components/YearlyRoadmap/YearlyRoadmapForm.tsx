@@ -16,6 +16,7 @@ export default function YearlyRoadmapForm() {
   const includeLocationCodeInLinks = useBoundStore(
     (state) => state.includeLocationCodeInLinks,
   );
+  const isError = useBoundStore((state) => state.isError);
   const locationCode = useBoundStore((state) => state.locationCode);
   const makeSpeciesNamesLinks = useBoundStore(
     (state) => state.makeSpeciesNamesLinks,
@@ -32,9 +33,11 @@ export default function YearlyRoadmapForm() {
   const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const updateBarchart = useBoundStore((state) => state.updateBarchart);
+  const updateErrorMessage = useBoundStore((state) => state.updateErrorMessage);
   const updateIncludeLocationCodeInLinks = useBoundStore(
     (state) => state.updateIncludeLocationCodeInLinks,
   );
+  const updateIsError = useBoundStore((state) => state.updateIsError);
   const updateLocationCode = useBoundStore((state) => state.updateLocationCode);
   const updateMakeSpeciesNamesLinks = useBoundStore(
     (state) => state.updateMakeSpeciesNamesLinks,
@@ -101,6 +104,8 @@ export default function YearlyRoadmapForm() {
   }
 
   function onBarchartChange(event: ChangeEvent<HTMLInputElement>) {
+    updateErrorMessage(null);
+    updateIsError(false);
     updateYearlyRoadmap(null);
 
     const files = event.target.files;
@@ -123,8 +128,12 @@ export default function YearlyRoadmapForm() {
           const parsedBarchart = parseBarchart(result);
 
           updateBarchart(parsedBarchart);
-        } catch (e) {
-          // TODO: Add error handling during parsing
+        } catch (error) {
+          updateIsError(true);
+
+          if (error instanceof Error) {
+            updateErrorMessage(error.message);
+          }
         }
       }
     };
@@ -160,7 +169,7 @@ export default function YearlyRoadmapForm() {
         onChange={onBarchartChange}
       />
       <NumberInput
-        disabled={isMissingBarchart}
+        disabled={isMissingBarchart || isError}
         id="frequency_threshold"
         label="Minimum Frequency Threshold"
         max={100}
@@ -173,7 +182,7 @@ export default function YearlyRoadmapForm() {
         value={minimumFrequencyThreshold.toString()}
       />
       <NumberInput
-        disabled={isMissingBarchart}
+        disabled={isMissingBarchart || isError}
         id="min_weeks_per_month"
         label="Minimum Weeks Per Month At or Above Threshold"
         max={4}
@@ -184,7 +193,7 @@ export default function YearlyRoadmapForm() {
         value={minimumWeeksAtOrAboveThreshold.toString()}
       />
       <NumberInput
-        disabled={isMissingBarchart}
+        disabled={isMissingBarchart || isError}
         id="top_n_months"
         label="Top N Months"
         max={12}
@@ -195,28 +204,28 @@ export default function YearlyRoadmapForm() {
         value={topNMonths.toString()}
       />
       <CheckboxInput
-        disabled={isMissingBarchart}
+        disabled={isMissingBarchart || isError}
         checked={showRankIndicators}
         id="show_rank_indicators"
         label="Show Rank Indicators"
         onChange={(event) => updateShowRankIndicators(event.target.checked)}
       />
       <TextInput
-        disabled={isMissingBarchart}
+        disabled={isMissingBarchart || isError}
         id="location_code"
         label="Location Code (Auto-detected)"
         onChange={(event) => updateLocationCode(event.target.value)}
         value={locationCode}
       />
       <CheckboxInput
-        disabled={isMissingBarchart}
+        disabled={isMissingBarchart || isError}
         checked={makeSpeciesNamesLinks}
         id="make_species_names_links"
         label="Make Species Names Links"
         onChange={(event) => updateMakeSpeciesNamesLinks(event.target.checked)}
       />
       <CheckboxInput
-        disabled={isMissingBarchart || !makeSpeciesNamesLinks}
+        disabled={isMissingBarchart || !makeSpeciesNamesLinks || isError}
         checked={includeLocationCodeInLinks}
         id="include_location_code_in_link"
         label="Include Location Code in Species Page Link"
@@ -227,7 +236,7 @@ export default function YearlyRoadmapForm() {
       <div>
         {excludedSpecies.size} species excluded
         <button
-          disabled={isMissingBarchart}
+          disabled={isMissingBarchart || isError}
           onClick={resetExcludedSpecies}
           type="button"
         >
