@@ -1,11 +1,15 @@
+import type { Row, SheetData } from 'write-excel-file/browser';
+
 import type Barchart from '../parseBarchart/types';
 import type { EbirdTaxonomy } from '../ebirdTaxonomy/types';
 import frequenciesComparator from './frequenciesComparator';
+import getOrdinalNumber from '../getOrdinalNumber/getOrdinalNumber';
 import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
 import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
 import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
+import pluralize from '../pluralize';
 
 export interface MonthlySpeciesData {
   frequencies: number[];
@@ -21,6 +25,14 @@ export interface Options {
   minimumWeeksPerMonthAtOrAboveThreshold: number;
   topNMonths: number;
 }
+
+const LEGEND_TEXT_COLUMN_SPAN = 7;
+
+const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
+  frequencies: [],
+  monthIndex: 0,
+  species: '',
+};
 
 // TODO: Add tests
 export default class YearlyRoadmap {
@@ -43,6 +55,7 @@ export default class YearlyRoadmap {
     string,
     Map<number, number>
   > = new Map();
+  private topNMonths: number;
 
   constructor(
     barchart: Barchart,
@@ -66,6 +79,8 @@ export default class YearlyRoadmap {
     isNotNanOrThrow(topNMonths);
     isSafeIntegerOrThrow(topNMonths);
     isBoundedNumberOrThrow(topNMonths, 1, 12);
+
+    this.topNMonths = topNMonths;
 
     barchart.taxonToFrequencies.forEach((frequencies, taxon) => {
       const ebirdTaxon = ebirdTaxonomy.get(taxon);
@@ -155,6 +170,32 @@ export default class YearlyRoadmap {
     });
   }
 
+  public get legendFewerThanTopNMonthsDescription() {
+    return `(!) = Species has fewer than "Top N Months" (${this.topNMonths}) qualifying ${pluralize('month', 'months', this.topNMonths)}`;
+  }
+
+  public static get legendMonthRankDescription() {
+    return '(1st), (2nd), (3rd), etc = The rank of that month for the given species';
+  }
+
+  public static getLocaleMonthNameLong(monthIndex: number) {
+    return new Date(0, monthIndex).toLocaleString('default', { month: 'long' });
+  }
+
+  public static getWeekTitle(columnIndex: number, numSkippedColumns: number) {
+    const numColumnsPerMonth = NUM_WEEKS_PER_MONTH + numSkippedColumns;
+
+    const remainder = columnIndex % numColumnsPerMonth;
+
+    if (remainder < numSkippedColumns) {
+      return '';
+    }
+
+    const weekNumber = remainder - numSkippedColumns + 1;
+
+    return `W${weekNumber}`;
+  }
+
   public get numTotalRows() {
     return this.monthlyBreakdown.reduce(
       (currentNumTotalRows, currentMonthlyBreakdown) =>
@@ -199,5 +240,103 @@ export default class YearlyRoadmap {
     }
 
     return monthIndexToMonthRank.size;
+  }
+
+  public toSheetData(showRankIndicators: boolean): SheetData {
+    const sheetData: SheetData = [];
+
+    const numTotalSpeciesRow: Row = [
+      { fontWeight: 'bold', value: 'Total Number of Species' },
+      this.numTotalSpecies,
+    ];
+
+    sheetData.push(numTotalSpeciesRow);
+
+    // Add an empty row
+    sheetData.push([]);
+
+    // Add two rows for legend content
+    sheetData.push([
+      {
+        columnSpan: LEGEND_TEXT_COLUMN_SPAN,
+        value: YearlyRoadmap.legendMonthRankDescription,
+      },
+    ]);
+    sheetData.push([
+      {
+        columnSpan: LEGEND_TEXT_COLUMN_SPAN,
+        value: this.legendFewerThanTopNMonthsDescription,
+      },
+    ]);
+
+    const monthTitlesRow: Row = [];
+
+    for (let i = 0; i < NUM_MONTHS_PER_YEAR; i++) {
+      monthTitlesRow.push(
+        {
+          align: 'center',
+          columnSpan: NUM_WEEKS_PER_MONTH + 1,
+          fontWeight: 'bold',
+          value: YearlyRoadmap.getLocaleMonthNameLong(i),
+        },
+        null,
+        null,
+        null,
+        null,
+      );
+    }
+
+    sheetData.push(monthTitlesRow);
+
+    const weekTitlesRow: Row = [];
+
+    for (let i = 0; i < NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 1); i++) {
+      weekTitlesRow.push({
+        align: 'center',
+        fontWeight: 'bold',
+        value: YearlyRoadmap.getWeekTitle(i, 1),
+      });
+    }
+
+    sheetData.push(weekTitlesRow);
+
+    for (let i = 0; i < this.numTotalRows; i++) {
+      const speciesRow: Row = [];
+
+      for (let j = 0; j < NUM_MONTHS_PER_YEAR; j++) {
+        const { frequencies, species } =
+          this.monthlyBreakdown[j][i] ?? PLACEHOLDER_MONTHLY_SPECIES_DATA;
+
+        let cellValue = species;
+
+        if (species !== '' && showRankIndicators && this.topNMonths > 1) {
+          cellValue = `${cellValue} (${getOrdinalNumber(this.getSpeciesMonthRank(species, j))})`;
+
+          const numAcceptableMonths =
+            this.getSpeciesNumAcceptableMonths(species);
+
+          if (numAcceptableMonths < this.topNMonths) {
+            cellValue = `${cellValue} (!)`;
+          }
+        }
+
+        speciesRow.push({
+          value: cellValue,
+        });
+
+        for (let k = 0; k < NUM_WEEKS_PER_MONTH; k++) {
+          const frequency = frequencies[k];
+
+          speciesRow.push({
+            format: frequency === undefined ? undefined : '0.0%',
+            value: frequencies[k],
+          });
+        }
+      }
+
+      sheetData.push(speciesRow);
+    }
+
+    return sheetData;
   }
 }

@@ -1,23 +1,18 @@
 import writeXlsxFile from 'write-excel-file/browser';
 
-import convertYearlyRoadmapToSheetData from './convertYearlyRoadmapToSheetData';
+import insertSpeciesPageLinks from './insertSpeciesPageLinks';
 import useBoundStore from '../../store/useBoundStore';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
 export default function YearlyRoadmap() {
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
   const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
-  const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   function onExportToXlsx() {
-    writeXlsxFile(
-      convertYearlyRoadmapToSheetData(
-        yearlyRoadmap!,
-        showRankIndicators,
-        topNMonths,
-      ),
-    ).toFile('Yearly Roadmap.xlsx');
+    writeXlsxFile(yearlyRoadmap!.toSheetData(showRankIndicators), undefined, {
+      features: [insertSpeciesPageLinks],
+    }).toFile('Yearly Roadmap.xlsx');
   }
 
   if (yearlyRoadmap === null) {
@@ -31,7 +26,7 @@ export default function YearlyRoadmap() {
         species excluded)
       </div>
       <button onClick={onExportToXlsx}>Export to .xlsx</button>
-      <YearlyRoadmapTable yearlyRoadmap={yearlyRoadmap} />
+      <YearlyRoadmapTable />
     </>
   );
 }

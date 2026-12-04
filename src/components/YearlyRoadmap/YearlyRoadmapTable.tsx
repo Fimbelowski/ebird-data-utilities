@@ -1,7 +1,4 @@
-import getLegendFewerThanTopNMonthsText from './getLegendFewerThanTopNMonthsText';
-import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getWeekTitle from './getWeekTitle';
-import { LEGEND_MONTH_RANK } from './STRINGS';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
@@ -9,25 +6,21 @@ import YearlyRoadmap from '../../YearlyRoadmap/YearlyRoadmap';
 
 const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
 
-interface Props {
-  yearlyRoadmap: YearlyRoadmap;
-}
-
 const MONTHS: string[] = [];
 
 for (let i = 0; i < NUM_MONTHS_PER_YEAR; i++) {
-  MONTHS.push(getLocaleMonthNameLong(i));
+  MONTHS.push(YearlyRoadmap.getLocaleMonthNameLong(i));
 }
 
-export default function YearlyRoadmapTable({ yearlyRoadmap }: Props) {
-  const topNMonths = useBoundStore((state) => state.topNMonths);
+export default function YearlyRoadmapTable() {
+  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap!);
 
   return (
     <figure>
       <figcaption>
         <ul>
-          <li>{LEGEND_MONTH_RANK}</li>
-          <li>{getLegendFewerThanTopNMonthsText(topNMonths)}</li>
+          <li>{YearlyRoadmap.legendMonthRankDescription}</li>
+          <li>{yearlyRoadmap.legendFewerThanTopNMonthsDescription}</li>
         </ul>
       </figcaption>
       <table>
