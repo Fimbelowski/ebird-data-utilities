@@ -1,4 +1,4 @@
-import type { EbirdTaxon, EbirdTaxonBase } from './types';
+import type { EbirdTaxon, EbirdTaxonBase } from './types.ts';
 import isNonEmptyStringOrThrow from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
 import isTaxonomyCategory from './isTaxonomyCategory.ts';
 

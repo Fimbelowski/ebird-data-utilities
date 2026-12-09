@@ -1,7 +1,7 @@
 import type { Row, SheetData } from 'write-excel-file/browser';
 
 import type Barchart from '../parseBarchart/types';
-import type { EbirdTaxonomy } from '../ebirdTaxonomy/types';
+import type { EbirdTaxonomy } from '../EbirdTaxonomy/types';
 import frequenciesComparator from './frequenciesComparator';
 import getOrdinalNumber from '../getOrdinalNumber/getOrdinalNumber';
 import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';

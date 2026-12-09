@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import getSpeciesPageLink from './getSpeciesPageLink';
-import parseRawEbirdTaxonomy from '../../ebirdTaxonomy/parseRawEbirdTaxonomy';
+import parseRawEbirdTaxonomy from '../../EbirdTaxonomy/parseRawEbirdTaxonomy';
 import rawEbirdTaxonomy from '../../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 
 const EBIRD_TAXONOMY = parseRawEbirdTaxonomy(rawEbirdTaxonomy);

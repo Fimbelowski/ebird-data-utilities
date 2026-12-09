@@ -1,4 +1,4 @@
-import type { EbirdTaxonomy } from '../../ebirdTaxonomy/types';
+import type { EbirdTaxonomy } from '../../EbirdTaxonomy/types';
 
 const LINK_BASE = 'https://ebird.org/species';
 
