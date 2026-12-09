@@ -1,6 +1,5 @@
 import writeXlsxFile from 'write-excel-file/browser';
 
-import insertSpeciesPageLinks from './insertSpeciesPageLinks';
 import useBoundStore from '../../store/useBoundStore';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
@@ -11,7 +10,7 @@ export default function YearlyRoadmap() {
 
   function onExportToXlsx() {
     writeXlsxFile(yearlyRoadmap!.toSheetData(showRankIndicators), undefined, {
-      features: [insertSpeciesPageLinks],
+      features: [],
     }).toFile('Yearly Roadmap.xlsx');
   }
 
