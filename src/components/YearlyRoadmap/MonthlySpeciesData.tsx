@@ -1,5 +1,4 @@
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
-import getSpeciesPageLink from './getSpeciesPageLink';
 import type { MonthlySpeciesData } from '../../YearlyRoadmap/YearlyRoadmap';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
@@ -33,9 +32,8 @@ export default function MonthlySpeciesData({
           <>
             {makeSpeciesNamesLinks ? (
               <a
-                href={getSpeciesPageLink(
+                href={ebirdTaxonomy.getSpeciesPageLink(
                   monthlySpeciesData.species,
-                  ebirdTaxonomy,
                   locationCode,
                   includeLocationCodeInLinks,
                 )}

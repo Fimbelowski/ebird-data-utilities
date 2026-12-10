@@ -1,6 +1,6 @@
 import type { EbirdTaxon, EbirdTaxonBase } from './types.ts';
+import EbirdTaxonomy from './EbirdTaxonomy.ts';
 import isNonEmptyStringOrThrow from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
-import isTaxonomyCategory from './isTaxonomyCategory.ts';
 
 const NUM_SAFE_ELEMENTS_AT_START = 9;
 const NUM_SAFE_ELEMENTS_AT_END = 5;
@@ -21,7 +21,7 @@ export default function parseRawEbirdTaxon(rawEbirdTaxon: string): EbirdTaxon {
     rawOrder,
   ] = columns.slice(0, NUM_SAFE_ELEMENTS_AT_START);
 
-  if (!isTaxonomyCategory(category)) {
+  if (!EbirdTaxonomy.isValidTaxonomyCategory(category)) {
     throw new Error(`Unrecognized category: ${category}`);
   }
 

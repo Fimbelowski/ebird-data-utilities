@@ -1,15 +1,12 @@
 import { useEffect } from 'react';
 
 import fetchEbirdTaxonomy from './fetchEbirdTaxonomy';
-import parseRawEbirdTaxonomy from './parseRawEbirdTaxonomy';
 import useBoundStore from '../store/useBoundStore';
 
 let hasFetchedEbirdTaxonomy = false;
 
 export default function useFetchEbirdTaxonomy() {
-  const updateEbirdTaxonomy = useBoundStore(
-    (state) => state.updateEbirdTaxonomy,
-  );
+  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
 
   useEffect(() => {
     if (hasFetchedEbirdTaxonomy) {
@@ -19,8 +16,7 @@ export default function useFetchEbirdTaxonomy() {
     fetchEbirdTaxonomy()
       .then((response) => response.text())
       .then((text) => {
-        const parsedEbirdTaxonomy = parseRawEbirdTaxonomy(text);
-        updateEbirdTaxonomy(parsedEbirdTaxonomy);
+        ebirdTaxonomy.rawEbirdTaxonomy = text;
       });
   }, []);
 }

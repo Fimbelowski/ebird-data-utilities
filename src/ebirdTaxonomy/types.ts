@@ -8,6 +8,17 @@ export type TaxonomyCategory =
   | 'species'
   | 'spuh';
 
+export const ALL_TAXONOMY_CATEGORIES: TaxonomyCategory[] = [
+  'domestic',
+  'form',
+  'hybrid',
+  'intergrade',
+  'issf',
+  'slash',
+  'species',
+  'spuh',
+];
+
 export interface EbirdTaxonBase {
   bandingCodes?: string[];
   category: TaxonomyCategory;

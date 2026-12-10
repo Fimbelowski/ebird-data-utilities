@@ -1,7 +1,7 @@
 import type { Row, SheetData } from 'write-excel-file/browser';
 
 import type Barchart from '../parseBarchart/types';
-import type { EbirdTaxonomy } from '../EbirdTaxonomy/types';
+import type EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
 import frequenciesComparator from './frequenciesComparator';
 import getOrdinalNumber from '../getOrdinalNumber/getOrdinalNumber';
 import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
@@ -83,7 +83,7 @@ export default class YearlyRoadmap {
     this.topNMonths = topNMonths;
 
     barchart.taxonToFrequencies.forEach((frequencies, taxon) => {
-      const ebirdTaxon = ebirdTaxonomy.get(taxon);
+      const ebirdTaxon = ebirdTaxonomy.getTaxon(taxon);
 
       if (ebirdTaxon === undefined) {
         throw new Error(`Unrecognized taxon ${taxon}.`);
