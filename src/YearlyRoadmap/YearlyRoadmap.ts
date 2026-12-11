@@ -55,6 +55,7 @@ export default class YearlyRoadmap {
     string,
     Map<number, number>
   > = new Map();
+  private ebirdTaxonomy: EbirdTaxonomy;
   private topNMonths: number;
 
   constructor(
@@ -80,10 +81,11 @@ export default class YearlyRoadmap {
     isSafeIntegerOrThrow(topNMonths);
     isBoundedNumberOrThrow(topNMonths, 1, 12);
 
+    this.ebirdTaxonomy = ebirdTaxonomy;
     this.topNMonths = topNMonths;
 
     barchart.taxonToFrequencies.forEach((frequencies, taxon) => {
-      const ebirdTaxon = ebirdTaxonomy.getTaxon(taxon);
+      const ebirdTaxon = this.ebirdTaxonomy.getTaxon(taxon);
 
       if (ebirdTaxon === undefined) {
         throw new Error(`Unrecognized taxon ${taxon}.`);
