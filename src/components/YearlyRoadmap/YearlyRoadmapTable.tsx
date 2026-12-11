@@ -1,4 +1,3 @@
-import getWeekTitle from './getWeekTitle';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
@@ -43,7 +42,9 @@ export default function YearlyRoadmapTable() {
             {Array(NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 2))
               .fill(null)
               .map((_, index) => (
-                <th key={`subcolumn_${index}`}>{getWeekTitle(index, 2)}</th>
+                <th key={`subcolumn_${index}`}>
+                  {YearlyRoadmap.getWeekTitle(index, 2)}
+                </th>
               ))}
           </tr>
         </thead>
