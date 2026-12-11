@@ -46,5 +46,3 @@ interface ExtinctEbirdTaxon extends EbirdTaxonBase {
 }
 
 export type EbirdTaxon = ExtantEbirdTaxon | ExtinctEbirdTaxon;
-
-export type EbirdTaxonomy = Map<string, EbirdTaxon>;
