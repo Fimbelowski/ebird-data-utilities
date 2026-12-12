@@ -1,4 +1,11 @@
-import type { Row, SheetData } from 'write-excel-file/browser';
+import {
+  appendMarkupInsideElement,
+  findElement,
+  getOrderOfSiblings,
+  insertElementMarkupAccordingToOrderOfSiblings,
+} from 'write-excel-file/utility';
+import type { Feature, Row, SheetData } from 'write-excel-file/browser';
+import writeXlsxFile from 'write-excel-file/browser';
 
 import type Barchart from '../parseBarchart/types';
 import type EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
@@ -27,6 +34,8 @@ export interface Options {
 }
 
 const LEGEND_TEXT_COLUMN_SPAN = 7;
+
+const NUM_ROWS_BEFORE_SPECIES_DATA = 6;
 
 const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
   frequencies: [],
@@ -172,79 +181,7 @@ export default class YearlyRoadmap {
     });
   }
 
-  public get legendFewerThanTopNMonthsDescription() {
-    return `(!) = Species has fewer than "Top N Months" (${this.topNMonths}) qualifying ${pluralize('month', 'months', this.topNMonths)}`;
-  }
-
-  public static get legendMonthRankDescription() {
-    return '(1st), (2nd), (3rd), etc = The rank of that month for the given species';
-  }
-
-  public static getLocaleMonthNameLong(monthIndex: number) {
-    return new Date(0, monthIndex).toLocaleString('default', { month: 'long' });
-  }
-
-  public static getWeekTitle(columnIndex: number, numSkippedColumns: number) {
-    const numColumnsPerMonth = NUM_WEEKS_PER_MONTH + numSkippedColumns;
-
-    const remainder = columnIndex % numColumnsPerMonth;
-
-    if (remainder < numSkippedColumns) {
-      return '';
-    }
-
-    const weekNumber = remainder - numSkippedColumns + 1;
-
-    return `W${weekNumber}`;
-  }
-
-  public get numTotalRows() {
-    return this.monthlyBreakdown.reduce(
-      (currentNumTotalRows, currentMonthlyBreakdown) =>
-        Math.max(currentNumTotalRows, currentMonthlyBreakdown.length),
-      0,
-    );
-  }
-
-  public get numTotalSpecies() {
-    return this.acceptableSpecies.size;
-  }
-
-  public getSpeciesMonthRank(species: string, monthIndex: number) {
-    const monthIndexToMonthRank =
-      this.speciesCommonNameToMonthIndexToMonthRank.get(species);
-
-    if (monthIndexToMonthRank === undefined) {
-      throw new Error(
-        `Species "${species}" not found when looking for month rank.`,
-      );
-    }
-
-    const monthRank = monthIndexToMonthRank.get(monthIndex);
-
-    if (monthRank === undefined) {
-      throw new Error(
-        `Month with index ${monthIndex} not found for species "${species}".`,
-      );
-    }
-
-    return monthRank;
-  }
-
-  public getSpeciesNumAcceptableMonths(species: string) {
-    const monthIndexToMonthRank =
-      this.speciesCommonNameToMonthIndexToMonthRank.get(species);
-
-    if (monthIndexToMonthRank === undefined) {
-      throw new Error(
-        `Species "${species}" not found when looking for month rank.`,
-      );
-    }
-
-    return monthIndexToMonthRank.size;
-  }
-
-  public toSheetData(showRankIndicators: boolean): SheetData {
+  private buildSheetData(showRankIndicators: boolean): SheetData {
     const sheetData: SheetData = [];
 
     const numTotalSpeciesRow: Row = [
@@ -340,5 +277,168 @@ export default class YearlyRoadmap {
     }
 
     return sheetData;
+  }
+
+  private buildSpeciesLinkRelationshipXml(
+    speciesNumber: number,
+    speciesCommonName: string,
+    locationCode: string,
+    includeLocationCode: boolean,
+  ) {
+    const speciesPageLink = this.ebirdTaxonomy.getSpeciesPageLink(
+      speciesCommonName,
+      locationCode,
+      includeLocationCode,
+    );
+
+    return `<Relationship Id="rId-speciesLinks-${speciesNumber}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="${speciesPageLink}" TargetMode="External"/>`;
+  }
+
+  private buildSpeciesLinkFeature(
+    locationCode: string,
+    includeLocationCode: boolean,
+  ): Feature<any> {
+    return {
+      files: {
+        transform: {
+          'xl/worksheets/sheet{id}.xml': {
+            transform: (xml) => {
+              let hyperlinksContent = '';
+
+              const orderOfElements = getOrderOfSiblings(
+                'xl/worksheets/sheet{id}.xml',
+                'worksheet',
+              );
+
+              if (orderOfElements === undefined) {
+                throw new Error('Order of elements could not be established.');
+              }
+
+              const appendedXml = insertElementMarkupAccordingToOrderOfSiblings(
+                xml,
+                '<hyperlinks></hyperlinks>',
+                orderOfElements,
+                'worksheet',
+              );
+
+              return appendedXml;
+            },
+          },
+          'xl/worksheets/_rels/sheet{id}.xml.rels': {
+            transform: (xml) => {
+              const relationshipsElement = findElement(xml, 'Relationships');
+
+              if (relationshipsElement === undefined) {
+                throw new Error('Could not find Relationships tag.');
+              }
+
+              const allSpeciesPageLinksRelationships = Array.from(
+                this.acceptableSpecies,
+              ).reduce(
+                (allRelationships, currentSpecies, currentSpeciesIndex) => {
+                  const relationshipXml = this.buildSpeciesLinkRelationshipXml(
+                    currentSpeciesIndex + 1,
+                    currentSpecies,
+                    locationCode,
+                    includeLocationCode,
+                  );
+
+                  return `${allRelationships}${relationshipXml}`;
+                },
+                '',
+              );
+
+              const xmlWithAllRelationships = appendMarkupInsideElement(
+                xml,
+                relationshipsElement,
+                allSpeciesPageLinksRelationships,
+              );
+
+              return xmlWithAllRelationships;
+            },
+          },
+        },
+      },
+    };
+  }
+
+  public get legendFewerThanTopNMonthsDescription() {
+    return `(!) = Species has fewer than "Top N Months" (${this.topNMonths}) qualifying ${pluralize('month', 'months', this.topNMonths)}`;
+  }
+
+  public static get legendMonthRankDescription() {
+    return '(1st), (2nd), (3rd), etc = The rank of that month for the given species';
+  }
+
+  public static getLocaleMonthNameLong(monthIndex: number) {
+    return new Date(0, monthIndex).toLocaleString('default', { month: 'long' });
+  }
+
+  public static getWeekTitle(columnIndex: number, numSkippedColumns: number) {
+    const numColumnsPerMonth = NUM_WEEKS_PER_MONTH + numSkippedColumns;
+
+    const remainder = columnIndex % numColumnsPerMonth;
+
+    if (remainder < numSkippedColumns) {
+      return '';
+    }
+
+    const weekNumber = remainder - numSkippedColumns + 1;
+
+    return `W${weekNumber}`;
+  }
+
+  public get numTotalRows() {
+    return this.monthlyBreakdown.reduce(
+      (currentNumTotalRows, currentMonthlyBreakdown) =>
+        Math.max(currentNumTotalRows, currentMonthlyBreakdown.length),
+      0,
+    );
+  }
+
+  public get numTotalSpecies() {
+    return this.acceptableSpecies.size;
+  }
+
+  public getSpeciesMonthRank(species: string, monthIndex: number) {
+    const monthIndexToMonthRank =
+      this.speciesCommonNameToMonthIndexToMonthRank.get(species);
+
+    if (monthIndexToMonthRank === undefined) {
+      throw new Error(
+        `Species "${species}" not found when looking for month rank.`,
+      );
+    }
+
+    const monthRank = monthIndexToMonthRank.get(monthIndex);
+
+    if (monthRank === undefined) {
+      throw new Error(
+        `Month with index ${monthIndex} not found for species "${species}".`,
+      );
+    }
+
+    return monthRank;
+  }
+
+  public getSpeciesNumAcceptableMonths(species: string) {
+    const monthIndexToMonthRank =
+      this.speciesCommonNameToMonthIndexToMonthRank.get(species);
+
+    if (monthIndexToMonthRank === undefined) {
+      throw new Error(
+        `Species "${species}" not found when looking for month rank.`,
+      );
+    }
+
+    return monthIndexToMonthRank.size;
+  }
+
+  public toXlsx(showRankIndicators: boolean) {
+    const sheetData = this.buildSheetData(showRankIndicators);
+
+    writeXlsxFile(sheetData, undefined, {
+      features: [this.buildSpeciesLinkFeature('', false)],
+    }).toFile('Yearly Roadmap.xlsx');
   }
 }

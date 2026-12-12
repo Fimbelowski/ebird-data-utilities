@@ -1,5 +1,3 @@
-import writeXlsxFile from 'write-excel-file/browser';
-
 import useBoundStore from '../../store/useBoundStore';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
@@ -9,9 +7,7 @@ export default function YearlyRoadmap() {
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   function onExportToXlsx() {
-    writeXlsxFile(yearlyRoadmap!.toSheetData(showRankIndicators), undefined, {
-      features: [],
-    }).toFile('Yearly Roadmap.xlsx');
+    yearlyRoadmap?.toXlsx(showRankIndicators);
   }
 
   if (yearlyRoadmap === null) {
