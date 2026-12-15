@@ -8,7 +8,6 @@ import type { Feature, Row, SheetData } from 'write-excel-file/browser';
 import writeXlsxFile from 'write-excel-file/browser';
 
 import type Barchart from '../parseBarchart/types';
-import type EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
 import frequenciesComparator from './frequenciesComparator';
 import getOrdinalNumber from '../getOrdinalNumber/getOrdinalNumber';
 import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';

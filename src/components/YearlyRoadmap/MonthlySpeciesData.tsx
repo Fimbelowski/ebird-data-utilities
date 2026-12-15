@@ -2,6 +2,7 @@ import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import type { MonthlySpeciesData } from '../../YearlyRoadmap/YearlyRoadmap';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
+import useEbirdTaxonomy from '../../EbirdTaxonomy/useEbirdTaxonomy';
 
 interface Props {
   monthIndex: number;
@@ -25,6 +26,8 @@ export default function MonthlySpeciesData({
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
+  const { getSpeciesPageLink } = useEbirdTaxonomy();
+
   return (
     <>
       <td style={{ textWrap: 'nowrap' }}>
@@ -32,7 +35,7 @@ export default function MonthlySpeciesData({
           <>
             {makeSpeciesNamesLinks ? (
               <a
-                href={ebirdTaxonomy.getSpeciesPageLink(
+                href={getSpeciesPageLink(
                   monthlySpeciesData.species,
                   locationCode,
                   includeLocationCodeInLinks,
