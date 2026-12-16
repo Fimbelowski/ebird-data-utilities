@@ -3,6 +3,7 @@ import type { MonthlySpeciesData } from '../../YearlyRoadmap/YearlyRoadmap';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
 import useEbirdTaxonomy from '../../EbirdTaxonomy/useEbirdTaxonomy';
+import useYearlyRoadmap from './useYearlyRoadmap';
 
 interface Props {
   monthIndex: number;
@@ -14,7 +15,6 @@ export default function MonthlySpeciesData({
   monthlySpeciesData,
 }: Props) {
   const addExcludedSpecies = useBoundStore((state) => state.addExcludedSpecies);
-  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const includeLocationCodeInLinks = useBoundStore(
     (state) => state.includeLocationCodeInLinks,
   );
@@ -22,11 +22,15 @@ export default function MonthlySpeciesData({
   const makeSpeciesNamesLinks = useBoundStore(
     (state) => state.makeSpeciesNamesLinks,
   );
-  const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
-  const topNMonths = useBoundStore((state) => state.topNMonths);
-  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
-  const { getSpeciesPageLink } = useEbirdTaxonomy();
+  const { ebirdTaxonomy } = useEbirdTaxonomy();
+  const {
+    getSpeciesMonthRank,
+    getSpeciesNumAcceptableMonths,
+    showRankIndicators,
+    topNMonths,
+    yearlyRoadmap,
+  } = useYearlyRoadmap();
 
   return (
     <>
@@ -35,7 +39,7 @@ export default function MonthlySpeciesData({
           <>
             {makeSpeciesNamesLinks ? (
               <a
-                href={getSpeciesPageLink(
+                href={ebirdTaxonomy.getSpeciesPageLink(
                   monthlySpeciesData.species,
                   locationCode,
                   includeLocationCodeInLinks,
@@ -54,16 +58,12 @@ export default function MonthlySpeciesData({
                   {' '}
                   (
                   {getOrdinalNumber(
-                    yearlyRoadmap!.getSpeciesMonthRank(
-                      monthlySpeciesData.species,
-                      monthIndex,
-                    ),
+                    getSpeciesMonthRank(monthlySpeciesData.species, monthIndex),
                   )}
                   )
                 </span>
-                {yearlyRoadmap!.getSpeciesNumAcceptableMonths(
-                  monthlySpeciesData.species,
-                ) < topNMonths && <span> (!)</span>}
+                {getSpeciesNumAcceptableMonths(monthlySpeciesData.species) <
+                  topNMonths && <span> (!)</span>}
               </>
             )}
           </>

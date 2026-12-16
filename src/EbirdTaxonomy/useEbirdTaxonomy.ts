@@ -1,9 +1,8 @@
 import { useEffect } from 'react';
 
+import EbirdTaxonomy from './EbirdTaxonomy';
 import fetchEbirdTaxonomy from './fetchEbirdTaxonomy';
 import useBoundStore from '../store/useBoundStore';
-
-const SPECIES_PAGE_LINK_BASE = 'https://ebird.org/species';
 
 let hasFetchedEbirdTaxonomy = false;
 
@@ -21,37 +20,11 @@ export default function useEbirdTaxonomy() {
     fetchEbirdTaxonomy()
       .then((response) => response.text())
       .then((text) => {
-        updateEbirdTaxonomy(text);
+        updateEbirdTaxonomy(new EbirdTaxonomy(text));
       });
   }, []);
 
-  function getSpeciesPageLink(
-    speciesCommonName: string,
-    locationCode: string,
-    includeLocationCode: boolean,
-  ) {
-    const ebirdSpecies = getTaxonOrThrow(speciesCommonName);
-
-    let link = `${SPECIES_PAGE_LINK_BASE}/${ebirdSpecies.speciesCode}`;
-
-    if (includeLocationCode) {
-      link = `${link}/${locationCode}`;
-    }
-
-    return link;
-  }
-
-  function getTaxonOrThrow(taxonCommonName: string) {
-    const taxon = ebirdTaxonomy.get(taxonCommonName);
-
-    if (taxon === undefined) {
-      throw new Error(`Unrecognized taxon: ${taxonCommonName}`);
-    }
-
-    return taxon;
-  }
-
   return {
-    getSpeciesPageLink,
+    ebirdTaxonomy,
   };
 }

@@ -1,12 +1,11 @@
 import { type StateCreator } from 'zustand';
 
 import type { CombinedState } from './useBoundStore';
-import parseRawEbirdTaxonomy from '../EbirdTaxonomy/parseRawEbirdTaxonomy';
-import rawEbirdTaxonomy from '../EbirdTaxonomy/rawEbirdTaxonomy.txt';
+import EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
 
 export interface EbirdTaxonomySlice {
-  ebirdTaxonomy: ReturnType<typeof parseRawEbirdTaxonomy>;
-  updateEbirdTaxonomy: (newRawEbirdTaxonomy: string) => void;
+  ebirdTaxonomy: EbirdTaxonomy;
+  updateEbirdTaxonomy: (newEbirdTaxonomy: EbirdTaxonomy) => void;
 }
 
 export const createEbirdTaxonomySlice: StateCreator<
@@ -15,9 +14,9 @@ export const createEbirdTaxonomySlice: StateCreator<
   [],
   EbirdTaxonomySlice
 > = (set) => ({
-  ebirdTaxonomy: parseRawEbirdTaxonomy(rawEbirdTaxonomy),
-  updateEbirdTaxonomy: (newRawEbirdTaxonomy) =>
+  ebirdTaxonomy: new EbirdTaxonomy(),
+  updateEbirdTaxonomy: (newEbirdTaxonomy) =>
     set(() => ({
-      ebirdTaxonomy: parseRawEbirdTaxonomy(newRawEbirdTaxonomy),
+      ebirdTaxonomy: newEbirdTaxonomy,
     })),
 });

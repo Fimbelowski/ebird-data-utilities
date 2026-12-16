@@ -1,10 +1,10 @@
-import useBoundStore from '../../store/useBoundStore';
+import type { YearlyRoadmap } from '../../YearlyRoadmap/types';
+import useYearlyRoadmap from './useYearlyRoadmap';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
 export default function YearlyRoadmap() {
-  const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
-  const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
-  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
+  const { excludedSpecies, showRankIndicators, yearlyRoadmap } =
+    useYearlyRoadmap();
 
   function onExportToXlsx() {
     yearlyRoadmap?.toXlsx(showRankIndicators);
@@ -17,8 +17,8 @@ export default function YearlyRoadmap() {
   return (
     <>
       <div>
-        Total species: {yearlyRoadmap.numTotalSpecies} ({excludedSpecies.size}{' '}
-        species excluded)
+        Total species: {yearlyRoadmap.acceptableSpeciesCommonNames.size} (
+        {excludedSpecies.size} species excluded)
       </div>
       <button onClick={onExportToXlsx}>Export to .xlsx</button>
       <YearlyRoadmapTable />

@@ -1,6 +1,6 @@
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import useBoundStore from '../../store/useBoundStore';
+import useYearlyRoadmap from './useYearlyRoadmap';
 import YearlyRoadmap from '../../YearlyRoadmap/YearlyRoadmap';
 
 const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
@@ -12,14 +12,15 @@ for (let i = 0; i < NUM_MONTHS_PER_YEAR; i++) {
 }
 
 export default function YearlyRoadmapTable() {
-  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap!);
+  const { legendFewerThanTopNMonthsDescription, numTotalRows, yearlyRoadmap } =
+    useYearlyRoadmap();
 
   return (
     <figure>
       <figcaption>
         <ul>
           <li>{YearlyRoadmap.legendMonthRankDescription}</li>
-          <li>{yearlyRoadmap.legendFewerThanTopNMonthsDescription}</li>
+          <li>{legendFewerThanTopNMonthsDescription}</li>
         </ul>
       </figcaption>
       <table>
@@ -49,7 +50,7 @@ export default function YearlyRoadmapTable() {
           </tr>
         </thead>
         <tbody>
-          {Array(yearlyRoadmap.numTotalRows)
+          {Array(numTotalRows)
             .fill(null)
             .map((_, rowIndex) => (
               <tr key={`row_${rowIndex}`}>
@@ -58,7 +59,7 @@ export default function YearlyRoadmapTable() {
                     key={`row_${rowIndex}_month_data_${monthIndex}`}
                     monthIndex={monthIndex}
                     monthlySpeciesData={
-                      yearlyRoadmap.monthlyBreakdown[monthIndex][rowIndex]
+                      yearlyRoadmap!.monthlyBreakdown[monthIndex][rowIndex]
                     }
                   />
                 ))}

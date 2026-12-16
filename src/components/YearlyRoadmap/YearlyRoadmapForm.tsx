@@ -1,4 +1,4 @@
-import { type ChangeEvent, useEffect, type RefObject, useRef } from 'react';
+import { type ChangeEvent, type RefObject, useRef } from 'react';
 
 import CheckboxInput from '../CheckboxInput';
 import FileInput from '../FileInput';
@@ -7,11 +7,9 @@ import NumberInput from '../NumberInput';
 import parseBarchart from '../../parseBarchart/parseBarchart';
 import TextInput from '../TextInput';
 import useBoundStore from '../../store/useBoundStore';
-import YearlyRoadmap from '../../YearlyRoadmap/YearlyRoadmap';
 
 export default function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);
-  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
   const includeLocationCodeInLinks = useBoundStore(
     (state) => state.includeLocationCodeInLinks,
@@ -62,41 +60,12 @@ export default function YearlyRoadmapForm() {
   const minimumWeeksAtOrAboveThresholdInputRef = useRef<HTMLInputElement>(null);
   const topNMonthsInputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => {
-    if (barchart === null) {
-      return;
-    }
-
-    if (!areAllInputsValid()) {
-      return;
-    }
-
-    buildNewYearlyRoadmap();
-  }, [
-    barchart,
-    excludedSpecies,
-    minimumFrequencyThreshold,
-    minimumWeeksAtOrAboveThreshold,
-    topNMonths,
-  ]);
-
   function areAllInputsValid() {
     return (
       isInputValid(minimumFrequencyThresholdInputRef) &&
       isInputValid(minimumWeeksAtOrAboveThresholdInputRef) &&
       isInputValid(topNMonthsInputRef)
     );
-  }
-
-  function buildNewYearlyRoadmap() {
-    const newYearlyRoadmap = new YearlyRoadmap(barchart!, ebirdTaxonomy, {
-      excludedSpecies,
-      minimumFrequencyThreshold: minimumFrequencyThreshold / 100,
-      minimumWeeksPerMonthAtOrAboveThreshold: minimumWeeksAtOrAboveThreshold,
-      topNMonths,
-    });
-
-    updateYearlyRoadmap(newYearlyRoadmap);
   }
 
   function isInputValid(inputRef: RefObject<HTMLInputElement | null>) {
