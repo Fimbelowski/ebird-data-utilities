@@ -3,12 +3,7 @@ import useYearlyRoadmap from './useYearlyRoadmap';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
 export default function YearlyRoadmap() {
-  const { excludedSpecies, showRankIndicators, yearlyRoadmap } =
-    useYearlyRoadmap();
-
-  function onExportToXlsx() {
-    yearlyRoadmap?.toXlsx(showRankIndicators);
-  }
+  const { excludedSpecies, toXlsx, yearlyRoadmap } = useYearlyRoadmap();
 
   if (yearlyRoadmap === null) {
     return null;
@@ -20,7 +15,7 @@ export default function YearlyRoadmap() {
         Total species: {yearlyRoadmap.acceptableSpeciesCommonNames.size} (
         {excludedSpecies.size} species excluded)
       </div>
-      <button onClick={onExportToXlsx}>Export to .xlsx</button>
+      <button onClick={toXlsx}>Export to .xlsx</button>
       <YearlyRoadmapTable />
     </>
   );
