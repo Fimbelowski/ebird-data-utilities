@@ -7,6 +7,7 @@ import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from './getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
+import getWeekTitle from './getWeekTitle';
 import type { MonthlySpeciesData } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import pluralize from '../../pluralize';
@@ -178,20 +179,6 @@ export default function useYearlyRoadmap() {
     return sheetData;
   }
 
-  function getWeekTitle(columnIndex: number, numSkippedColumns: number) {
-    const numColumnsPerMonth = NUM_WEEKS_PER_MONTH + numSkippedColumns;
-
-    const remainder = columnIndex % numColumnsPerMonth;
-
-    if (remainder < numSkippedColumns) {
-      return '';
-    }
-
-    const weekNumber = remainder - numSkippedColumns + 1;
-
-    return `W${weekNumber}`;
-  }
-
   function toXlsx() {
     const sheetData = buildSheetData();
 
@@ -202,7 +189,6 @@ export default function useYearlyRoadmap() {
 
   return {
     excludedSpecies,
-    getWeekTitle,
     legendFewerThanTopNMonthsDescription,
     legendMonthRankDescription,
     minimumFrequencyThreshold,
