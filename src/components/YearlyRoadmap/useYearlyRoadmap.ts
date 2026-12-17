@@ -4,6 +4,7 @@ import writeXlsxFile from 'write-excel-file/browser';
 
 import buildYearlyRoadmap from './buildYearlyRoadmap';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
+import getSpeciesMonthRank from './getSpeciesMonthRank';
 import type { MonthlySpeciesData } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import pluralize from '../../pluralize';
@@ -143,7 +144,7 @@ export default function useYearlyRoadmap() {
         let cellValue = species;
 
         if (species !== '' && showRankIndicators && topNMonths > 1) {
-          cellValue = `${cellValue} (${getOrdinalNumber(getSpeciesMonthRank(species, j))})`;
+          cellValue = `${cellValue} (${getOrdinalNumber(getSpeciesMonthRank(yearlyRoadmap, species, j))})`;
 
           const numAcceptableMonths = getSpeciesNumAcceptableMonths(species);
 
@@ -174,29 +175,6 @@ export default function useYearlyRoadmap() {
 
   function getLocaleMonthNameLong(monthIndex: number) {
     return new Date(0, monthIndex).toLocaleString('default', { month: 'long' });
-  }
-
-  function getSpeciesMonthRank(speciesCommonName: string, monthIndex: number) {
-    const monthIndexToMonthRank =
-      yearlyRoadmap!.speciesCommonNameToMonthIndexToMonthRank.get(
-        speciesCommonName,
-      );
-
-    if (monthIndexToMonthRank === undefined) {
-      throw new Error(
-        `Species "${speciesCommonName}" not found when looking for month rank.`,
-      );
-    }
-
-    const monthRank = monthIndexToMonthRank.get(monthIndex);
-
-    if (monthRank === undefined) {
-      throw new Error(
-        `Month with index ${monthIndex} not found for species "${speciesCommonName}".`,
-      );
-    }
-
-    return monthRank;
   }
 
   function getSpeciesNumAcceptableMonths(speciesCommonName: string) {
@@ -240,7 +218,6 @@ export default function useYearlyRoadmap() {
     excludedSpecies,
     getLocaleMonthNameLong,
     getWeekTitle,
-    getSpeciesMonthRank,
     getSpeciesNumAcceptableMonths,
     legendFewerThanTopNMonthsDescription,
     legendMonthRankDescription,

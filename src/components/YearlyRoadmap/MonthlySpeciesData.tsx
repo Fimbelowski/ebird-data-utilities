@@ -1,4 +1,5 @@
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
+import getSpeciesMonthRank from './getSpeciesMonthRank';
 import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
@@ -25,10 +26,10 @@ export default function MonthlySpeciesData({
 
   const { ebirdTaxonomy } = useEbirdTaxonomy();
   const {
-    getSpeciesMonthRank,
     getSpeciesNumAcceptableMonths,
     showRankIndicators,
     topNMonths,
+    yearlyRoadmap,
   } = useYearlyRoadmap();
 
   return (
@@ -57,7 +58,11 @@ export default function MonthlySpeciesData({
                   {' '}
                   (
                   {getOrdinalNumber(
-                    getSpeciesMonthRank(monthlySpeciesData.species, monthIndex),
+                    getSpeciesMonthRank(
+                      yearlyRoadmap!,
+                      monthlySpeciesData.species,
+                      monthIndex,
+                    ),
                   )}
                   )
                 </span>
