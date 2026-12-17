@@ -2,9 +2,9 @@ import type { Row, SheetData } from 'write-excel-file/browser';
 import { useEffect, useMemo } from 'react';
 import writeXlsxFile from 'write-excel-file/browser';
 
-import buildYearlyRoadmap from '../../YearlyRoadmap/buildYearlyRoadmap';
+import buildYearlyRoadmap from './buildYearlyRoadmap';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
-import type { MonthlySpeciesData } from '../../YearlyRoadmap/types';
+import type { MonthlySpeciesData } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import pluralize from '../../pluralize';
 import useBoundStore from '../../store/useBoundStore';

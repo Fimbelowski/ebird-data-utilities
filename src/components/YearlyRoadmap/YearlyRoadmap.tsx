@@ -1,4 +1,4 @@
-import type { YearlyRoadmap } from '../../YearlyRoadmap/types';
+import type { YearlyRoadmap } from './types';
 import useYearlyRoadmap from './useYearlyRoadmap';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 

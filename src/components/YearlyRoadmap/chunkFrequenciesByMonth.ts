@@ -1,4 +1,4 @@
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 
 export default function chunkFrequenciesByMonth(frequencies: number[]) {
   const chunkedFrequencies: number[][] = [];

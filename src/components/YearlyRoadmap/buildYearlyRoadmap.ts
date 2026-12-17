@@ -1,12 +1,12 @@
-import type Barchart from '../parseBarchart/types';
-import type EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
+import type Barchart from '../../parseBarchart/types';
+import type EbirdTaxonomy from '../../EbirdTaxonomy/EbirdTaxonomy';
 import frequenciesComparator from './frequenciesComparator';
-import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
-import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
-import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
-import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
+import isBoundedNumberOrThrow from '../../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
+import isNotNanOrThrow from '../../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
+import isSafeIntegerOrThrow from '../../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
+import isValidBarchartOrThrow from '../../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
 import type { MonthlySpeciesData, YearlyRoadmap } from './types';
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 
 interface Arguments {
   barchart: Barchart;
