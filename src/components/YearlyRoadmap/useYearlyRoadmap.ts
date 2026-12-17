@@ -4,6 +4,7 @@ import writeXlsxFile from 'write-excel-file/browser';
 
 import buildYearlyRoadmap from './buildYearlyRoadmap';
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
+import getNumTotalRows from './getNumTotalRows';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from './getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
@@ -41,16 +42,12 @@ export default function useYearlyRoadmap() {
 
   const { ebirdTaxonomy } = useEbirdTaxonomy();
 
+  const numTotalRows = useMemo(
+    () => (yearlyRoadmap === null ? 0 : getNumTotalRows(yearlyRoadmap)),
+    [yearlyRoadmap],
+  );
+
   const legendFewerThanTopNMonthsDescription = `(!) = Species has fewer than "Top N Months" (${topNMonths}) qualifying ${pluralize('month', 'months', topNMonths)}`;
-  const numTotalRows = useMemo(() => {
-    return (
-      yearlyRoadmap?.monthlyBreakdown.reduce(
-        (currentNumTotalRows, currentMonthlyBreakdown) =>
-          Math.max(currentNumTotalRows, currentMonthlyBreakdown.length),
-        0,
-      ) ?? 0
-    );
-  }, [yearlyRoadmap]);
 
   // Update the yearly roadmap any time relevant parameters change
   useEffect(() => {
