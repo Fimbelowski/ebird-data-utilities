@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 
+import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useYearlyRoadmap from './useYearlyRoadmap';
@@ -8,7 +9,6 @@ const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
 
 export default function YearlyRoadmapTable() {
   const {
-    getLocaleMonthNameLong,
     getWeekTitle,
     legendFewerThanTopNMonthsDescription,
     legendMonthRankDescription,

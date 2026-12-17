@@ -3,6 +3,7 @@ import { useEffect, useMemo } from 'react';
 import writeXlsxFile from 'write-excel-file/browser';
 
 import buildYearlyRoadmap from './buildYearlyRoadmap';
+import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from './getSpeciesMonthRank';
 import type { MonthlySpeciesData } from './types';
@@ -173,10 +174,6 @@ export default function useYearlyRoadmap() {
     return sheetData;
   }
 
-  function getLocaleMonthNameLong(monthIndex: number) {
-    return new Date(0, monthIndex).toLocaleString('default', { month: 'long' });
-  }
-
   function getSpeciesNumAcceptableMonths(speciesCommonName: string) {
     const monthIndexToMonthRank =
       yearlyRoadmap!.speciesCommonNameToMonthIndexToMonthRank.get(
@@ -216,7 +213,6 @@ export default function useYearlyRoadmap() {
 
   return {
     excludedSpecies,
-    getLocaleMonthNameLong,
     getWeekTitle,
     getSpeciesNumAcceptableMonths,
     legendFewerThanTopNMonthsDescription,
