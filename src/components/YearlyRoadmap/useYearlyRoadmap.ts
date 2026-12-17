@@ -8,6 +8,7 @@ import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from './getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
 import getWeekTitle from './getWeekTitle';
+import { legendMonthRankDescription } from './constants';
 import type { MonthlySpeciesData } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import pluralize from '../../pluralize';
@@ -41,8 +42,6 @@ export default function useYearlyRoadmap() {
   const { ebirdTaxonomy } = useEbirdTaxonomy();
 
   const legendFewerThanTopNMonthsDescription = `(!) = Species has fewer than "Top N Months" (${topNMonths}) qualifying ${pluralize('month', 'months', topNMonths)}`;
-  const legendMonthRankDescription =
-    '(1st), (2nd), (3rd), etc = The rank of that month for the given species';
   const numTotalRows = useMemo(() => {
     return (
       yearlyRoadmap?.monthlyBreakdown.reduce(
@@ -190,7 +189,6 @@ export default function useYearlyRoadmap() {
   return {
     excludedSpecies,
     legendFewerThanTopNMonthsDescription,
-    legendMonthRankDescription,
     minimumFrequencyThreshold,
     minimumWeeksPerMonthAtOrAboveThreshold,
     numTotalRows,
