@@ -6,6 +6,7 @@ import buildYearlyRoadmap from './buildYearlyRoadmap';
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from './getSpeciesMonthRank';
+import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
 import type { MonthlySpeciesData } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import pluralize from '../../pluralize';
@@ -147,7 +148,10 @@ export default function useYearlyRoadmap() {
         if (species !== '' && showRankIndicators && topNMonths > 1) {
           cellValue = `${cellValue} (${getOrdinalNumber(getSpeciesMonthRank(yearlyRoadmap, species, j))})`;
 
-          const numAcceptableMonths = getSpeciesNumAcceptableMonths(species);
+          const numAcceptableMonths = getSpeciesNumAcceptableMonths(
+            yearlyRoadmap,
+            species,
+          );
 
           if (numAcceptableMonths < topNMonths) {
             cellValue = `${cellValue} (!)`;
@@ -172,21 +176,6 @@ export default function useYearlyRoadmap() {
     }
 
     return sheetData;
-  }
-
-  function getSpeciesNumAcceptableMonths(speciesCommonName: string) {
-    const monthIndexToMonthRank =
-      yearlyRoadmap!.speciesCommonNameToMonthIndexToMonthRank.get(
-        speciesCommonName,
-      );
-
-    if (monthIndexToMonthRank === undefined) {
-      throw new Error(
-        `Species "${speciesCommonName}" not found when looking for month rank.`,
-      );
-    }
-
-    return monthIndexToMonthRank.size;
   }
 
   function getWeekTitle(columnIndex: number, numSkippedColumns: number) {
@@ -214,7 +203,6 @@ export default function useYearlyRoadmap() {
   return {
     excludedSpecies,
     getWeekTitle,
-    getSpeciesNumAcceptableMonths,
     legendFewerThanTopNMonthsDescription,
     legendMonthRankDescription,
     minimumFrequencyThreshold,
