@@ -3,6 +3,7 @@ import { useEffect, useMemo } from 'react';
 import writeXlsxFile from 'write-excel-file/browser';
 
 import buildYearlyRoadmap from './buildYearlyRoadmap';
+import getLegendFewerThanTopNMonthsDescription from './getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getNumTotalRows from './getNumTotalRows';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
@@ -12,7 +13,6 @@ import getWeekTitle from './getWeekTitle';
 import { legendMonthRankDescription } from './constants';
 import type { MonthlySpeciesData } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import pluralize from '../../pluralize';
 import useBoundStore from '../../store/useBoundStore';
 import useEbirdTaxonomy from '../../EbirdTaxonomy/useEbirdTaxonomy';
 
@@ -46,8 +46,6 @@ export default function useYearlyRoadmap() {
     () => (yearlyRoadmap === null ? 0 : getNumTotalRows(yearlyRoadmap)),
     [yearlyRoadmap],
   );
-
-  const legendFewerThanTopNMonthsDescription = `(!) = Species has fewer than "Top N Months" (${topNMonths}) qualifying ${pluralize('month', 'months', topNMonths)}`;
 
   // Update the yearly roadmap any time relevant parameters change
   useEffect(() => {
@@ -97,7 +95,7 @@ export default function useYearlyRoadmap() {
     sheetData.push([
       {
         columnSpan: LEGEND_TEXT_COLUMN_SPAN,
-        value: legendFewerThanTopNMonthsDescription,
+        value: getLegendFewerThanTopNMonthsDescription(topNMonths),
       },
     ]);
 
@@ -185,7 +183,6 @@ export default function useYearlyRoadmap() {
 
   return {
     excludedSpecies,
-    legendFewerThanTopNMonthsDescription,
     minimumFrequencyThreshold,
     minimumWeeksPerMonthAtOrAboveThreshold,
     numTotalRows,

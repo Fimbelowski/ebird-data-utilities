@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 
+import getLegendFewerThanTopNMonthsDescription from './getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
 import getWeekTitle from './getWeekTitle';
 import { legendMonthRankDescription } from './constants';
@@ -10,8 +11,7 @@ import useYearlyRoadmap from './useYearlyRoadmap';
 const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
 
 export default function YearlyRoadmapTable() {
-  const { legendFewerThanTopNMonthsDescription, numTotalRows, yearlyRoadmap } =
-    useYearlyRoadmap();
+  const { numTotalRows, topNMonths, yearlyRoadmap } = useYearlyRoadmap();
 
   const monthNames = useMemo(() => {
     const ret: string[] = [];
@@ -28,7 +28,7 @@ export default function YearlyRoadmapTable() {
       <figcaption>
         <ul>
           <li>{legendMonthRankDescription}</li>
-          <li>{legendFewerThanTopNMonthsDescription}</li>
+          <li>{getLegendFewerThanTopNMonthsDescription(topNMonths)}</li>
         </ul>
       </figcaption>
       <table>
