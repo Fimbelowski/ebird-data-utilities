@@ -1,13 +1,15 @@
 import writeXlsxFile from 'write-excel-file/browser';
 
 import buildSheetData from './buildSheetData';
-import useYearlyRoadmap from './useYearlyRoadmap';
+import useBoundStore from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
 export default function YearlyRoadmap() {
-  const { excludedSpecies, showRankIndicators, topNMonths, yearlyRoadmap } =
-    useYearlyRoadmap();
+  const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
+  const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
+  const topNMonths = useBoundStore((state) => state.topNMonths);
+  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   function onExportToXlsx() {
     if (yearlyRoadmap === null) {

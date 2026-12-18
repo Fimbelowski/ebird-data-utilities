@@ -7,12 +7,13 @@ import getWeekTitle from './getWeekTitle';
 import { legendMonthRankDescription } from './constants';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import useYearlyRoadmap from './useYearlyRoadmap';
+import useBoundStore from '../../store/useBoundStore';
 
 const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
 
 export default function YearlyRoadmapTable() {
-  const { topNMonths, yearlyRoadmap } = useYearlyRoadmap();
+  const topNMonths = useBoundStore((state) => state.topNMonths);
+  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   const monthNames = useMemo(() => {
     const ret: string[] = [];

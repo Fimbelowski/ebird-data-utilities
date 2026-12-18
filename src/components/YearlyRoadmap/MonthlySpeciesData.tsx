@@ -5,7 +5,6 @@ import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
 import useEbirdTaxonomy from '../../EbirdTaxonomy/useEbirdTaxonomy';
-import useYearlyRoadmap from './useYearlyRoadmap';
 
 interface Props {
   monthIndex: number;
@@ -24,9 +23,11 @@ export default function MonthlySpeciesData({
   const makeSpeciesNamesLinks = useBoundStore(
     (state) => state.makeSpeciesNamesLinks,
   );
+  const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
+  const topNMonths = useBoundStore((state) => state.topNMonths);
+  const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
   const { ebirdTaxonomy } = useEbirdTaxonomy();
-  const { showRankIndicators, topNMonths, yearlyRoadmap } = useYearlyRoadmap();
 
   return (
     <>
