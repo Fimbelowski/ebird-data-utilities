@@ -1,7 +1,5 @@
 import { useEffect } from 'react';
-import writeXlsxFile from 'write-excel-file/browser';
 
-import buildSheetData from './buildSheetData';
 import buildYearlyRoadmap from './buildYearlyRoadmap';
 import useBoundStore from '../../store/useBoundStore';
 import useEbirdTaxonomy from '../../EbirdTaxonomy/useEbirdTaxonomy';
@@ -49,29 +47,12 @@ export default function useYearlyRoadmap() {
     topNMonths,
   ]);
 
-  function toXlsx() {
-    if (yearlyRoadmap === null) {
-      return;
-    }
-
-    const sheetData = buildSheetData(
-      yearlyRoadmap,
-      topNMonths,
-      showRankIndicators,
-    );
-
-    writeXlsxFile(sheetData, undefined, {
-      features: [],
-    }).toFile('Yearly Roadmap.xlsx');
-  }
-
   return {
     excludedSpecies,
     minimumFrequencyThreshold,
     minimumWeeksPerMonthAtOrAboveThreshold,
     showRankIndicators,
     topNMonths,
-    toXlsx,
     yearlyRoadmap,
   };
 }
