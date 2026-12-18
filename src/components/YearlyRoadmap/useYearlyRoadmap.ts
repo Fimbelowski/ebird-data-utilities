@@ -1,5 +1,5 @@
 import type { Row, SheetData } from 'write-excel-file/browser';
-import { useEffect, useMemo } from 'react';
+import { useEffect } from 'react';
 import writeXlsxFile from 'write-excel-file/browser';
 
 import buildYearlyRoadmap from './buildYearlyRoadmap';
@@ -42,10 +42,9 @@ export default function useYearlyRoadmap() {
 
   const { ebirdTaxonomy } = useEbirdTaxonomy();
 
-  const numTotalRows = useMemo(
-    () => (yearlyRoadmap === null ? 0 : getNumTotalRows(yearlyRoadmap)),
-    [yearlyRoadmap],
-  );
+  // Probably doesn't need to be memoize, remove soon.
+  const numTotalRows =
+    yearlyRoadmap === null ? 0 : getNumTotalRows(yearlyRoadmap);
 
   // Update the yearly roadmap any time relevant parameters change
   useEffect(() => {
