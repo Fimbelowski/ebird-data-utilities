@@ -42,10 +42,6 @@ export default function useYearlyRoadmap() {
 
   const { ebirdTaxonomy } = useEbirdTaxonomy();
 
-  // Probably doesn't need to be memoize, remove soon.
-  const numTotalRows =
-    yearlyRoadmap === null ? 0 : getNumTotalRows(yearlyRoadmap);
-
   // Update the yearly roadmap any time relevant parameters change
   useEffect(() => {
     if (barchart === null) {
@@ -129,6 +125,8 @@ export default function useYearlyRoadmap() {
 
     sheetData.push(weekTitlesRow);
 
+    const numTotalRows = getNumTotalRows(yearlyRoadmap);
+
     for (let i = 0; i < numTotalRows; i++) {
       const speciesRow: Row = [];
 
@@ -184,7 +182,6 @@ export default function useYearlyRoadmap() {
     excludedSpecies,
     minimumFrequencyThreshold,
     minimumWeeksPerMonthAtOrAboveThreshold,
-    numTotalRows,
     showRankIndicators,
     topNMonths,
     toXlsx,
