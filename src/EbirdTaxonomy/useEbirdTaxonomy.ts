@@ -21,6 +21,7 @@ export default function useEbirdTaxonomy() {
       .then((response) => response.text())
       .then((text) => {
         updateEbirdTaxonomy(new EbirdTaxonomy(text));
+        hasFetchedEbirdTaxonomy = true;
       });
   }, []);
 

@@ -1,5 +1,6 @@
-import { type ChangeEvent, type RefObject, useRef } from 'react';
+import { type ChangeEvent, type RefObject, useEffect, useRef } from 'react';
 
+import buildYearlyRoadmap from './buildYearlyRoadmap';
 import CheckboxInput from '../CheckboxInput';
 import FileInput from '../FileInput';
 import getLocationCodeFromBarchartFileName from '../../parseBarchart/getLocationCodeFromBarchartFileName';
@@ -10,6 +11,7 @@ import useBoundStore from '../../store/useBoundStore';
 
 export default function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);
+  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
   const includeLocationCodeInLinks = useBoundStore(
     (state) => state.includeLocationCodeInLinks,
@@ -59,6 +61,27 @@ export default function YearlyRoadmapForm() {
   const minimumFrequencyThresholdInputRef = useRef<HTMLInputElement>(null);
   const minimumWeeksAtOrAboveThresholdInputRef = useRef<HTMLInputElement>(null);
   const topNMonthsInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (barchart !== null && areAllInputsValid()) {
+      const newYearlyRoadmap = buildYearlyRoadmap({
+        barchart,
+        ebirdTaxonomy,
+        excludedSpeciesCommonNames: excludedSpecies,
+        minimumFrequencyThreshold,
+        minimumWeeksPerMonthAtOrAboveThreshold: minimumWeeksAtOrAboveThreshold,
+        topNMonths,
+      });
+
+      updateYearlyRoadmap(newYearlyRoadmap);
+    }
+  }, [
+    barchart,
+    excludedSpecies,
+    minimumFrequencyThreshold,
+    minimumWeeksAtOrAboveThreshold,
+    topNMonths,
+  ]);
 
   function areAllInputsValid() {
     return (
