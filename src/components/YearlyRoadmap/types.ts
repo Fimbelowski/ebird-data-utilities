@@ -1,4 +1,4 @@
-type MonthlyBreakdown = [
+export type MonthlyBreakdown = [
   MonthlyBucket,
   MonthlyBucket,
   MonthlyBucket,
