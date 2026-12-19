@@ -4,7 +4,7 @@ import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
 import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
-import useEbirdTaxonomy from '../../EbirdTaxonomy/useEbirdTaxonomy';
+import useEbirdTaxonomy from '../../ebirdTaxonomy/useEbirdTaxonomy';
 
 interface Props {
   monthIndex: number;

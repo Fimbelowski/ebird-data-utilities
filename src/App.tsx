@@ -1,5 +1,5 @@
 import BarchartError from './components/BarchartError';
-import useEbirdTaxonomy from './EbirdTaxonomy/useEbirdTaxonomy';
+import useEbirdTaxonomy from './ebirdTaxonomy/useEbirdTaxonomy';
 import YearlyRoadmapForm from './components/YearlyRoadmap/YearlyRoadmapForm';
 import YearlyRoadmap from './components/YearlyRoadmap/YearlyRoadmap';
 
