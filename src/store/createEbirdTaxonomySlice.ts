@@ -5,7 +5,9 @@ import EbirdTaxonomy from '../ebirdTaxonomy/EbirdTaxonomy';
 
 export interface EbirdTaxonomySlice {
   ebirdTaxonomy: EbirdTaxonomy;
+  hasFetchedTaxonomy: boolean;
   updateEbirdTaxonomy: (newEbirdTaxonomy: EbirdTaxonomy) => void;
+  updateHasFetchedEbirdTaxonomy: (newHasFetchedTaxonomy: boolean) => void;
 }
 
 export const createEbirdTaxonomySlice: StateCreator<
@@ -15,8 +17,11 @@ export const createEbirdTaxonomySlice: StateCreator<
   EbirdTaxonomySlice
 > = (set) => ({
   ebirdTaxonomy: new EbirdTaxonomy(),
+  hasFetchedTaxonomy: false,
   updateEbirdTaxonomy: (newEbirdTaxonomy) =>
     set(() => ({
       ebirdTaxonomy: newEbirdTaxonomy,
     })),
+  updateHasFetchedEbirdTaxonomy: (newHasFetchedTaxonomy) =>
+    set(() => ({ hasFetchedTaxonomy: newHasFetchedTaxonomy })),
 });

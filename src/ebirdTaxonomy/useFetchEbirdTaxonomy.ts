@@ -4,12 +4,15 @@ import EbirdTaxonomy from './EbirdTaxonomy';
 import fetchEbirdTaxonomy from './fetchEbirdTaxonomy';
 import useBoundStore from '../store/useBoundStore';
 
-let hasFetchedEbirdTaxonomy = false;
-
-export default function useEbirdTaxonomy() {
-  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
+export default function useFetchEbirdTaxonomy() {
+  const hasFetchedEbirdTaxonomy = useBoundStore(
+    (state) => state.hasFetchedTaxonomy,
+  );
   const updateEbirdTaxonomy = useBoundStore(
     (state) => state.updateEbirdTaxonomy,
+  );
+  const updateHasFetchedEbirdTaxonomy = useBoundStore(
+    (state) => state.updateHasFetchedEbirdTaxonomy,
   );
 
   useEffect(() => {
@@ -21,11 +24,11 @@ export default function useEbirdTaxonomy() {
       .then((response) => response.text())
       .then((text) => {
         updateEbirdTaxonomy(new EbirdTaxonomy(text));
-        hasFetchedEbirdTaxonomy = true;
+        updateHasFetchedEbirdTaxonomy(true);
       });
-  }, []);
-
-  return {
-    ebirdTaxonomy,
-  };
+  }, [
+    hasFetchedEbirdTaxonomy,
+    updateEbirdTaxonomy,
+    updateHasFetchedEbirdTaxonomy,
+  ]);
 }

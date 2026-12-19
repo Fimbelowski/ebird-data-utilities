@@ -1,10 +1,10 @@
 import BarchartError from './components/BarchartError';
-import useEbirdTaxonomy from './ebirdTaxonomy/useEbirdTaxonomy';
+import useFetchEbirdTaxonomy from './ebirdTaxonomy/useFetchEbirdTaxonomy';
 import YearlyRoadmapForm from './components/YearlyRoadmap/YearlyRoadmapForm';
 import YearlyRoadmap from './components/YearlyRoadmap/YearlyRoadmap';
 
 function App() {
-  useEbirdTaxonomy();
+  useFetchEbirdTaxonomy();
 
   return (
     <>
