@@ -25,7 +25,9 @@ export default function useFetchEbirdTaxonomy() {
       .then((text) => {
         updateEbirdTaxonomy(new EbirdTaxonomy(text));
         updateHasFetchedEbirdTaxonomy(true);
-      });
+      })
+      // Fail silently
+      .catch(() => {});
   }, [
     hasFetchedEbirdTaxonomy,
     updateEbirdTaxonomy,
