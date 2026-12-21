@@ -1,4 +1,4 @@
-import monthIndexToSheetColumnAddress from './monthIndexToSheetColumnAddress';
+import columnNumberToSheetColumnAddress from '../../yearlyRoadmap/columnNumberToSheetColumnAddress';
 import type { MonthlyBreakdown } from './types';
 
 const NUM_MONTH_COLUMN_SPAN = 5;
@@ -12,10 +12,10 @@ export default function buildSpeciesCommonNameToCellAddresses(
   const speciesCommonNameToCellAddresses = new Map<string, string[]>();
 
   monthlyBreakdown.forEach((month, monthIndex) => {
-    const columnAddress = monthIndexToSheetColumnAddress(monthIndex);
+    const columnAddress = columnNumberToSheetColumnAddress(monthIndex);
     console.log(columnAddress);
     month.forEach((row, rowIndex) => {
-      // console.log(`${columnAddress}${rowIndex + 1}`);
+      // console.log(`${columnAddress}${rowIndex  + 1}`);
     });
   });
 
