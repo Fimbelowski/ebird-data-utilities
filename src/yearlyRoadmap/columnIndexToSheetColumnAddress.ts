@@ -11,7 +11,7 @@ function getDigitAddress(digitValue: number, isOnesPlace = false) {
   return String.fromCharCode(charCode);
 }
 
-export default function columnNumberToSheetColumnAddress(columnIndex: number) {
+export default function columnIndexToSheetColumnAddress(columnIndex: number) {
   let remainingColumnIndex = columnIndex;
   let columnAddress = '';
 
