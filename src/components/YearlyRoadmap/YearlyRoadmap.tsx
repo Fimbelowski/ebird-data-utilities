@@ -1,7 +1,7 @@
 import writeXlsxFile from 'write-excel-file/browser';
 
 import buildSheetData from './buildSheetData';
-import buildSpeciesCommonNameToCellAddresses from './buildSpeciesCommonNameToCellAddresses';
+import buildSpeciesCommonNameToCellAddresses from '../../yearlyRoadmap/buildSpeciesCommonNameToCellAddresses';
 import useBoundStore from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
@@ -24,10 +24,11 @@ export default function YearlyRoadmap() {
     );
 
     const speciesCommonNamesToCellAddresses =
-      buildSpeciesCommonNameToCellAddresses(
-        yearlyRoadmap.monthlyBreakdown,
-        yearlyRoadmap.acceptableSpeciesCommonNames,
-      );
+      buildSpeciesCommonNameToCellAddresses(yearlyRoadmap.monthlyBreakdown);
+
+    console.log(speciesCommonNamesToCellAddresses);
+
+    // TODO: Build link feature
 
     // writeXlsxFile(sheetData, undefined, {
     //   features: [],
