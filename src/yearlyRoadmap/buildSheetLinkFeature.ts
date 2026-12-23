@@ -3,6 +3,7 @@ import {
   appendMarkupInsideElement,
   findElement,
   getOrderOfSiblings,
+  insertElementMarkupAccordingToOrderOfSiblings,
 } from 'write-excel-file/utility';
 
 import type EbirdTaxonomy from '../ebirdTaxonomy/EbirdTaxonomy';
@@ -62,26 +63,50 @@ export default function buildSheetLinkFeature(
         },
         'xl/worksheets/sheet{id}.xml': {
           transform: (content) => {
-            let hyperlinks = '';
-
-            Array.from(speciesCommonNameToCellAddresses.entries()).forEach(
-              ([speciesCommonName, cellAddresses], index) => {
+            const childHyperlinks = Array.from(
+              speciesCommonNameToCellAddresses.entries(),
+            ).reduce(
+              (outerAccumulator, [speciesCommonName, cellAddresses], index) => {
                 const relationshipId =
                   speciesCommonNameToRelationshipId.getOrInsert(
                     speciesCommonName,
                     buildRelationshipId(index),
                   );
-                console.log({ relationshipId });
+
+                const hyperlinks = Array.from(cellAddresses.values()).reduce(
+                  (innerAccumulator, currentCellAddress) => {
+                    const hyperlink = `<hyperlink ref="${currentCellAddress}" r:id="${relationshipId}" />`;
+
+                    return `${innerAccumulator}${hyperlink}`;
+                  },
+                  '',
+                );
+
+                return `${outerAccumulator}${hyperlinks}`;
               },
+              '',
             );
+
+            const hyperlinks = `<hyperlinks>${childHyperlinks}</hyperlinks>`;
 
             const orderOfSiblings = getOrderOfSiblings(
               'xl/worksheets/sheet{id}.xml',
               'worksheet',
             );
 
-            // console.log(orderOfSiblings);
-            return content;
+            if (orderOfSiblings === undefined) {
+              throw new Error('Order of siblings cannot be undefined.');
+            }
+
+            const contentWithAddedHyperlinks =
+              insertElementMarkupAccordingToOrderOfSiblings(
+                content,
+                hyperlinks,
+                orderOfSiblings,
+                'worksheet',
+              );
+
+            return contentWithAddedHyperlinks;
           },
         },
       },
