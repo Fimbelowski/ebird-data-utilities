@@ -1,13 +1,23 @@
+import type { Feature } from 'write-excel-file/browser';
 import writeXlsxFile from 'write-excel-file/browser';
 
 import buildSheetData from './buildSheetData';
+import buildSheetLinkFeature from '../../yearlyRoadmap/buildSheetLinkFeature';
 import buildSpeciesCommonNameToCellAddresses from '../../yearlyRoadmap/buildSpeciesCommonNameToCellAddresses';
 import useBoundStore from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
 export default function YearlyRoadmap() {
+  const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
+  const includeLocationCodeInLinks = useBoundStore(
+    (state) => state.includeLocationCodeInLinks,
+  );
+  const locationCode = useBoundStore((state) => state.locationCode);
+  const makeSpeciesNamesLinks = useBoundStore(
+    (state) => state.makeSpeciesNamesLinks,
+  );
   const showRankIndicators = useBoundStore((state) => state.showRankIndicators);
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
@@ -26,13 +36,22 @@ export default function YearlyRoadmap() {
     const speciesCommonNamesToCellAddresses =
       buildSpeciesCommonNameToCellAddresses(yearlyRoadmap.monthlyBreakdown);
 
-    console.log(speciesCommonNamesToCellAddresses);
+    const features: Feature<any>[] = [];
 
-    // TODO: Build link feature
+    if (makeSpeciesNamesLinks) {
+      const sheetLinkFeature = buildSheetLinkFeature(
+        ebirdTaxonomy,
+        speciesCommonNamesToCellAddresses,
+        locationCode,
+        includeLocationCodeInLinks,
+      );
 
-    // writeXlsxFile(sheetData, undefined, {
-    //   features: [],
-    // }).toFile('Yearly Roadmap.xlsx');
+      features.push(sheetLinkFeature);
+    }
+
+    writeXlsxFile(sheetData, undefined, {
+      features,
+    }).toFile('Yearly Roadmap.xlsx');
   }
 
   if (yearlyRoadmap === null) {
