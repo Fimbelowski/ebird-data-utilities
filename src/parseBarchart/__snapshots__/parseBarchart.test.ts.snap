@@ -24004,6 +24004,7 @@ exports[`parseBarchart > matches the existing snapshot 1`] = `
       0.0015038,
       0.0008477,
     ],
+    undefined => [],
   },
 }
 `;

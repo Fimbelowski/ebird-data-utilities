@@ -25,10 +25,6 @@ export default function buildYearlyRoadmap({
   minimumWeeksPerMonthAtOrAboveThreshold,
   topNMonths,
 }: Arguments) {
-  if (barchart === null) {
-    return null;
-  }
-
   isValidBarchartOrThrow(barchart);
 
   const minimumFrequencyThresholdAsFloat = minimumFrequencyThreshold / 100;
