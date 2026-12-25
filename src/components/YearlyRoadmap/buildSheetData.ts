@@ -2,7 +2,7 @@ import type { Cell, Row, SheetData } from 'write-excel-file/browser';
 
 import getLegendFewerThanTopNMonthsDescription from './getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from './getLocaleMonthNameLong';
-import getNumTotalRows from './getNumTotalRows';
+import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from './getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
