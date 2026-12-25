@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import columnIndexToSheetColumnAddress from './columnIndexToSheetColumnAddress';
+import columnIndexToSheetColumnAddress from '../columnIndexToSheetColumnAddress';
 
 describe('columnNumberToSheetColumnAddress', () => {
   it('returns the correct column address', () => {

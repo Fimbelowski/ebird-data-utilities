@@ -6,7 +6,7 @@ import getNumTotalRows from './getNumTotalRows';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from './getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
-import getWeekTitle from './getWeekTitle';
+import getWeekTitle from '../../yearlyRoadmap/getWeekTitle';
 import { legendMonthRankDescription } from './constants';
 import type { MonthlySpeciesData, YearlyRoadmap } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
