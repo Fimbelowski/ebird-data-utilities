@@ -31,7 +31,15 @@ export default function sheetRelationshipsTransformer(
   const relationshipElements = Array.from(
     speciesCommonNameToCellAddresses.keys(),
   ).reduce((accumulator, currentSpeciesCommonName) => {
-    const id = speciesCommonNameToRelationshipId.get(currentSpeciesCommonName);
+    const relationshipId = speciesCommonNameToRelationshipId.get(
+      currentSpeciesCommonName,
+    );
+
+    if (relationshipId === undefined) {
+      throw new Error(
+        `Could not find relationship ID for species: ${currentSpeciesCommonName}`,
+      );
+    }
 
     const type =
       'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink';
@@ -41,7 +49,7 @@ export default function sheetRelationshipsTransformer(
       includeLocationCodeInLinks,
     );
 
-    const relationshipTag = `<Relationship Id="${id}" Type="${type}" Target="${target}" TargetMode="External" />`;
+    const relationshipTag = `<Relationship Id="${relationshipId}" Type="${type}" Target="${target}" TargetMode="External" />`;
 
     return `${accumulator}${relationshipTag}`;
   }, '');
