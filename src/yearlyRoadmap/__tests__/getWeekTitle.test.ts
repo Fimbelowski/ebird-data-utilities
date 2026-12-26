@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import getWeekTitle from '../spreadsheet/getWeekTitle';
+import getWeekTitle from '../getWeekTitle';
 
 describe('getWeekTitle', () => {
   it('returns an empty string for skipped columns', () => {

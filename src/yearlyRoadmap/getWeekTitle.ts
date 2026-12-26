@@ -1,4 +1,4 @@
-import { NUM_WEEKS_PER_MONTH } from '../../constants';
+import { NUM_WEEKS_PER_MONTH } from '../constants';
 
 export default function getWeekTitle(
   columnIndex: number,
