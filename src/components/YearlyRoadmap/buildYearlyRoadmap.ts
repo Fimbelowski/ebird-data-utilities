@@ -27,7 +27,7 @@ export default function buildYearlyRoadmap({
 }: Arguments) {
   isValidBarchartOrThrow(barchart);
 
-  const minimumFrequencyThresholdAsFloat = minimumFrequencyThreshold / 100;
+  const minimumFrequencyThresholdAsFloat = minimumFrequencyThreshold;
 
   isNotNanOrThrow(minimumFrequencyThresholdAsFloat);
   isBoundedNumberOrThrow(minimumFrequencyThresholdAsFloat, 0, 1);

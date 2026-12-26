@@ -68,7 +68,7 @@ export default function YearlyRoadmapForm() {
         barchart,
         ebirdTaxonomy,
         excludedSpeciesCommonNames: excludedSpecies,
-        minimumFrequencyThreshold,
+        minimumFrequencyThreshold: minimumFrequencyThreshold / 100,
         minimumWeeksPerMonthAtOrAboveThreshold: minimumWeeksAtOrAboveThreshold,
         topNMonths,
       });

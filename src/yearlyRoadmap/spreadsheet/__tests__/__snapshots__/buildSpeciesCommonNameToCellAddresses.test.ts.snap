@@ -36,63 +36,10 @@ Map {
   },
   "American Black Duck" => Set {
     "A15",
-    "F20",
   },
   "Tundra Swan" => Set {
     "A16",
     "F18",
-  },
-  "Long-tailed Duck" => Set {
-    "A17",
-    "AY12",
-  },
-  "Snowy Owl" => Set {
-    "A18",
-    "BD10",
-  },
-  "Iceland Gull" => Set {
-    "A19",
-    "F26",
-  },
-  "Lesser Black-backed Gull" => Set {
-    "A20",
-    "BD11",
-  },
-  "Glaucous Gull" => Set {
-    "A21",
-    "F23",
-  },
-  "Short-eared Owl" => Set {
-    "A22",
-    "F35",
-  },
-  "Black-legged Kittiwake" => Set {
-    "A23",
-    "AY22",
-  },
-  "Tufted Duck" => Set {
-    "A24",
-    "BD14",
-  },
-  "Greater White-fronted Goose" => Set {
-    "A25",
-    "K40",
-  },
-  "Purple Sandpiper" => Set {
-    "A26",
-    "F34",
-  },
-  "White-winged Crossbill" => Set {
-    "A27",
-    "K41",
-  },
-  "Black-headed Gull" => Set {
-    "A28",
-    "AO57",
-  },
-  "Lapland Longspur" => Set {
-    "A29",
-    "F29",
   },
   "Downy Woodpecker" => Set {
     "F7",
@@ -112,45 +59,7 @@ Map {
   },
   "Bald Eagle" => Set {
     "F19",
-    "P38",
-  },
-  "White-winged Scoter" => Set {
-    "F21",
-    "AT31",
-  },
-  "Eastern Screech-Owl" => Set {
-    "F22",
-    "P58",
-  },
-  "Horned Lark" => Set {
-    "F24",
-    "K27",
-  },
-  "Redpoll" => Set {
-    "F25",
-    "AY20",
-  },
-  "Snow Bunting" => Set {
-    "F27",
-    "AY18",
-  },
-  "Fish Crow" => Set {
-    "F28",
-    "BD12",
-  },
-  "Great Cormorant" => Set {
-    "F30",
-    "K38",
-  },
-  "Northern Saw-whet Owl" => Set {
-    "F31",
-  },
-  "Cackling Goose" => Set {
-    "F32",
-    "K34",
-  },
-  "Trumpeter Swan" => Set {
-    "F33",
+    "P37",
   },
   "Canada Goose" => Set {
     "K7",
@@ -183,85 +92,6 @@ Map {
   "Ring-necked Duck" => Set {
     "K15",
     "P27",
-  },
-  "Gadwall" => Set {
-    "K17",
-    "P34",
-  },
-  "American Wigeon" => Set {
-    "K18",
-    "P44",
-  },
-  "Lesser Scaup" => Set {
-    "K19",
-    "P48",
-  },
-  "Northern Shoveler" => Set {
-    "K20",
-    "P51",
-  },
-  "Red-shouldered Hawk" => Set {
-    "K21",
-    "P62",
-  },
-  "Northern Pintail" => Set {
-    "K22",
-    "AT37",
-  },
-  "Sharp-shinned Hawk" => Set {
-    "K23",
-    "P53",
-  },
-  "Great Horned Owl" => Set {
-    "K24",
-    "U80",
-  },
-  "American Woodcock" => Set {
-    "K25",
-    "P57",
-  },
-  "Barred Owl" => Set {
-    "K26",
-    "P64",
-  },
-  "Northern Harrier" => Set {
-    "K28",
-    "P60",
-  },
-  "Snow Goose" => Set {
-    "K29",
-    "P70",
-  },
-  "Eurasian Wigeon" => Set {
-    "K30",
-    "P73",
-  },
-  "Rough-legged Hawk" => Set {
-    "K31",
-    "P72",
-  },
-  "Ring-necked Pheasant" => Set {
-    "K32",
-    "P69",
-  },
-  "Red-throated Loon" => Set {
-    "K33",
-    "AY35",
-  },
-  "Sandhill Crane" => Set {
-    "K35",
-    "P71",
-  },
-  "King Eider" => Set {
-    "K36",
-    "AY23",
-  },
-  "Muscovy Duck" => Set {
-    "K37",
-    "BD17",
-  },
-  "Long-eared Owl" => Set {
-    "K39",
   },
   "Red-winged Blackbird" => Set {
     "P7",
@@ -325,11 +155,9 @@ Map {
   },
   "Pied-billed Grebe" => Set {
     "P28",
-    "AT25",
   },
   "Yellow-bellied Sapsucker" => Set {
     "P29",
-    "AT22",
   },
   "Hermit Thrush" => Set {
     "P30",
@@ -341,107 +169,28 @@ Map {
   },
   "Common Loon" => Set {
     "P32",
-    "AY13",
   },
   "Cooper's Hawk" => Set {
     "P33",
     "AO29",
   },
+  "Gadwall" => Set {
+    "P34",
+    "AT24",
+  },
   "Field Sparrow" => Set {
     "P35",
     "Z31",
   },
-  "Brown Thrasher" => Set {
-    "P36",
-    "U50",
-  },
   "Horned Grebe" => Set {
-    "P37",
-    "AY11",
+    "P36",
   },
   "Pileated Woodpecker" => Set {
-    "P39",
-    "U60",
+    "P38",
+    "U59",
   },
   "Purple Finch" => Set {
-    "P40",
-    "U61",
-  },
-  "American Coot" => Set {
-    "P41",
-    "AT26",
-  },
-  "Blue-winged Teal" => Set {
-    "P42",
-    "AO40",
-  },
-  "Winter Wren" => Set {
-    "P43",
-    "AT23",
-  },
-  "Fox Sparrow" => Set {
-    "P45",
-    "AY14",
-  },
-  "Pine Warbler" => Set {
-    "P46",
-    "U69",
-  },
-  "Rusty Blackbird" => Set {
-    "P47",
-    "AT34",
-  },
-  "Wild Turkey" => Set {
-    "P49",
-    "AO41",
-  },
-  "American Kestrel" => Set {
-    "P50",
-    "AJ30",
-  },
-  "Common Raven" => Set {
-    "P52",
-    "AT28",
-  },
-  "Broad-winged Hawk" => Set {
-    "P54",
-    "U81",
-  },
-  "Northern Mockingbird" => Set {
-    "P55",
-    "U75",
-  },
-  "Ruddy Duck" => Set {
-    "P56",
-    "AY16",
-  },
-  "Virginia Rail" => Set {
-    "P59",
-    "U78",
-  },
-  "Wilson's Snipe" => Set {
-    "P61",
-    "AT49",
-  },
-  "Mute Swan" => Set {
-    "P63",
-    "U90",
-  },
-  "Graylag Goose" => Set {
-    "P65",
-    "U76",
-  },
-  "Sora" => Set {
-    "P66",
-    "U85",
-  },
-  "Vesper Sparrow" => Set {
-    "P67",
-    "Z55",
-  },
-  "American Bittern" => Set {
-    "P68",
-    "U95",
+    "P39",
   },
   "American Robin" => Set {
     "U7",
@@ -549,7 +298,6 @@ Map {
   },
   "Black-and-white Warbler" => Set {
     "U40",
-    "AO34",
   },
   "Wood Thrush" => Set {
     "U41",
@@ -561,11 +309,10 @@ Map {
   },
   "Black-throated Blue Warbler" => Set {
     "U43",
-    "AO33",
+    "AO32",
   },
   "Blackburnian Warbler" => Set {
     "U44",
-    "AO35",
   },
   "Eastern Bluebird" => Set {
     "U45",
@@ -573,7 +320,6 @@ Map {
   },
   "Least Flycatcher" => Set {
     "U46",
-    "AO43",
   },
   "Northern Parula" => Set {
     "U47",
@@ -587,9 +333,11 @@ Map {
     "U49",
     "AO26",
   },
+  "Brown Thrasher" => Set {
+    "U50",
+  },
   "Ovenbird" => Set {
     "U51",
-    "Z39",
   },
   "Bay-breasted Warbler" => Set {
     "U52",
@@ -597,15 +345,12 @@ Map {
   },
   "Scarlet Tanager" => Set {
     "U54",
-    "Z36",
   },
   "Blue-headed Vireo" => Set {
     "U55",
-    "AT27",
   },
   "Blue-gray Gnatcatcher" => Set {
     "U56",
-    "AJ28",
   },
   "Cape May Warbler" => Set {
     "U57",
@@ -614,140 +359,6 @@ Map {
   "Swainson's Thrush" => Set {
     "U58",
     "AO22",
-  },
-  "Veery" => Set {
-    "U59",
-    "Z40",
-  },
-  "Blackpoll Warbler" => Set {
-    "U62",
-    "AO25",
-  },
-  "Red-headed Woodpecker" => Set {
-    "U63",
-    "AE23",
-  },
-  "Hooded Warbler" => Set {
-    "U64",
-    "Z35",
-  },
-  "Eastern Meadowlark" => Set {
-    "U65",
-    "Z34",
-  },
-  "Bobolink" => Set {
-    "U66",
-    "Z33",
-  },
-  "Northern Waterthrush" => Set {
-    "U67",
-    "AO54",
-  },
-  "Wilson's Warbler" => Set {
-    "U68",
-    "AO32",
-  },
-  "Blue-winged Warbler" => Set {
-    "U70",
-    "Z42",
-  },
-  "Solitary Sandpiper" => Set {
-    "U71",
-    "AJ21",
-  },
-  "Savannah Sparrow" => Set {
-    "U72",
-    "Z38",
-  },
-  "Lincoln's Sparrow" => Set {
-    "U73",
-    "AT33",
-  },
-  "Canada Warbler" => Set {
-    "U74",
-    "AJ36",
-  },
-  "Philadelphia Vireo" => Set {
-    "U77",
-    "AO38",
-  },
-  "Yellow-throated Vireo" => Set {
-    "U79",
-    "Z49",
-  },
-  "Orchard Oriole" => Set {
-    "U82",
-    "Z52",
-  },
-  "Alder Flycatcher" => Set {
-    "U83",
-    "Z43",
-  },
-  "Mourning Warbler" => Set {
-    "U84",
-    "AO61",
-  },
-  "Louisiana Waterthrush" => Set {
-    "U86",
-    "Z45",
-  },
-  "Gray-cheeked Thrush" => Set {
-    "U87",
-    "AO44",
-  },
-  "Common Nighthawk" => Set {
-    "U88",
-    "AO55",
-  },
-  "Black-billed Cuckoo" => Set {
-    "U89",
-    "Z50",
-  },
-  "Grasshopper Sparrow" => Set {
-    "U91",
-    "Z47",
-  },
-  "Cerulean Warbler" => Set {
-    "U92",
-    "Z53",
-  },
-  "Golden-winged Warbler" => Set {
-    "U93",
-    "Z59",
-  },
-  "Prairie Warbler" => Set {
-    "U94",
-    "Z58",
-  },
-  "Summer Tanager" => Set {
-    "U96",
-  },
-  "Olive-sided Flycatcher" => Set {
-    "U97",
-    "AO59",
-  },
-  "Worm-eating Warbler" => Set {
-    "U98",
-  },
-  "Short-billed Dowitcher" => Set {
-    "U99",
-    "AJ41",
-  },
-  "Eastern Whip-poor-will" => Set {
-    "U100",
-  },
-  "Yellow-throated Warbler" => Set {
-    "U101",
-  },
-  "Tricolored Heron" => Set {
-    "U102",
-  },
-  "Clay-colored Sparrow" => Set {
-    "U103",
-  },
-  "Ruffed Grouse" => Set {
-    "U104",
-    "AE31",
   },
   "House Sparrow" => Set {
     "Z12",
@@ -785,41 +396,6 @@ Map {
     "Z32",
     "AE21",
   },
-  "Cliff Swallow" => Set {
-    "Z37",
-    "AE22",
-  },
-  "Acadian Flycatcher" => Set {
-    "Z41",
-    "AE27",
-  },
-  "Yellow-billed Cuckoo" => Set {
-    "Z44",
-    "AE28",
-  },
-  "Least Bittern" => Set {
-    "Z46",
-    "AJ34",
-  },
-  "Common Gallinule" => Set {
-    "Z48",
-    "AO52",
-  },
-  "Upland Sandpiper" => Set {
-    "Z51",
-    "AE29",
-  },
-  "Sedge Wren" => Set {
-    "Z54",
-  },
-  "American White Pelican" => Set {
-    "Z56",
-    "AT48",
-  },
-  "Henslow's Sparrow" => Set {
-    "Z57",
-    "AE30",
-  },
   "American Goldfinch" => Set {
     "AE7",
     "AJ7",
@@ -844,18 +420,6 @@ Map {
     "AE16",
     "AJ16",
   },
-  "Purple Martin" => Set {
-    "AE24",
-    "AJ25",
-  },
-  "Least Sandpiper" => Set {
-    "AE25",
-    "AJ22",
-  },
-  "Bank Swallow" => Set {
-    "AE26",
-    "AJ29",
-  },
   "Great Blue Heron" => Set {
     "AJ10",
     "AO12",
@@ -872,59 +436,11 @@ Map {
     "AJ17",
     "AO23",
   },
-  "Semipalmated Plover" => Set {
-    "AJ23",
-    "AO37",
+  "Solitary Sandpiper" => Set {
+    "AJ21",
   },
-  "Semipalmated Sandpiper" => Set {
-    "AJ24",
-    "AO47",
-  },
-  "Black-crowned Night Heron" => Set {
-    "AJ26",
-    "AO39",
-  },
-  "Lesser Yellowlegs" => Set {
-    "AJ27",
-    "AO49",
-  },
-  "Sanderling" => Set {
-    "AJ31",
-    "AO45",
-  },
-  "Greater Yellowlegs" => Set {
-    "AJ32",
-    "AO51",
-  },
-  "Pectoral Sandpiper" => Set {
-    "AJ33",
-    "AO60",
-  },
-  "Yellow-bellied Flycatcher" => Set {
-    "AJ35",
-    "AO50",
-  },
-  "Baird's Sandpiper" => Set {
-    "AJ37",
-  },
-  "White-rumped Sandpiper" => Set {
-    "AJ38",
-    "AO68",
-  },
-  "Ruddy Turnstone" => Set {
-    "AJ39",
-    "AO58",
-  },
-  "Prairie Willet" => Set {
-    "AJ40",
-  },
-  "American Avocet" => Set {
-    "AJ42",
-    "AT43",
-  },
-  "Common Eider" => Set {
-    "AJ43",
-    "AT51",
+  "Least Sandpiper" => Set {
+    "AJ22",
   },
   "Blue Jay" => Set {
     "AO7",
@@ -942,105 +458,14 @@ Map {
     "AO21",
     "AT20",
   },
+  "Blackpoll Warbler" => Set {
+    "AO25",
+  },
+  "Winter Wren" => Set {
+    "AT22",
+  },
   "Green-winged Teal" => Set {
-    "AO36",
-    "AT24",
-  },
-  "Merlin" => Set {
-    "AO42",
-    "AT30",
-  },
-  "Peregrine Falcon" => Set {
-    "AO46",
-    "AT32",
-  },
-  "Black-bellied Plover" => Set {
-    "AO48",
-    "AT46",
-  },
-  "American Golden-Plover" => Set {
-    "AO53",
-    "AT55",
-  },
-  "Orange-crowned Warbler" => Set {
-    "AO56",
-    "AT36",
-  },
-  "Buff-breasted Sandpiper" => Set {
-    "AO62",
-  },
-  "Black Tern" => Set {
-    "AO63",
-    "AT52",
-  },
-  "Red-necked Phalarope" => Set {
-    "AO64",
-  },
-  "Hudsonian Whimbrel" => Set {
-    "AO65",
-  },
-  "Forster's Tern" => Set {
-    "AO66",
-    "AT47",
-  },
-  "Sabine's Gull" => Set {
-    "AO67",
-    "AY27",
-  },
-  "Red Knot" => Set {
-    "AO69",
-  },
-  "Parasitic Jaeger" => Set {
-    "AO70",
-    "AT50",
-  },
-  "Surf Scoter" => Set {
-    "AT29",
-    "AY19",
-  },
-  "Pine Siskin" => Set {
-    "AT35",
-    "AY15",
-  },
-  "American Pipit" => Set {
-    "AT38",
-    "AY26",
-  },
-  "Broad-billed Hummingbird" => Set {
-    "AT39",
-    "AY30",
-  },
-  "Black Scoter" => Set {
-    "AT40",
-    "AY24",
-  },
-  "Neotropic Cormorant" => Set {
-    "AT41",
-  },
-  "Little Gull" => Set {
-    "AT42",
-    "AY17",
-  },
-  "Brown Booby" => Set {
-    "AT44",
-  },
-  "Dunlin" => Set {
-    "AT45",
-    "AY32",
-  },
-  "Brant" => Set {
-    "AT53",
-    "AY36",
-  },
-  "Rufous Hummingbird" => Set {
-    "AT54",
-  },
-  "Franklin's Gull" => Set {
-    "AT56",
-    "AY33",
-  },
-  "Pomarine Jaeger" => Set {
-    "AT57",
+    "AT23",
   },
   "American Herring Gull" => Set {
     "AY8",
@@ -1049,32 +474,6 @@ Map {
   "Bonaparte's Gull" => Set {
     "AY9",
     "BD9",
-  },
-  "Ross's Goose" => Set {
-    "AY21",
-    "BD18",
-  },
-  "Harlequin Duck" => Set {
-    "AY25",
-    "BD16",
-  },
-  "Northern Shrike" => Set {
-    "AY28",
-    "BD13",
-  },
-  "Red-necked Grebe" => Set {
-    "AY29",
-    "BD15",
-  },
-  "Red Phalarope" => Set {
-    "AY31",
-  },
-  "Evening Grosbeak" => Set {
-    "AY34",
-    "BD19",
-  },
-  "White-eyed Vireo" => Set {
-    "AY37",
   },
 }
 `;
