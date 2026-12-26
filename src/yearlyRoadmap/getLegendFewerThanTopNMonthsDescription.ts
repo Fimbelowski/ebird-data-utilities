@@ -1,4 +1,4 @@
-import pluralize from '../../pluralize';
+import pluralize from '../pluralize';
 
 export default function getLegendFewerThanTopNMonthsDescription(
   topNMonths: number,
