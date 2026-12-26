@@ -1,6 +1,6 @@
 import type Barchart from '../../parseBarchart/types';
 import type EbirdTaxonomy from '../../ebirdTaxonomy/EbirdTaxonomy';
-import frequenciesComparator from './frequenciesComparator';
+import frequenciesComparator from '../../yearlyRoadmap/frequenciesComparator';
 import isBoundedNumberOrThrow from '../../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import isNotNanOrThrow from '../../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
 import isSafeIntegerOrThrow from '../../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
