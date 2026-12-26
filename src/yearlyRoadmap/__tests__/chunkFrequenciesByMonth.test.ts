@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import chunkFrequenciesByMonth from './chunkFrequenciesByMonth';
+import chunkFrequenciesByMonth from '../chunkFrequenciesByMonth';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 
 const EXAMPLE_FREQUENCIES = [
