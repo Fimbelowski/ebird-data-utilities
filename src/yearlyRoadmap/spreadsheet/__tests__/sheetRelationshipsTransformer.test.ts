@@ -19,6 +19,18 @@ describe('sheetRelationshipsTransformer', () => {
         speciesCommonNameToRelationshipId:
           exampleSpeciesCommonNameToRelationshipId,
       }),
-    );
+    ).toMatchSnapshot();
+
+    expect(
+      sheetRelationshipsTransformer(relationshipsXml, {
+        ebirdTaxonomy,
+        includeLocationCodeInLinks: false,
+        locationCode: exampleLocationCode,
+        speciesCommonNameToCellAddresses:
+          exampleSpeciesCommonNameToCellAddresses,
+        speciesCommonNameToRelationshipId:
+          exampleSpeciesCommonNameToRelationshipId,
+      }),
+    ).toMatchSnapshot();
   });
 });
