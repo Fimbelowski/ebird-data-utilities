@@ -1,12 +1,13 @@
 import type { Feature } from 'write-excel-file/browser';
 import {
-  appendMarkupInsideElement,
-  findElement,
   getOrderOfSiblings,
   insertElementMarkupAccordingToOrderOfSiblings,
 } from 'write-excel-file/utility';
 
+import buildSpeciesCommonNameToRelationshipId from './buildSpeciesCommonNameToRelationshipId';
 import type EbirdTaxonomy from '../../ebirdTaxonomy/EbirdTaxonomy';
+import sheetRelationshipsTransformer from './sheetRelationshipsTransformer';
+import type { YearlyRoadmap } from '../../components/YearlyRoadmap/types';
 
 function buildRelationshipId(index: number) {
   return `rId-speciesLinks-${index + 1}`;
@@ -17,52 +18,27 @@ export default function buildSheetLinkFeature(
   speciesCommonNameToCellAddresses: Map<string, Set<string>>,
   locationCode: string,
   includeLocationCodeInLinks: boolean,
+  acceptableSpeciesCommonNames: YearlyRoadmap['acceptableSpeciesCommonNames'],
 ) {
-  const speciesCommonNameToRelationshipId = new Map<string, string>();
+  const speciesCommonNameToRelationshipId =
+    buildSpeciesCommonNameToRelationshipId(acceptableSpeciesCommonNames);
 
   const feature: Feature<any> = {
     files: {
       transform: {
         'xl/worksheets/_rels/sheet{id}.xml.rels': {
-          transform: (content) => {
-            const relationshipsElement = findElement(content, 'Relationships');
-
-            if (relationshipsElement === undefined) {
-              throw new Error('Could not find relationships element.');
-            }
-
-            const relationshipElements = Array.from(
-              speciesCommonNameToCellAddresses.keys(),
-            ).reduce((accumulator, currentSpeciesCommonName, currentIndex) => {
-              const id = speciesCommonNameToRelationshipId.getOrInsert(
-                currentSpeciesCommonName,
-                buildRelationshipId(currentIndex),
-              );
-
-              const type =
-                'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink';
-              const target = ebirdTaxonomy.getSpeciesPageLink(
-                currentSpeciesCommonName,
-                locationCode,
-                includeLocationCodeInLinks,
-              );
-
-              const relationshipTag = `<Relationship Id="${id}" Type="${type}" Target="${target}" TargetMode="External" />`;
-
-              return `${accumulator}${relationshipTag}`;
-            }, '');
-
-            const contentWithAddedRelationships = appendMarkupInsideElement(
-              content,
-              relationshipsElement,
-              relationshipElements,
-            );
-
-            return contentWithAddedRelationships;
-          },
+          transform: (content) =>
+            sheetRelationshipsTransformer(content, {
+              ebirdTaxonomy,
+              includeLocationCodeInLinks,
+              locationCode,
+              speciesCommonNameToCellAddresses,
+              speciesCommonNameToRelationshipId,
+            }),
         },
         'xl/worksheets/sheet{id}.xml': {
           transform: (content) => {
+            console.log(content);
             const childHyperlinks = Array.from(
               speciesCommonNameToCellAddresses.entries(),
             ).reduce(
