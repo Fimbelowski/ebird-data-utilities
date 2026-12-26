@@ -5,7 +5,7 @@ import {
   erieCountyYearlyRoadmap,
   newYorkStateYearlyRoadmap,
   suffolkCountyYearlyRoadmap,
-} from './testData/exampleBarcharts';
+} from '../../__tests__/testData/exampleBarcharts';
 
 describe('buildSheetData', () => {
   it('matches snapshots', () => {

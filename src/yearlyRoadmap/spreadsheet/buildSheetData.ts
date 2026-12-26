@@ -1,18 +1,18 @@
 import type { Cell, Row, SheetData } from 'write-excel-file/browser';
 
-import getLegendFewerThanTopNMonthsDescription from '../components/YearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
-import getLocaleMonthNameLong from '../components/YearlyRoadmap/getLocaleMonthNameLong';
-import getNumTotalRows from './getNumTotalRows';
-import getOrdinalNumber from '../getOrdinalNumber/getOrdinalNumber';
-import getSpeciesMonthRank from '../components/YearlyRoadmap/getSpeciesMonthRank';
-import getSpeciesNumAcceptableMonths from '../components/YearlyRoadmap/getSpeciesNumAcceptableMonths';
+import getLegendFewerThanTopNMonthsDescription from '../../components/YearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
+import getLocaleMonthNameLong from '../../components/YearlyRoadmap/getLocaleMonthNameLong';
+import getNumTotalRows from '../getNumTotalRows';
+import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
+import getSpeciesMonthRank from '../../components/YearlyRoadmap/getSpeciesMonthRank';
+import getSpeciesNumAcceptableMonths from '../../components/YearlyRoadmap/getSpeciesNumAcceptableMonths';
 import getWeekTitle from './getWeekTitle';
-import { legendMonthRankDescription } from '../components/YearlyRoadmap/constants';
+import { legendMonthRankDescription } from '../../components/YearlyRoadmap/constants';
 import type {
   MonthlySpeciesData,
   YearlyRoadmap,
-} from '../components/YearlyRoadmap/types';
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
+} from '../../components/YearlyRoadmap/types';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 
 const COLOR_LINK = '#0000EE';
 const COLOR_OFF_WHITE = '#D9D9D9';

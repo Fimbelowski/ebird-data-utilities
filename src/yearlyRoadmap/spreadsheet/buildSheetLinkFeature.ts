@@ -6,7 +6,7 @@ import {
   insertElementMarkupAccordingToOrderOfSiblings,
 } from 'write-excel-file/utility';
 
-import type EbirdTaxonomy from '../ebirdTaxonomy/EbirdTaxonomy';
+import type EbirdTaxonomy from '../../ebirdTaxonomy/EbirdTaxonomy';
 
 function buildRelationshipId(index: number) {
   return `rId-speciesLinks-${index + 1}`;

@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
 
 import buildSpeciesCommonNameToCellAddresses from '../buildSpeciesCommonNameToCellAddresses';
-import buildYearlyRoadmap from '../../components/YearlyRoadmap/buildYearlyRoadmap';
-import EbirdTaxonomy from '../../ebirdTaxonomy/EbirdTaxonomy';
-import erieCountyBarchart from './testData/erieCountyBarchart.txt?raw';
-import parseBarchart from '../../parseBarchart/parseBarchart';
-import rawEbirdTaxonomy from '../../EbirdTaxonomy/rawEbirdTaxonomy.txt?raw';
+import buildYearlyRoadmap from '../../../components/YearlyRoadmap/buildYearlyRoadmap';
+import EbirdTaxonomy from '../../../ebirdTaxonomy/EbirdTaxonomy';
+import erieCountyBarchart from '../../__tests__/testData/erieCountyBarchart.txt?raw';
+import parseBarchart from '../../../parseBarchart/parseBarchart';
+import rawEbirdTaxonomy from '../../../ebirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 
 describe('buildSpeciesCommonNameToCellAddresses', () => {
   it('matches snapshots', () => {

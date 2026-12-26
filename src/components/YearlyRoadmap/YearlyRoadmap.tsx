@@ -2,7 +2,7 @@ import type { Feature } from 'write-excel-file/browser';
 import writeXlsxFile from 'write-excel-file/browser';
 
 import buildSheetData from '../../yearlyRoadmap/buildSheetData';
-import buildSheetLinkFeature from '../../yearlyRoadmap/buildSheetLinkFeature';
+import buildSheetLinkFeature from '../../yearlyRoadmap/spreadsheet/buildSheetLinkFeature';
 import buildSpeciesCommonNameToCellAddresses from '../../yearlyRoadmap/buildSpeciesCommonNameToCellAddresses';
 import useBoundStore from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
