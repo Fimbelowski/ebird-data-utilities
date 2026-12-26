@@ -33,19 +33,20 @@ export default function parseBarchart(barchartData: string): Barchart {
   // All remaining rows are a taxon followed by its frequencies for each week of the year.
   const taxonRows = rows
     .slice(sampleSizeRowIndex + 2)
-    .filter((row) => row !== '');
+    .filter((row) => /\S/.test(row));
+
   const taxonToFrequencies = new Map<string, number[]>();
 
   taxonRows.forEach((row) => {
     // Each row is tab separated. After splitting the last column is whitespace and can be discarded.
     const columns = row.split('\t').slice(0, -1);
-    const name = columns[0];
+    const taxonCommonName = columns[0];
     const frequenciesAsStrings = columns.slice(1);
     const frequenciesAsNumbers = frequenciesAsStrings.map((frequency) =>
       parseFloat(frequency),
     );
 
-    taxonToFrequencies.set(name, frequenciesAsNumbers);
+    taxonToFrequencies.set(taxonCommonName, frequenciesAsNumbers);
   });
 
   return {

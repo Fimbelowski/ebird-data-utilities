@@ -1,0 +1,7 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`getNumTotalRows > returns the correct number of total rows > Erie County 1`] = `98`;
+
+exports[`getNumTotalRows > returns the correct number of total rows > New York State 1`] = `100`;
+
+exports[`getNumTotalRows > returns the correct number of total rows > Suffolk County 1`] = `82`;

@@ -8,7 +8,7 @@ import isValidBarchartOrThrow from '../../inputValidators/isValidBarchartOrThrow
 import type { MonthlySpeciesData, YearlyRoadmap } from './types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 
-interface Arguments {
+export interface Arguments {
   barchart: Barchart;
   ebirdTaxonomy: EbirdTaxonomy;
   excludedSpeciesCommonNames: Set<string>;
