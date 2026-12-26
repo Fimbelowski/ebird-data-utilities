@@ -1,4 +1,4 @@
-import type { YearlyRoadmap } from './types';
+import type { YearlyRoadmap } from '../components/YearlyRoadmap/types';
 
 export default function getSpeciesMonthRank(
   yearlyRoadmap: YearlyRoadmap,

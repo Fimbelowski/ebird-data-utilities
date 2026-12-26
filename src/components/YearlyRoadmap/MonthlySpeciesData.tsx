@@ -1,5 +1,5 @@
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
-import getSpeciesMonthRank from './getSpeciesMonthRank';
+import getSpeciesMonthRank from '../../yearlyRoadmap/getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
 import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
