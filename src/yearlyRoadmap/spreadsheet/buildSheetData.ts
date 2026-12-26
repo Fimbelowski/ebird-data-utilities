@@ -1,7 +1,7 @@
 import type { Cell, Row, SheetData } from 'write-excel-file/browser';
 
 import getLegendFewerThanTopNMonthsDescription from '../../components/YearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
-import getLocaleMonthNameLong from '../../components/YearlyRoadmap/getLocaleMonthNameLong';
+import getLocaleMonthNameLong from '../getLocaleMonthNameLong';
 import getNumTotalRows from '../getNumTotalRows';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from '../../components/YearlyRoadmap/getSpeciesMonthRank';

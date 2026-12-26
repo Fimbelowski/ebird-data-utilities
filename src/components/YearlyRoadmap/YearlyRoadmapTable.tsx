@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 
 import getLegendFewerThanTopNMonthsDescription from './getLegendFewerThanTopNMonthsDescription';
-import getLocaleMonthNameLong from './getLocaleMonthNameLong';
+import getLocaleMonthNameLong from '../../yearlyRoadmap/getLocaleMonthNameLong';
 import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
 import getWeekTitle from '../../yearlyRoadmap/spreadsheet/getWeekTitle';
 import { legendMonthRankDescription } from './constants';
