@@ -1,15 +1,18 @@
 import type { Cell, Row, SheetData } from 'write-excel-file/browser';
 
-import getLegendFewerThanTopNMonthsDescription from './getLegendFewerThanTopNMonthsDescription';
-import getLocaleMonthNameLong from './getLocaleMonthNameLong';
-import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
-import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
-import getSpeciesMonthRank from './getSpeciesMonthRank';
-import getSpeciesNumAcceptableMonths from './getSpeciesNumAcceptableMonths';
-import getWeekTitle from '../../yearlyRoadmap/getWeekTitle';
-import { legendMonthRankDescription } from './constants';
-import type { MonthlySpeciesData, YearlyRoadmap } from './types';
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
+import getLegendFewerThanTopNMonthsDescription from '../components/YearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
+import getLocaleMonthNameLong from '../components/YearlyRoadmap/getLocaleMonthNameLong';
+import getNumTotalRows from './getNumTotalRows';
+import getOrdinalNumber from '../getOrdinalNumber/getOrdinalNumber';
+import getSpeciesMonthRank from '../components/YearlyRoadmap/getSpeciesMonthRank';
+import getSpeciesNumAcceptableMonths from '../components/YearlyRoadmap/getSpeciesNumAcceptableMonths';
+import getWeekTitle from './getWeekTitle';
+import { legendMonthRankDescription } from '../components/YearlyRoadmap/constants';
+import type {
+  MonthlySpeciesData,
+  YearlyRoadmap,
+} from '../components/YearlyRoadmap/types';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
 
 const COLOR_LINK = '#0000EE';
 const COLOR_OFF_WHITE = '#D9D9D9';
@@ -26,6 +29,7 @@ export default function buildSheetData(
   yearlyRoadmap: YearlyRoadmap,
   topNMonths: number,
   showRankIndicators: boolean,
+  makeSpeciesNamesLinks: boolean,
 ) {
   const sheetData: SheetData = [];
 
@@ -119,7 +123,7 @@ export default function buildSheetData(
         bottomBorderStyle:
           isSpeciesPresent && isLastSpeciesCurrentMonth ? 'thick' : undefined,
         leftBorderStyle: isSpeciesPresent ? 'thick' : undefined,
-        textColor: COLOR_LINK,
+        textColor: makeSpeciesNamesLinks ? COLOR_LINK : undefined,
       };
 
       let cellValue = species;

@@ -1,7 +1,7 @@
 import type { Feature } from 'write-excel-file/browser';
 import writeXlsxFile from 'write-excel-file/browser';
 
-import buildSheetData from './buildSheetData';
+import buildSheetData from '../../yearlyRoadmap/buildSheetData';
 import buildSheetLinkFeature from '../../yearlyRoadmap/buildSheetLinkFeature';
 import buildSpeciesCommonNameToCellAddresses from '../../yearlyRoadmap/buildSpeciesCommonNameToCellAddresses';
 import useBoundStore from '../../store/useBoundStore';
@@ -31,6 +31,7 @@ export default function YearlyRoadmap() {
       yearlyRoadmap,
       topNMonths,
       showRankIndicators,
+      makeSpeciesNamesLinks,
     );
 
     const speciesCommonNamesToCellAddresses =
