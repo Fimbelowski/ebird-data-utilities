@@ -17,7 +17,7 @@ export default function sheetXmlTransformer(
 ) {
   const childHyperlinks = Array.from(
     speciesCommonNameToCellAddresses.entries(),
-  ).reduce((outerAccumulator, [speciesCommonName, cellAddresses], index) => {
+  ).reduce((outerAccumulator, [speciesCommonName, cellAddresses]) => {
     const relationshipId =
       speciesCommonNameToRelationshipId.get(speciesCommonName);
 
