@@ -13,8 +13,10 @@
     "update-taxonomy": "node src/ebirdTaxonomy/updateRawEbirdTaxonomy.ts"
   },
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "tailwindcss": "^4.3.5",
     "write-excel-file": "^4.1.1",
     "zustand": "^5.0.15"
   },
