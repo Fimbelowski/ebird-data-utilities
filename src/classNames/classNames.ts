@@ -3,10 +3,14 @@ interface ObjectWithStringKeys {
 }
 
 export default function classNames(
-  ...args: Array<string | ObjectWithStringKeys>
+  ...args: Array<string | ObjectWithStringKeys | undefined>
 ) {
   return args
     .reduce<string[]>((accumulator, currentValue) => {
+      if (currentValue === undefined) {
+        return accumulator;
+      }
+
       if (typeof currentValue === 'string') {
         return [...accumulator, currentValue.trim()];
       }
