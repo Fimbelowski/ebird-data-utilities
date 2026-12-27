@@ -53,7 +53,11 @@ export default function BaseInput(props: Props) {
     value = props.value;
   }
 
-  const labelElement = <label htmlFor={id}>{label}</label>;
+  const labelElement = (
+    <label className={type === 'checkbox' ? 'pl-2' : 'pr-2'} htmlFor={id}>
+      {label}
+    </label>
+  );
 
   return (
     <div>
@@ -61,6 +65,7 @@ export default function BaseInput(props: Props) {
       <input
         accept={type === 'file' ? props.accept : undefined}
         checked={type === 'checkbox' ? props.checked : undefined}
+        className="file:bg-white file:border file:hover:bg-gray-100 file:px-1 file:rounded-lg"
         disabled={disabled}
         id={id}
         max={type === 'number' ? props.max : undefined}
