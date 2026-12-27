@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 
-import EbirdTaxonomy from './EbirdTaxonomy';
-import fetchEbirdTaxonomy from './fetchEbirdTaxonomy';
+import EbirdTaxonomy from '../ebirdTaxonomy/EbirdTaxonomy';
+import fetchEbirdTaxonomy from '../ebirdTaxonomy/fetchEbirdTaxonomy';
 import useBoundStore from '../store/useBoundStore';
 
 export default function useFetchEbirdTaxonomy() {
