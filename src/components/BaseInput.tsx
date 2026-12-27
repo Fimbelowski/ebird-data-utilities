@@ -1,5 +1,7 @@
 import type { ChangeEvent, HTMLInputTypeAttribute, Ref } from 'react';
 
+import classNames from '../classNames/classNames';
+
 interface BaseProps {
   disabled?: boolean;
   id: string;
@@ -65,7 +67,10 @@ export default function BaseInput(props: Props) {
       <input
         accept={type === 'file' ? props.accept : undefined}
         checked={type === 'checkbox' ? props.checked : undefined}
-        className="file:bg-white file:border file:hover:bg-gray-100 file:px-1 file:rounded-lg"
+        className={classNames(
+          'file:bg-white file:border file:hover:bg-gray-100 file:px-1 file:rounded-lg rounded-sm',
+          { 'bg-white border px-1': type !== 'file' },
+        )}
         disabled={disabled}
         id={id}
         max={type === 'number' ? props.max : undefined}
@@ -78,7 +83,9 @@ export default function BaseInput(props: Props) {
         value={value}
       />
       {type !== 'checkbox' && props.suffixLabel && (
-        <label htmlFor={id}>{props.suffixLabel}</label>
+        <label className="pl-1" htmlFor={id}>
+          {props.suffixLabel}
+        </label>
       )}
       {type === 'checkbox' && labelElement}
     </div>

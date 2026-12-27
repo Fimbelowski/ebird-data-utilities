@@ -154,7 +154,7 @@ export default function YearlyRoadmapForm() {
 
   return (
     <div className="flex justify-center">
-      <form className="bg-gray-200 border min-w-2xl p-4 rounded-lg shadow-lg">
+      <form className="bg-gray-200 border flex flex-col min-w-2xl p-4 rounded-lg shadow-lg">
         <FileInput
           accept=".txt"
           id="barchart-input"
