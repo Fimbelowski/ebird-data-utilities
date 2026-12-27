@@ -68,7 +68,7 @@ export default function BaseInput(props: Props) {
         accept={type === 'file' ? props.accept : undefined}
         checked={type === 'checkbox' ? props.checked : undefined}
         className={classNames(
-          'file:bg-white file:border file:hover:bg-gray-100 file:px-1 file:rounded-lg rounded-sm',
+          'disabled:bg-gray-200 disabled:text-gray-500 file:bg-white file:border file:hover:bg-gray-100 file:px-1 file:rounded-lg rounded-sm',
           { 'bg-white border px-1': type !== 'file' },
         )}
         disabled={disabled}

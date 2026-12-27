@@ -1,6 +1,7 @@
 import { type ChangeEvent, type RefObject, useEffect, useRef } from 'react';
 
 import buildYearlyRoadmap from '../../yearlyRoadmap/buildYearlyRoadmap';
+import Button from './Button/Button';
 import CheckboxInput from '../CheckboxInput';
 import FileInput from '../FileInput';
 import getLocationCodeFromBarchartFileName from '../../parseBarchart/getLocationCodeFromBarchartFileName';
@@ -154,7 +155,7 @@ export default function YearlyRoadmapForm() {
 
   return (
     <div className="flex justify-center">
-      <form className="bg-gray-200 border flex flex-col min-w-2xl p-4 rounded-lg shadow-lg">
+      <form className="bg-white border flex flex-col min-w-2xl p-4 rounded-lg shadow-lg">
         <FileInput
           accept=".txt"
           id="barchart-input"
@@ -230,13 +231,13 @@ export default function YearlyRoadmapForm() {
         />
         <div>
           {excludedSpecies.size} species excluded
-          <button
+          <Button
+            className="ml-2"
             disabled={isMissingBarchart || isError}
             onClick={resetExcludedSpecies}
-            type="button"
           >
             Reset
-          </button>
+          </Button>
         </div>
       </form>
     </div>
