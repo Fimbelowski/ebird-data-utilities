@@ -63,6 +63,7 @@ export default function buildSheetData(
     monthTitlesRow.push(
       {
         align: 'center',
+        backgroundColor: i % 2 === 0 ? COLOR_WHITE : COLOR_OFF_WHITE,
         bottomBorderStyle: 'thin',
         columnSpan: NUM_WEEKS_PER_MONTH + 1,
         fontWeight: 'bold',
@@ -89,6 +90,7 @@ export default function buildSheetData(
 
       weekTitlesRow.push({
         align: 'center',
+        backgroundColor: i % 2 === 0 ? COLOR_WHITE : COLOR_OFF_WHITE,
         borderStyle: 'thin',
         fontWeight: 'bold',
         leftBorderStyle: isFirstWeekCell ? 'thick' : undefined,
