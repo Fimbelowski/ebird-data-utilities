@@ -1,6 +1,6 @@
 import { type ChangeEvent, type RefObject, useEffect, useRef } from 'react';
 
-import buildYearlyRoadmap from './buildYearlyRoadmap';
+import buildYearlyRoadmap from '../../yearlyRoadmap/buildYearlyRoadmap';
 import CheckboxInput from '../CheckboxInput';
 import FileInput from '../FileInput';
 import getLocationCodeFromBarchartFileName from '../../parseBarchart/getLocationCodeFromBarchartFileName';

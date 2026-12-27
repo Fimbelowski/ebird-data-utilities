@@ -1,12 +1,15 @@
-import type Barchart from '../../parseBarchart/types';
-import type EbirdTaxonomy from '../../ebirdTaxonomy/EbirdTaxonomy';
-import frequenciesComparator from '../../yearlyRoadmap/frequenciesComparator';
-import isBoundedNumberOrThrow from '../../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
-import isNotNanOrThrow from '../../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
-import isSafeIntegerOrThrow from '../../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
-import isValidBarchartOrThrow from '../../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
-import type { MonthlySpeciesData, YearlyRoadmap } from './types';
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
+import type Barchart from '../parseBarchart/types';
+import type EbirdTaxonomy from '../ebirdTaxonomy/EbirdTaxonomy';
+import frequenciesComparator from './frequenciesComparator';
+import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
+import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
+import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
+import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
+import type {
+  MonthlySpeciesData,
+  YearlyRoadmap,
+} from '../components/YearlyRoadmap/types';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
 
 export interface Arguments {
   barchart: Barchart;

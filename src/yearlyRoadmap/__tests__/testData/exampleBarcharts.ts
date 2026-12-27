@@ -1,5 +1,5 @@
-import type { Arguments as YearlyRoadmapArguments } from '../../../components/YearlyRoadmap/buildYearlyRoadmap';
-import buildYearlyRoadmap from '../../../components/YearlyRoadmap/buildYearlyRoadmap';
+import type { Arguments as YearlyRoadmapArguments } from '../../buildYearlyRoadmap';
+import buildYearlyRoadmap from '../../buildYearlyRoadmap';
 import EbirdTaxonomy from '../../../ebirdTaxonomy/EbirdTaxonomy';
 import erieCountyBarchartRaw from './erieCountyBarchart.txt?raw';
 import newYorkStateBarchartRaw from './newYorkStateBarchart.txt?raw';
