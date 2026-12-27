@@ -153,88 +153,92 @@ export default function YearlyRoadmapForm() {
   }
 
   return (
-    <form>
-      <FileInput
-        accept=".txt"
-        id="barchart-input"
-        label="Select a barchart:"
-        onChange={onBarchartChange}
-      />
-      <NumberInput
-        disabled={isMissingBarchart || isError}
-        id="frequency_threshold"
-        label="Minimum Frequency Threshold"
-        max={100}
-        min={0}
-        onChange={onMinimumFrequencyThresholdChange}
-        ref={minimumFrequencyThresholdInputRef}
-        required
-        step={0.1}
-        suffixLabel="%"
-        value={minimumFrequencyThreshold.toString()}
-      />
-      <NumberInput
-        disabled={isMissingBarchart || isError}
-        id="min_weeks_per_month"
-        label="Minimum Weeks Per Month At or Above Threshold"
-        max={4}
-        min={1}
-        onChange={onMinimumWeeksPerMonthAtOrAboveThresholdChange}
-        ref={minimumWeeksAtOrAboveThresholdInputRef}
-        required
-        value={minimumWeeksAtOrAboveThreshold.toString()}
-      />
-      <NumberInput
-        disabled={isMissingBarchart || isError}
-        id="top_n_months"
-        label="Top N Months"
-        max={12}
-        min={1}
-        onChange={onTopNMonthsChange}
-        ref={topNMonthsInputRef}
-        required
-        value={topNMonths.toString()}
-      />
-      <CheckboxInput
-        disabled={isMissingBarchart || isError}
-        checked={showRankIndicators}
-        id="show_rank_indicators"
-        label="Show Rank Indicators"
-        onChange={(event) => updateShowRankIndicators(event.target.checked)}
-      />
-      <TextInput
-        disabled={isMissingBarchart || isError}
-        id="location_code"
-        label="Location Code (Auto-detected)"
-        onChange={(event) => updateLocationCode(event.target.value)}
-        value={locationCode}
-      />
-      <CheckboxInput
-        disabled={isMissingBarchart || isError}
-        checked={makeSpeciesNamesLinks}
-        id="make_species_names_links"
-        label="Make Species Names Links"
-        onChange={(event) => updateMakeSpeciesNamesLinks(event.target.checked)}
-      />
-      <CheckboxInput
-        disabled={isMissingBarchart || !makeSpeciesNamesLinks || isError}
-        checked={includeLocationCodeInLinks}
-        id="include_location_code_in_link"
-        label="Include Location Code in Species Page Link"
-        onChange={(event) =>
-          updateIncludeLocationCodeInLinks(event.target.checked)
-        }
-      />
-      <div>
-        {excludedSpecies.size} species excluded
-        <button
+    <div className="flex justify-center">
+      <form className="bg-gray-200 border p-4 rounded-lg shadow-lg">
+        <FileInput
+          accept=".txt"
+          id="barchart-input"
+          label="Select a barchart:"
+          onChange={onBarchartChange}
+        />
+        <NumberInput
           disabled={isMissingBarchart || isError}
-          onClick={resetExcludedSpecies}
-          type="button"
-        >
-          Reset
-        </button>
-      </div>
-    </form>
+          id="frequency_threshold"
+          label="Minimum Frequency Threshold"
+          max={100}
+          min={0}
+          onChange={onMinimumFrequencyThresholdChange}
+          ref={minimumFrequencyThresholdInputRef}
+          required
+          step={0.1}
+          suffixLabel="%"
+          value={minimumFrequencyThreshold.toString()}
+        />
+        <NumberInput
+          disabled={isMissingBarchart || isError}
+          id="min_weeks_per_month"
+          label="Minimum Weeks Per Month At or Above Threshold"
+          max={4}
+          min={1}
+          onChange={onMinimumWeeksPerMonthAtOrAboveThresholdChange}
+          ref={minimumWeeksAtOrAboveThresholdInputRef}
+          required
+          value={minimumWeeksAtOrAboveThreshold.toString()}
+        />
+        <NumberInput
+          disabled={isMissingBarchart || isError}
+          id="top_n_months"
+          label="Top N Months"
+          max={12}
+          min={1}
+          onChange={onTopNMonthsChange}
+          ref={topNMonthsInputRef}
+          required
+          value={topNMonths.toString()}
+        />
+        <CheckboxInput
+          disabled={isMissingBarchart || isError}
+          checked={showRankIndicators}
+          id="show_rank_indicators"
+          label="Show Rank Indicators"
+          onChange={(event) => updateShowRankIndicators(event.target.checked)}
+        />
+        <TextInput
+          disabled={isMissingBarchart || isError}
+          id="location_code"
+          label="Location Code (Auto-detected)"
+          onChange={(event) => updateLocationCode(event.target.value)}
+          value={locationCode}
+        />
+        <CheckboxInput
+          disabled={isMissingBarchart || isError}
+          checked={makeSpeciesNamesLinks}
+          id="make_species_names_links"
+          label="Make Species Names Links"
+          onChange={(event) =>
+            updateMakeSpeciesNamesLinks(event.target.checked)
+          }
+        />
+        <CheckboxInput
+          disabled={isMissingBarchart || !makeSpeciesNamesLinks || isError}
+          checked={includeLocationCodeInLinks}
+          id="include_location_code_in_link"
+          label="Include Location Code in Species Page Link"
+          onChange={(event) =>
+            updateIncludeLocationCodeInLinks(event.target.checked)
+          }
+        />
+        <div>
+          {excludedSpecies.size} species excluded
+          <button
+            disabled={isMissingBarchart || isError}
+            onClick={resetExcludedSpecies}
+            type="button"
+          >
+            Reset
+          </button>
+        </div>
+      </form>
+    </div>
   );
 }
