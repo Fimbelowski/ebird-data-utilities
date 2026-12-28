@@ -4,6 +4,7 @@ import writeXlsxFile from 'write-excel-file/browser';
 import buildSheetData from '../../yearlyRoadmap/spreadsheet/buildSheetData';
 import buildSheetLinkFeature from '../../yearlyRoadmap/spreadsheet/buildSheetLinkFeature';
 import buildSpeciesCommonNameToCellAddresses from '../../yearlyRoadmap/spreadsheet/buildSpeciesCommonNameToCellAddresses';
+import Button from '../Button/Button';
 import useBoundStore from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
@@ -61,13 +62,13 @@ export default function YearlyRoadmap() {
   }
 
   return (
-    <>
+    <div className="bg-white border mt-4 rounded-lg p-4 shadow-lg">
       <div>
         Total species: {yearlyRoadmap.acceptableSpeciesCommonNames.size} (
         {excludedSpecies.size} species excluded)
       </div>
-      <button onClick={onExportToXlsx}>Export to .xlsx</button>
+      <Button onClick={onExportToXlsx}>Export to .xlsx</Button>
       <YearlyRoadmapTable />
-    </>
+    </div>
   );
 }

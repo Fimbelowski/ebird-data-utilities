@@ -5,5 +5,5 @@ interface Props {
 }
 
 export default function Layout({ children }: Props) {
-  return <div className="min-h-screen p-8">{children}</div>;
+  return <div className="bg-gray-100 min-h-screen p-8">{children}</div>;
 }

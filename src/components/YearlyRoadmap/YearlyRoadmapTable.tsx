@@ -1,10 +1,12 @@
 import { useMemo } from 'react';
 
+import classNames from '../../classNames/classNames';
 import getLegendFewerThanTopNMonthsDescription from '../../yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from '../../yearlyRoadmap/getLocaleMonthNameLong';
 import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
 import getWeekTitle from '../../yearlyRoadmap/getWeekTitle';
 import { legendMonthRankDescription } from './constants';
+import MonthHeader from './table/MonthHeader';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
@@ -33,7 +35,7 @@ export default function YearlyRoadmapTable() {
           <li>{getLegendFewerThanTopNMonthsDescription(topNMonths)}</li>
         </ul>
       </figcaption>
-      <table>
+      <table className="block border-4 max-w-full overflow-x-scroll rounded-sm">
         <colgroup span={NUM_MONTHS_PER_YEAR}>
           {Array(NUM_WEEKS_PER_MONTH + 1)
             .fill(null)
@@ -43,17 +45,27 @@ export default function YearlyRoadmapTable() {
         </colgroup>
         <thead>
           <tr>
-            {monthNames.map((month, index) => (
-              <th key={`header_row${index}`} colSpan={NUM_WEEKS_PER_MONTH + 2}>
-                {month}
-              </th>
-            ))}
+            {Array(NUM_MONTHS_PER_YEAR)
+              .fill(null)
+              .map((_, monthIndex) => (
+                <MonthHeader
+                  index={monthIndex}
+                  numColumnsPerMonth={NUM_WEEKS_PER_MONTH + 2}
+                />
+              ))}
           </tr>
           <tr>
             {Array(NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 2))
               .fill(null)
               .map((_, index) => (
-                <th key={`subcolumn_${index}`}>{getWeekTitle(index, 2)}</th>
+                <th
+                  className={classNames('border-b border-b-gray-300', {
+                    'border-l border-l-gray-300': true,
+                  })}
+                  key={`subcolumn_${index}`}
+                >
+                  {getWeekTitle(index, 2)}
+                </th>
               ))}
           </tr>
         </thead>

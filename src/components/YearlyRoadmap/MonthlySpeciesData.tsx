@@ -1,3 +1,5 @@
+import Button from '../Button/Button';
+import classNames from '../../classNames/classNames';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from '../../yearlyRoadmap/getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
@@ -29,7 +31,7 @@ export default function MonthlySpeciesData({
 
   return (
     <>
-      <td style={{ textWrap: 'nowrap' }}>
+      <td className={classNames('text-nowrap')}>
         {monthlySpeciesData?.species && (
           <>
             {makeSpeciesNamesLinks ? (
@@ -72,12 +74,12 @@ export default function MonthlySpeciesData({
       </td>
       <td>
         {monthlySpeciesData && (
-          <button
+          <Button
+            className="text-nowrap"
             onClick={() => addExcludedSpecies(monthlySpeciesData.species)}
-            style={{ textWrap: 'nowrap' }}
           >
             Exclude Species
-          </button>
+          </Button>
         )}
       </td>
       {Array(NUM_WEEKS_PER_MONTH)
