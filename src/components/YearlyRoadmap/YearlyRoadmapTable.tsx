@@ -1,6 +1,5 @@
 import { useMemo } from 'react';
 
-import classNames from '../../classNames/classNames';
 import getLegendFewerThanTopNMonthsDescription from '../../yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from '../../yearlyRoadmap/getLocaleMonthNameLong';
 import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
@@ -11,8 +10,11 @@ import MonthHeader from './table/MonthHeader';
 import MonthlySpeciesData from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
+import WeekHeader from './table/WeekHeader';
 
-const COL_SPAN = NUM_WEEKS_PER_MONTH + 2;
+const NUM_NON_FREQUENCY_COLUMNS_PER_MONTH = 2;
+const NUM_COLUMNS_PER_MONTH =
+  NUM_WEEKS_PER_MONTH + NUM_NON_FREQUENCY_COLUMNS_PER_MONTH;
 
 export default function YearlyRoadmapTable() {
   const topNMonths = useBoundStore((state) => state.topNMonths);
@@ -41,7 +43,10 @@ export default function YearlyRoadmapTable() {
           {mapArbitraryNumberOfElements(
             NUM_WEEKS_PER_MONTH + 1,
             (colgroupIndex) => (
-              <col key={`colgroup-${colgroupIndex}`} span={COL_SPAN} />
+              <col
+                key={`colgroup-${colgroupIndex}`}
+                span={NUM_COLUMNS_PER_MONTH}
+              />
             ),
           )}
         </colgroup>
@@ -51,15 +56,20 @@ export default function YearlyRoadmapTable() {
               <MonthHeader
                 index={monthIndex}
                 key={`month-${monthIndex}`}
-                numColumnsPerMonth={NUM_WEEKS_PER_MONTH + 2}
+                numColumnsPerMonth={NUM_COLUMNS_PER_MONTH}
               />
             ))}
           </tr>
           <tr>
             {mapArbitraryNumberOfElements(
-              NUM_MONTHS_PER_YEAR * (NUM_WEEKS_PER_MONTH + 2),
+              NUM_MONTHS_PER_YEAR * NUM_COLUMNS_PER_MONTH,
               (weekIndex) => (
-                <th key={`week-${weekIndex}`}>{getWeekTitle(weekIndex, 2)}</th>
+                <WeekHeader
+                  headerIndex={weekIndex}
+                  key={`week-${weekIndex}`}
+                  numColumnsPerMonth={NUM_COLUMNS_PER_MONTH}
+                  numSkippedColumns={NUM_NON_FREQUENCY_COLUMNS_PER_MONTH}
+                />
               ),
             )}
           </tr>
