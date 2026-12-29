@@ -1,5 +1,4 @@
 import Button from '../Button/Button';
-import classNames from '../../classNames/classNames';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from '../../yearlyRoadmap/getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
@@ -9,17 +8,11 @@ import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
 
 interface Props {
-  hasBottomNeighbor: boolean;
-  hasLeftNeighbor: boolean;
-  hasRightNeighbor: boolean;
   monthIndex: number;
   monthlySpeciesData?: MonthlySpeciesData;
 }
 
 export default function MonthlySpeciesData({
-  hasBottomNeighbor,
-  hasLeftNeighbor,
-  hasRightNeighbor,
   monthIndex,
   monthlySpeciesData,
 }: Props) {
@@ -38,14 +31,7 @@ export default function MonthlySpeciesData({
 
   return (
     <>
-      <td
-        className={classNames('px-1 text-nowrap', {
-          'border-b border-b-gray-300':
-            monthlySpeciesData === undefined || hasBottomNeighbor,
-          'border-b-4': monthlySpeciesData !== undefined && !hasBottomNeighbor,
-          'border-l-4': monthIndex !== 0 && monthlySpeciesData !== undefined,
-        })}
-      >
+      <td className="border border-gray-300 px-1 text-nowrap">
         {monthlySpeciesData?.species && (
           <>
             {makeSpeciesNamesLinks ? (
@@ -87,13 +73,7 @@ export default function MonthlySpeciesData({
           </>
         )}
       </td>
-      <td
-        className={classNames('border-r border-r-gray-300 px-1 py-px', {
-          'border-b border-gray-300':
-            monthlySpeciesData === undefined || hasBottomNeighbor,
-          'border-b-4': monthlySpeciesData !== undefined && !hasBottomNeighbor,
-        })}
-      >
+      <td className="border border-gray-300 px-1 py-px">
         {monthlySpeciesData && (
           <Button
             className="text-nowrap"
@@ -105,17 +85,7 @@ export default function MonthlySpeciesData({
       </td>
       {mapArbitraryNumberOfElements(NUM_WEEKS_PER_MONTH, (weekIndex) => (
         <td
-          className={classNames({
-            'border-b border-b-gray-300':
-              monthlySpeciesData === undefined || hasBottomNeighbor,
-            'border-b-4':
-              monthlySpeciesData !== undefined && !hasBottomNeighbor,
-            'border-l border-l-gray-300': weekIndex !== 0,
-            'border-r border-r-gray-300': monthlySpeciesData === undefined,
-            'border-r-4':
-              weekIndex === NUM_WEEKS_PER_MONTH - 1 &&
-              monthlySpeciesData !== undefined,
-          })}
+          className="border border-gray-300 px-px"
           key={`week_${weekIndex}`}
           style={{ textAlign: 'end' }}
         >

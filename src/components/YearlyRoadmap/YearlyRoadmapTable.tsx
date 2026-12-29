@@ -3,14 +3,12 @@ import { useMemo } from 'react';
 import getLegendFewerThanTopNMonthsDescription from '../../yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from '../../yearlyRoadmap/getLocaleMonthNameLong';
 import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
+import getWeekTitle from '../../yearlyRoadmap/getWeekTitle';
 import { legendMonthRankDescription } from './constants';
 import mapArbitraryNumberOfElements from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
-import MonthHeader from './table/MonthHeader';
 import MonthlySpeciesData from './MonthlySpeciesData';
-import monthlySpeciesDataHasNeighbor from '../../yearlyRoadmap/monthlySpeciesDataHasNeighbor';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
-import WeekHeader from './table/WeekHeader';
 
 const NUM_NON_FREQUENCY_COLUMNS_PER_MONTH = 2;
 const NUM_COLUMNS_PER_MONTH =
@@ -38,7 +36,7 @@ export default function YearlyRoadmapTable() {
           <li>{getLegendFewerThanTopNMonthsDescription(topNMonths)}</li>
         </ul>
       </figcaption>
-      <table className="block border-4 max-w-full overflow-x-scroll rounded-sm">
+      <table className="block border-2 max-w-full overflow-x-scroll rounded-sm">
         <colgroup span={NUM_MONTHS_PER_YEAR}>
           {mapArbitraryNumberOfElements(
             NUM_WEEKS_PER_MONTH + 1,
@@ -53,23 +51,21 @@ export default function YearlyRoadmapTable() {
         <thead>
           <tr>
             {mapArbitraryNumberOfElements(NUM_MONTHS_PER_YEAR, (monthIndex) => (
-              <MonthHeader
-                index={monthIndex}
-                key={`month-${monthIndex}`}
-                numColumnsPerMonth={NUM_COLUMNS_PER_MONTH}
-              />
+              <th
+                className="border border-gray-300"
+                colSpan={NUM_COLUMNS_PER_MONTH}
+              >
+                {getLocaleMonthNameLong(monthIndex)}
+              </th>
             ))}
           </tr>
           <tr>
             {mapArbitraryNumberOfElements(
               NUM_MONTHS_PER_YEAR * NUM_COLUMNS_PER_MONTH,
               (weekIndex) => (
-                <WeekHeader
-                  headerIndex={weekIndex}
-                  key={`week-${weekIndex}`}
-                  numColumnsPerMonth={NUM_COLUMNS_PER_MONTH}
-                  numSkippedColumns={NUM_NON_FREQUENCY_COLUMNS_PER_MONTH}
-                />
+                <th className="border border-gray-300">
+                  {getWeekTitle(weekIndex, NUM_NON_FREQUENCY_COLUMNS_PER_MONTH)}
+                </th>
               ),
             )}
           </tr>
@@ -81,24 +77,6 @@ export default function YearlyRoadmapTable() {
               <tr key={`row-${rowIndex}`}>
                 {monthNames.map((_, monthIndex) => (
                   <MonthlySpeciesData
-                    hasBottomNeighbor={monthlySpeciesDataHasNeighbor(
-                      yearlyRoadmap!.monthlyBreakdown,
-                      monthIndex,
-                      rowIndex,
-                      'bottom',
-                    )}
-                    hasLeftNeighbor={monthlySpeciesDataHasNeighbor(
-                      yearlyRoadmap!.monthlyBreakdown,
-                      monthIndex,
-                      rowIndex,
-                      'left',
-                    )}
-                    hasRightNeighbor={monthlySpeciesDataHasNeighbor(
-                      yearlyRoadmap!.monthlyBreakdown,
-                      monthIndex,
-                      rowIndex,
-                      'right',
-                    )}
                     key={`row_${rowIndex}_month_data_${monthIndex}`}
                     monthIndex={monthIndex}
                     monthlySpeciesData={
