@@ -7,6 +7,7 @@ import { legendMonthRankDescription } from './constants';
 import mapArbitraryNumberOfElements from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
 import MonthHeader from './table/MonthHeader';
 import MonthlySpeciesData from './MonthlySpeciesData';
+import monthlySpeciesDataHasNeighbor from '../../yearlyRoadmap/monthlySpeciesDataHasNeighbor';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
 import WeekHeader from './table/WeekHeader';
@@ -80,6 +81,24 @@ export default function YearlyRoadmapTable() {
               <tr key={`row-${rowIndex}`}>
                 {monthNames.map((_, monthIndex) => (
                   <MonthlySpeciesData
+                    hasBottomNeighbor={monthlySpeciesDataHasNeighbor(
+                      yearlyRoadmap!.monthlyBreakdown,
+                      monthIndex,
+                      rowIndex,
+                      'bottom',
+                    )}
+                    hasLeftNeighbor={monthlySpeciesDataHasNeighbor(
+                      yearlyRoadmap!.monthlyBreakdown,
+                      monthIndex,
+                      rowIndex,
+                      'left',
+                    )}
+                    hasRightNeighbor={monthlySpeciesDataHasNeighbor(
+                      yearlyRoadmap!.monthlyBreakdown,
+                      monthIndex,
+                      rowIndex,
+                      'right',
+                    )}
                     key={`row_${rowIndex}_month_data_${monthIndex}`}
                     monthIndex={monthIndex}
                     monthlySpeciesData={
