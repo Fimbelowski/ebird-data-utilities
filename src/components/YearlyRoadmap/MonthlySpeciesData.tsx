@@ -1,4 +1,5 @@
 import Button from '../Button/Button';
+import frequencyToHexColor from '../../yearlyRoadmap/frequencyToHexColor';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from '../../yearlyRoadmap/getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
@@ -85,9 +86,13 @@ export default function MonthlySpeciesData({
       </td>
       {mapArbitraryNumberOfElements(NUM_WEEKS_PER_MONTH, (weekIndex) => (
         <td
-          className="border border-gray-300 px-1"
+          className="border border-gray-300 px-1 text-end"
           key={`week_${weekIndex}`}
-          style={{ textAlign: 'end' }}
+          style={{
+            backgroundColor: frequencyToHexColor(
+              monthlySpeciesData?.frequencies[weekIndex] ?? 0,
+            ),
+          }}
         >
           {monthlySpeciesData?.frequencies[weekIndex].toLocaleString(
             undefined,
