@@ -31,7 +31,7 @@ export default function MonthlySpeciesData({
 
   return (
     <>
-      <td className="border border-gray-300 px-1 text-nowrap">
+      <td className="border-y border-l border-gray-300 px-1 text-nowrap">
         {monthlySpeciesData?.species && (
           <>
             {makeSpeciesNamesLinks ? (
@@ -73,7 +73,7 @@ export default function MonthlySpeciesData({
           </>
         )}
       </td>
-      <td className="border border-gray-300 px-1 py-px">
+      <td className="border-r border-y border-gray-300 px-1 py-px">
         {monthlySpeciesData && (
           <Button
             className="text-nowrap"
@@ -85,7 +85,7 @@ export default function MonthlySpeciesData({
       </td>
       {mapArbitraryNumberOfElements(NUM_WEEKS_PER_MONTH, (weekIndex) => (
         <td
-          className="border border-gray-300 px-px"
+          className="border border-gray-300 px-1"
           key={`week_${weekIndex}`}
           style={{ textAlign: 'end' }}
         >

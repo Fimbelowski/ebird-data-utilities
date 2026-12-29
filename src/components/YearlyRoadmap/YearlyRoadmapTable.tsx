@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 
+import classNames from '../../classNames/classNames';
 import getLegendFewerThanTopNMonthsDescription from '../../yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from '../../yearlyRoadmap/getLocaleMonthNameLong';
 import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
@@ -63,7 +64,11 @@ export default function YearlyRoadmapTable() {
             {mapArbitraryNumberOfElements(
               NUM_MONTHS_PER_YEAR * NUM_COLUMNS_PER_MONTH,
               (weekIndex) => (
-                <th className="border border-gray-300">
+                <th
+                  className={classNames('border-gray-300', {
+                    border: weekIndex % NUM_COLUMNS_PER_MONTH >= 2,
+                  })}
+                >
                   {getWeekTitle(weekIndex, NUM_NON_FREQUENCY_COLUMNS_PER_MONTH)}
                 </th>
               ),
