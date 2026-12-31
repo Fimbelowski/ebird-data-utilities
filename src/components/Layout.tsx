@@ -7,8 +7,8 @@ const SOURCE_CODE_URL = 'https://github.com/Fimbelowski/ebird-data-utilities';
 
 export default function Layout() {
   return (
-    <div className="bg-gray-100 flex flex-col min-h-screen pt-8">
-      <div className="flex-1">
+    <div className="bg-gray-100 max-w-screen min-h-screen pt-8">
+      <div className="flex flex-col flex-1 max-w-screen mx-auto px-8">
         <Outlet />
       </div>
       <footer className="flex gap-1 justify-end py-4 pr-8 text-blue-700">
