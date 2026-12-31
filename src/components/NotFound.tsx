@@ -5,7 +5,7 @@ export default function NotFound() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    navigate('/yearly-roadmap');
+    navigate('/yearly-roadmap', { replace: true });
   }, []);
 
   return null;
