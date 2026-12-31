@@ -1,5 +1,5 @@
 import columnIndexToSheetColumnAddress from './columnIndexToSheetColumnAddress';
-import type { MonthlyBreakdown } from '../components/YearlyRoadmap/types';
+import type { MonthlyBreakdown } from '../../components/YearlyRoadmap/types';
 
 const NUM_COLUMNS_SPANNED_PER_MONTH = 5;
 const NUM_ROWS_BEFORE_SPECIES_DATA = 6;

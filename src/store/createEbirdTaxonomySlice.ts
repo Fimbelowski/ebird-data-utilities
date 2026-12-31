@@ -1,7 +1,7 @@
 import { type StateCreator } from 'zustand';
 
 import type { CombinedState } from './useBoundStore';
-import EbirdTaxonomy from '../ebirdTaxonomy/EbirdTaxonomy';
+import EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
 
 export interface EbirdTaxonomySlice {
   ebirdTaxonomy: EbirdTaxonomy;

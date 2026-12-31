@@ -1,5 +1,5 @@
 import type Barchart from '../parseBarchart/types';
-import type EbirdTaxonomy from '../ebirdTaxonomy/EbirdTaxonomy';
+import type EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
 import frequenciesComparator from './frequenciesComparator';
 import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
