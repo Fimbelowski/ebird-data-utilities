@@ -55,6 +55,7 @@ export default function YearlyRoadmapTable() {
               <th
                 className="border border-gray-300"
                 colSpan={NUM_COLUMNS_PER_MONTH}
+                key={`month-${monthIndex}`}
               >
                 {getLocaleMonthNameLong(monthIndex)}
               </th>
@@ -68,6 +69,7 @@ export default function YearlyRoadmapTable() {
                   className={classNames('border-gray-300', {
                     border: weekIndex % NUM_COLUMNS_PER_MONTH >= 2,
                   })}
+                  key={`week-${weekIndex}`}
                 >
                   {getWeekTitle(weekIndex, NUM_NON_FREQUENCY_COLUMNS_PER_MONTH)}
                 </th>
