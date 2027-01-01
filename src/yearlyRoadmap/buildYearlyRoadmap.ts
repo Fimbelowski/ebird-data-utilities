@@ -1,10 +1,10 @@
-import type Barchart from '../parseBarchart/types';
-import type EbirdTaxonomy from '../EbirdTaxonomy/EbirdTaxonomy';
-import frequenciesComparator from './frequenciesComparator';
-import isBoundedNumberOrThrow from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
-import isNotNanOrThrow from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
-import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
-import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
+import type { Barchart } from '../parseBarchart/types';
+import type { EbirdTaxonomy } from '../EbirdTaxonomy/EbirdTaxonomy';
+import { frequenciesComparator } from './frequenciesComparator';
+import { isBoundedNumberOrThrow } from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
+import { isNotNanOrThrow } from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
+import { isSafeIntegerOrThrow } from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
+import { isValidBarchartOrThrow } from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
 import type {
   MonthlySpeciesData,
   YearlyRoadmap,
@@ -20,7 +20,7 @@ export interface Arguments {
   topNMonths: number;
 }
 
-export default function buildYearlyRoadmap({
+export function buildYearlyRoadmap({
   barchart,
   ebirdTaxonomy,
   excludedSpeciesCommonNames,

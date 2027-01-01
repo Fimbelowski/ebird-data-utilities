@@ -2,7 +2,7 @@ import {
   appendMarkupInsideElement,
   findElement,
 } from 'write-excel-file/utility';
-import type EbirdTaxonomy from '../../EbirdTaxonomy/EbirdTaxonomy';
+import type { EbirdTaxonomy } from '../../EbirdTaxonomy/EbirdTaxonomy';
 
 interface Options {
   ebirdTaxonomy: EbirdTaxonomy;
@@ -12,7 +12,7 @@ interface Options {
   speciesCommonNameToRelationshipId: Map<string, string>;
 }
 
-export default function sheetRelationshipsTransformer(
+export function sheetRelationshipsTransformer(
   content: string,
   {
     ebirdTaxonomy,

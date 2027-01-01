@@ -1,4 +1,4 @@
-export default function isArrayWithExactLengthOrThrow<T>(
+export function isArrayWithExactLengthOrThrow<T>(
   value: Array<T>,
   length: number,
 ) {

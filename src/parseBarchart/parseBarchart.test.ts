@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import exampleData from './testData/example.txt?raw';
-import parseBarchart from './parseBarchart';
+import { parseBarchart } from './parseBarchart';
 
 describe('parseBarchart', () => {
   it('throws when an empty string argument is passed', () => {

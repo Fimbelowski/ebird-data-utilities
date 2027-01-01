@@ -1,4 +1,4 @@
-export default function pluralize(
+export function pluralize(
   singularForm: string,
   pluralForm: string,
   count: number,

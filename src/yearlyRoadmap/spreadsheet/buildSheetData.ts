@@ -1,13 +1,13 @@
 import type { Cell, Row, SheetData } from 'write-excel-file/browser';
 
-import frequencyToHexColor from '../frequencyToHexColor';
-import getLegendFewerThanTopNMonthsDescription from '../getLegendFewerThanTopNMonthsDescription';
-import getLocaleMonthNameLong from '../getLocaleMonthNameLong';
-import getNumTotalRows from '../getNumTotalRows';
-import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
-import getSpeciesMonthRank from '../getSpeciesMonthRank';
-import getSpeciesNumAcceptableMonths from '../getSpeciesNumAcceptableMonths';
-import getWeekTitle from '../getWeekTitle';
+import { frequencyToHexColor } from '../frequencyToHexColor';
+import { getLegendFewerThanTopNMonthsDescription } from '../getLegendFewerThanTopNMonthsDescription';
+import { getLocaleMonthNameLong } from '../getLocaleMonthNameLong';
+import { getNumTotalRows } from '../getNumTotalRows';
+import { getOrdinalNumber } from '../../getOrdinalNumber/getOrdinalNumber';
+import { getSpeciesMonthRank } from '../getSpeciesMonthRank';
+import { getSpeciesNumAcceptableMonths } from '../getSpeciesNumAcceptableMonths';
+import { getWeekTitle } from '../getWeekTitle';
 import { legendMonthRankDescription } from '../../components/YearlyRoadmap/constants';
 import type {
   MonthlySpeciesData,
@@ -24,7 +24,7 @@ const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
   species: '',
 };
 
-export default function buildSheetData(
+export function buildSheetData(
   yearlyRoadmap: YearlyRoadmap,
   topNMonths: number,
   showRankIndicators: boolean,

@@ -1,21 +1,21 @@
 import { useMemo } from 'react';
 
-import classNames from '../../classNames/classNames';
-import getLegendFewerThanTopNMonthsDescription from '../../yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
-import getLocaleMonthNameLong from '../../yearlyRoadmap/getLocaleMonthNameLong';
-import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
-import getWeekTitle from '../../yearlyRoadmap/getWeekTitle';
+import { classNames } from '../../classNames/classNames';
+import { getLegendFewerThanTopNMonthsDescription } from '../../yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
+import { getLocaleMonthNameLong } from '../../yearlyRoadmap/getLocaleMonthNameLong';
+import { getNumTotalRows } from '../../yearlyRoadmap/getNumTotalRows';
+import { getWeekTitle } from '../../yearlyRoadmap/getWeekTitle';
 import { legendMonthRankDescription } from './constants';
-import mapArbitraryNumberOfElements from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
-import MonthlySpeciesData from './MonthlySpeciesData';
+import { mapArbitraryNumberOfElements } from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
+import { MonthlySpeciesData } from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import useBoundStore from '../../store/useBoundStore';
+import { useBoundStore } from '../../store/useBoundStore';
 
 const NUM_NON_FREQUENCY_COLUMNS_PER_MONTH = 2;
 const NUM_COLUMNS_PER_MONTH =
   NUM_WEEKS_PER_MONTH + NUM_NON_FREQUENCY_COLUMNS_PER_MONTH;
 
-export default function YearlyRoadmapTable() {
+export function YearlyRoadmapTable() {
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 

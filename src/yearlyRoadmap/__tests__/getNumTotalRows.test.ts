@@ -5,7 +5,7 @@ import {
   newYorkStateYearlyRoadmap,
   suffolkCountyYearlyRoadmap,
 } from './testData/exampleBarcharts';
-import getNumTotalRows from '../getNumTotalRows';
+import { getNumTotalRows } from '../getNumTotalRows';
 
 describe('getNumTotalRows', () => {
   it('returns the correct number of total rows', () => {

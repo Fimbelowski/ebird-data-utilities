@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import frequencyToHexColor from '../frequencyToHexColor';
+import { frequencyToHexColor } from '../frequencyToHexColor';
 
 describe('frequencyToHexColor', () => {
   it('returns the correct hex color for a given frequency', () => {

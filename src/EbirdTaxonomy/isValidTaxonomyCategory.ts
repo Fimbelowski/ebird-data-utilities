@@ -1,6 +1,6 @@
 import { ALL_TAXONOMY_CATEGORIES, type TaxonomyCategory } from './types';
 
-export default function isValidTaxonomyCategory(
+export function isValidTaxonomyCategory(
   maybeValidTaxonomyCategory: string,
 ): maybeValidTaxonomyCategory is TaxonomyCategory {
   // @ts-ignore

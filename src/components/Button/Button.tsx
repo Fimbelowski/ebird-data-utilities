@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-import classNames from '../../classNames/classNames';
+import { classNames } from '../../classNames/classNames';
 
 interface Props {
   children: ReactNode;
@@ -9,7 +9,7 @@ interface Props {
   onClick: () => void;
 }
 
-export default function Button({
+export function Button({
   children,
   className,
   disabled = false,

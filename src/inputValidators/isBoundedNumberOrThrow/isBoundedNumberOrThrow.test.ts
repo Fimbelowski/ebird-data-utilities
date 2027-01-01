@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import isBoundedNumberOrThrow from './isBoundedNumberOrThrow';
+import { isBoundedNumberOrThrow } from './isBoundedNumberOrThrow';
 
 describe('isBoundedNumberOrThrow', () => {
   it('throws when the lower bound is greater than the upper bound', () => {

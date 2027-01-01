@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { exampleErieCountyYearlyRoadmap } from '../../testData/yearlyRoadmaps';
-import getSpeciesNumAcceptableMonths from '../getSpeciesNumAcceptableMonths';
+import { getSpeciesNumAcceptableMonths } from '../getSpeciesNumAcceptableMonths';
 
 describe('getSpeciesNumAcceptableMonths', () => {
   it('returns the correct number of acceptable months', () => {

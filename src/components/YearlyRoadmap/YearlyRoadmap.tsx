@@ -1,15 +1,15 @@
 import type { Feature } from 'write-excel-file/browser';
 import writeXlsxFile from 'write-excel-file/browser';
 
-import buildSheetData from '../../yearlyRoadmap/spreadsheet/buildSheetData';
-import buildSheetLinkFeature from '../../yearlyRoadmap/spreadsheet/buildSheetLinkFeature';
-import buildSpeciesCommonNameToCellAddresses from '../../yearlyRoadmap/spreadsheet/buildSpeciesCommonNameToCellAddresses';
-import Button from '../Button/Button';
-import useBoundStore from '../../store/useBoundStore';
+import { buildSheetData } from '../../yearlyRoadmap/spreadsheet/buildSheetData';
+import { buildSheetLinkFeature } from '../../yearlyRoadmap/spreadsheet/buildSheetLinkFeature';
+import { buildSpeciesCommonNameToCellAddresses } from '../../yearlyRoadmap/spreadsheet/buildSpeciesCommonNameToCellAddresses';
+import { Button } from '../Button/Button';
+import { useBoundStore } from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
-import YearlyRoadmapTable from './YearlyRoadmapTable';
+import { YearlyRoadmapTable } from './YearlyRoadmapTable';
 
-export default function YearlyRoadmap() {
+export function YearlyRoadmap() {
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
   const includeLocationCodeInLinks = useBoundStore(

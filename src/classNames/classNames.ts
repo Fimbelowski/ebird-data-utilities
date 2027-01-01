@@ -2,7 +2,7 @@ interface ObjectWithStringKeys {
   [index: string]: boolean;
 }
 
-export default function classNames(
+export function classNames(
   ...args: Array<string | ObjectWithStringKeys | undefined>
 ) {
   return args

@@ -1,8 +1,8 @@
-import fetchEbirdTaxonomy from './fetchEbirdTaxonomy';
-import parseRawEbirdTaxonomy from './parseRawEbirdTaxonomy';
+import { fetchEbirdTaxonomy } from './fetchEbirdTaxonomy';
+import { parseRawEbirdTaxonomy } from './parseRawEbirdTaxonomy';
 import defaultRawEbirdTaxonomy from './rawEbirdTaxonomy.txt?raw';
 
-export default class EbirdTaxonomy {
+export class EbirdTaxonomy {
   private static SPECIES_PAGE_LINK_BASE = 'https://ebird.org/species';
 
   private speciesCommonNameToEbirdTaxon: ReturnType<

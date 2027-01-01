@@ -1,6 +1,6 @@
-import useBoundStore from '../store/useBoundStore';
+import { useBoundStore } from '../store/useBoundStore';
 
-export default function BarchartError() {
+export function BarchartError() {
   const errorMessage = useBoundStore((state) => state.errorMessage);
   const isError = useBoundStore((state) => state.isError);
 

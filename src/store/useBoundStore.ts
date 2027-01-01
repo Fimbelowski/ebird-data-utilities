@@ -14,10 +14,8 @@ export type CombinedState = BarchartSlice &
   EbirdTaxonomySlice &
   YearlyRoadmapSlice;
 
-const useBoundStore = create<CombinedState>()((...a) => ({
+export const useBoundStore = create<CombinedState>()((...a) => ({
   ...createBarchartSlice(...a),
   ...createEbirdTaxonomySlice(...a),
   ...createYearlyRoadmapSlice(...a),
 }));
-
-export default useBoundStore;

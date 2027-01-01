@@ -1,22 +1,19 @@
-import Button from '../Button/Button';
-import frequencyToHexColor from '../../yearlyRoadmap/frequencyToHexColor';
-import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
-import getSpeciesMonthRank from '../../yearlyRoadmap/getSpeciesMonthRank';
-import getSpeciesNumAcceptableMonths from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
-import mapArbitraryNumberOfElements from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
+import { Button } from '../Button/Button';
+import { frequencyToHexColor } from '../../yearlyRoadmap/frequencyToHexColor';
+import { getOrdinalNumber } from '../../getOrdinalNumber/getOrdinalNumber';
+import { getSpeciesMonthRank } from '../../yearlyRoadmap/getSpeciesMonthRank';
+import { getSpeciesNumAcceptableMonths } from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
+import { mapArbitraryNumberOfElements } from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
 import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
-import useBoundStore from '../../store/useBoundStore';
+import { useBoundStore } from '../../store/useBoundStore';
 
 interface Props {
   monthIndex: number;
   monthlySpeciesData?: MonthlySpeciesData;
 }
 
-export default function MonthlySpeciesData({
-  monthIndex,
-  monthlySpeciesData,
-}: Props) {
+export function MonthlySpeciesData({ monthIndex, monthlySpeciesData }: Props) {
   const addExcludedSpecies = useBoundStore((state) => state.addExcludedSpecies);
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const includeLocationCodeInLinks = useBoundStore(

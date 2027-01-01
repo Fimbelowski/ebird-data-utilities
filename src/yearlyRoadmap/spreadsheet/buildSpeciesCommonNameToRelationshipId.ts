@@ -2,7 +2,7 @@ import type { YearlyRoadmap } from '../../components/YearlyRoadmap/types';
 
 const RELATIONSHIP_ID_PREFIX = 'rId-speciesLinks';
 
-export default function buildSpeciesCommonNameToRelationshipId(
+export function buildSpeciesCommonNameToRelationshipId(
   acceptableSpeciesCommonNames: YearlyRoadmap['acceptableSpeciesCommonNames'],
 ) {
   const speciesCommonNameToRelationshipId = new Map<string, string>();

@@ -1,12 +1,12 @@
 import type { Feature } from 'write-excel-file/browser';
 
-import buildSpeciesCommonNameToRelationshipId from './buildSpeciesCommonNameToRelationshipId';
-import type EbirdTaxonomy from '../../EbirdTaxonomy/EbirdTaxonomy';
-import sheetRelationshipsTransformer from './sheetRelationshipsTransformer';
-import sheetXmlTransformer from './sheetXmlTransformer';
+import { buildSpeciesCommonNameToRelationshipId } from './buildSpeciesCommonNameToRelationshipId';
+import type { EbirdTaxonomy } from '../../EbirdTaxonomy/EbirdTaxonomy';
+import { sheetRelationshipsTransformer } from './sheetRelationshipsTransformer';
+import { sheetXmlTransformer } from './sheetXmlTransformer';
 import type { YearlyRoadmap } from '../../components/YearlyRoadmap/types';
 
-export default function buildSheetLinkFeature(
+export function buildSheetLinkFeature(
   ebirdTaxonomy: EbirdTaxonomy,
   speciesCommonNameToCellAddresses: Map<string, Set<string>>,
   locationCode: string,

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import isArrayWithExactLengthOrThrow from './isArrayWithExactLengthOrThrow';
+import { isArrayWithExactLengthOrThrow } from './isArrayWithExactLengthOrThrow';
 
 describe('isArrayWithExactLengthOrThrow', () => {
   it('throws when an array with a length unequal to the length argument is passed in', () => {
