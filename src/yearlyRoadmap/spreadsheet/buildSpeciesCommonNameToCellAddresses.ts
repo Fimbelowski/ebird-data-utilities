@@ -4,7 +4,7 @@ import type { MonthlyBreakdown } from '../../components/YearlyRoadmap/types';
 const NUM_COLUMNS_SPANNED_PER_MONTH = 5;
 const NUM_ROWS_BEFORE_SPECIES_DATA = 6;
 
-export default function buildSpeciesCommonNameToCellAddresses(
+export function buildSpeciesCommonNameToCellAddresses(
   monthlyBreakdown: MonthlyBreakdown,
 ) {
   const speciesCommonNameToCellAddresses = new Map<string, Set<string>>();

@@ -1,4 +1,4 @@
-import buildSpeciesCommonNameToCellAddresses from '../../buildSpeciesCommonNameToCellAddresses';
+import { buildSpeciesCommonNameToCellAddresses } from '../../buildSpeciesCommonNameToCellAddresses';
 import { exampleErieCountyYearlyRoadmap } from '../../../../testData/yearlyRoadmaps';
 
 export const exampleSpeciesCommonNameToCellAddresses =
