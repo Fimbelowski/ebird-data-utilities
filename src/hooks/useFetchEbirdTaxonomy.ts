@@ -4,7 +4,7 @@ import { EbirdTaxonomy } from '../EbirdTaxonomy/EbirdTaxonomy';
 import { fetchEbirdTaxonomy } from '../EbirdTaxonomy/fetchEbirdTaxonomy';
 import useBoundStore from '../store/useBoundStore';
 
-export default function useFetchEbirdTaxonomy() {
+export function useFetchEbirdTaxonomy() {
   const hasFetchedEbirdTaxonomy = useBoundStore(
     (state) => state.hasFetchedTaxonomy,
   );
