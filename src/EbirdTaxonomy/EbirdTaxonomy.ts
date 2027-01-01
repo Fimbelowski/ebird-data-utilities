@@ -1,4 +1,4 @@
-import fetchEbirdTaxonomy from './fetchEbirdTaxonomy';
+import { fetchEbirdTaxonomy } from './fetchEbirdTaxonomy';
 import parseRawEbirdTaxonomy from './parseRawEbirdTaxonomy';
 import defaultRawEbirdTaxonomy from './rawEbirdTaxonomy.txt?raw';
 
