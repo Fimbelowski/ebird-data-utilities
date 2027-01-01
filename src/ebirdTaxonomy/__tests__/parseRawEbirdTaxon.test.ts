@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import parseRawEbirdTaxon from '../parseRawEbirdTaxon';
+import { parseRawEbirdTaxon } from '../parseRawEbirdTaxon';
 
 const COMMON_OSTRICH_RAW_TAXON =
   'Struthio camelus,Common Ostrich,ostric2,species,2.0,COOS,STCA,,Struthioniformes,Ostriches,Struthionidae,,,,struth1';

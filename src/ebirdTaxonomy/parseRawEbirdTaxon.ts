@@ -5,7 +5,7 @@ import { isValidTaxonomyCategory } from './isValidTaxonomyCategory.ts';
 const NUM_SAFE_ELEMENTS_AT_START = 9;
 const NUM_SAFE_ELEMENTS_AT_END = 5;
 
-export default function parseRawEbirdTaxon(rawEbirdTaxon: string): EbirdTaxon {
+export function parseRawEbirdTaxon(rawEbirdTaxon: string): EbirdTaxon {
   isNonEmptyStringOrThrow(rawEbirdTaxon);
 
   const columns = rawEbirdTaxon.split(',');
