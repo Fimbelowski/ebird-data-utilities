@@ -1,5 +1,5 @@
 import type { EbirdTaxon, EbirdTaxonBase } from './types.ts';
-import isNonEmptyStringOrThrow from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
+import { isNonEmptyStringOrThrow } from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
 import { isValidTaxonomyCategory } from './isValidTaxonomyCategory.ts';
 
 const NUM_SAFE_ELEMENTS_AT_START = 9;

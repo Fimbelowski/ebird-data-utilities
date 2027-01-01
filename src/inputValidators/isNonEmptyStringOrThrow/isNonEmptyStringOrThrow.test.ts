@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import isNonEmptyStringOrThrow from './isNonEmptyStringOrThrow';
+import { isNonEmptyStringOrThrow } from './isNonEmptyStringOrThrow';
 
 describe('isNonEmptyStringOrThrow', () => {
   it('should throw when an empty string is passed in', () => {
