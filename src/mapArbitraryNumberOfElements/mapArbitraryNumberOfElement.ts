@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-export default function mapArbitraryNumberOfElements(
+export function mapArbitraryNumberOfElements(
   numElements: number,
   mapFn: (index: number) => ReactNode,
 ) {
