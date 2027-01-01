@@ -1,5 +1,5 @@
 import type Barchart from '../../parseBarchart/types';
-import isArrayWithExactLengthOrThrow from '../isArrayWithExactLengthOrThrow/isArrayWithExactLengthOrThrow';
+import { isArrayWithExactLengthOrThrow } from '../isArrayWithExactLengthOrThrow/isArrayWithExactLengthOrThrow';
 import isBoundedNumberOrThrow from '../isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import isNonEmptyStringOrThrow from '../isNonEmptyStringOrThrow/isNonEmptyStringOrThrow';
 import isNotNanOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
