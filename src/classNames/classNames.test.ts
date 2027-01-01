@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import classNames from './classNames';
+import { classNames } from './classNames';
 
 describe('classNames', () => {
   it('returns the correct class names when passed a string', () => {
