@@ -1,4 +1,4 @@
-import columnIndexToSheetColumnAddress from './columnIndexToSheetColumnAddress';
+import { columnIndexToSheetColumnAddress } from './columnIndexToSheetColumnAddress';
 import type { MonthlyBreakdown } from '../../components/YearlyRoadmap/types';
 
 const NUM_COLUMNS_SPANNED_PER_MONTH = 5;
