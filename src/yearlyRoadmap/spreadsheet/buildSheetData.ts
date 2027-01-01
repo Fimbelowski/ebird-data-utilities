@@ -3,7 +3,7 @@ import type { Cell, Row, SheetData } from 'write-excel-file/browser';
 import { frequencyToHexColor } from '../frequencyToHexColor';
 import { getLegendFewerThanTopNMonthsDescription } from '../getLegendFewerThanTopNMonthsDescription';
 import { getLocaleMonthNameLong } from '../getLocaleMonthNameLong';
-import getNumTotalRows from '../getNumTotalRows';
+import { getNumTotalRows } from '../getNumTotalRows';
 import { getOrdinalNumber } from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from '../getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from '../getSpeciesNumAcceptableMonths';
