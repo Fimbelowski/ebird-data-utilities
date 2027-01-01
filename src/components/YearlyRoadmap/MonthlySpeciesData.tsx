@@ -13,10 +13,7 @@ interface Props {
   monthlySpeciesData?: MonthlySpeciesData;
 }
 
-export default function MonthlySpeciesData({
-  monthIndex,
-  monthlySpeciesData,
-}: Props) {
+export function MonthlySpeciesData({ monthIndex, monthlySpeciesData }: Props) {
   const addExcludedSpecies = useBoundStore((state) => state.addExcludedSpecies);
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const includeLocationCodeInLinks = useBoundStore(

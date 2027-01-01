@@ -7,7 +7,7 @@ import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
 import getWeekTitle from '../../yearlyRoadmap/getWeekTitle';
 import { legendMonthRankDescription } from './constants';
 import mapArbitraryNumberOfElements from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
-import MonthlySpeciesData from './MonthlySpeciesData';
+import { MonthlySpeciesData } from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 import useBoundStore from '../../store/useBoundStore';
 
