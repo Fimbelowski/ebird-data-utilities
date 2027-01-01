@@ -1,4 +1,4 @@
-import Button from '../Button/Button';
+import { Button } from '../Button/Button';
 import frequencyToHexColor from '../../yearlyRoadmap/frequencyToHexColor';
 import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from '../../yearlyRoadmap/getSpeciesMonthRank';

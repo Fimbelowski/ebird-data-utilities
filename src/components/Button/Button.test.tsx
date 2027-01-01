@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-react';
 import { vi } from 'vitest';
 
-import Button from './Button';
+import { Button } from './Button';
 
 describe('Button', () => {
   it('correctly renders children', async () => {
