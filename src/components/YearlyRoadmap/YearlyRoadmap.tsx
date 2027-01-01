@@ -7,7 +7,7 @@ import buildSpeciesCommonNameToCellAddresses from '../../yearlyRoadmap/spreadshe
 import { Button } from '../Button/Button';
 import useBoundStore from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
-import YearlyRoadmapTable from './YearlyRoadmapTable';
+import { YearlyRoadmapTable } from './YearlyRoadmapTable';
 
 export function YearlyRoadmap() {
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);

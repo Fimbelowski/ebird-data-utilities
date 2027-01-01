@@ -15,7 +15,7 @@ const NUM_NON_FREQUENCY_COLUMNS_PER_MONTH = 2;
 const NUM_COLUMNS_PER_MONTH =
   NUM_WEEKS_PER_MONTH + NUM_NON_FREQUENCY_COLUMNS_PER_MONTH;
 
-export default function YearlyRoadmapTable() {
+export function YearlyRoadmapTable() {
   const topNMonths = useBoundStore((state) => state.topNMonths);
   const yearlyRoadmap = useBoundStore((state) => state.yearlyRoadmap);
 
