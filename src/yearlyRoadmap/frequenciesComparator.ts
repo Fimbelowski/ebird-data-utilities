@@ -1,4 +1,4 @@
-export default function frequenciesComparator(
+export function frequenciesComparator(
   frequenciesA: number[],
   frequenciesB: number[],
 ): -1 | 0 | 1 {

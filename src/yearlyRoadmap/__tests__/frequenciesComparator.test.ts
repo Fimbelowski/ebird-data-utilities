@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import frequenciesComparator from '../frequenciesComparator';
+import { frequenciesComparator } from '../frequenciesComparator';
 
 describe('frequenciesComparator', () => {
   it('returns -1 when the first set of frequencies should be first', () => {
