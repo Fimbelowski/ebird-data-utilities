@@ -1,7 +1,7 @@
 import type Barchart from './types';
 import { isNonEmptyStringOrThrow } from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow';
 
-export default function parseBarchart(barchartData: string): Barchart {
+export function parseBarchart(barchartData: string): Barchart {
   isNonEmptyStringOrThrow(barchartData);
 
   const rows = barchartData.split('\n');
