@@ -5,7 +5,7 @@ import { exampleLocationCode } from '../../../testData/yearlyRoadmapOptions';
 import { exampleSpeciesCommonNameToCellAddresses } from './testData/exampleSpeciesCommonNameToCellAddresses';
 import { exampleSpeciesCommonNameToRelationshipId } from './testData/exampleSpeciesCommonNameToRelationshipId';
 import { relationshipsXml } from './testData/xml';
-import sheetRelationshipsTransformer from '../sheetRelationshipsTransformer';
+import { sheetRelationshipsTransformer } from '../sheetRelationshipsTransformer';
 
 describe('sheetRelationshipsTransformer', () => {
   it('matches snapshots', () => {
