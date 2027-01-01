@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import buildSheetData from '../buildSheetData';
+import { buildSheetData } from '../buildSheetData';
 import {
   erieCountyYearlyRoadmap,
   newYorkStateYearlyRoadmap,

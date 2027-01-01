@@ -24,7 +24,7 @@ const PLACEHOLDER_MONTHLY_SPECIES_DATA: MonthlySpeciesData = {
   species: '',
 };
 
-export default function buildSheetData(
+export function buildSheetData(
   yearlyRoadmap: YearlyRoadmap,
   topNMonths: number,
   showRankIndicators: boolean,
