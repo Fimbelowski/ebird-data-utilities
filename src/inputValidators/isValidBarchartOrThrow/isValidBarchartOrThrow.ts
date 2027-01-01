@@ -3,7 +3,7 @@ import { isArrayWithExactLengthOrThrow } from '../isArrayWithExactLengthOrThrow/
 import { isBoundedNumberOrThrow } from '../isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import { isNonEmptyStringOrThrow } from '../isNonEmptyStringOrThrow/isNonEmptyStringOrThrow';
 import { isNotNanOrThrow } from '../isNotNanOrThrow/isNotNanOrThrow';
-import isSafeIntegerOrThrow from '../isSafeIntegerOrThrow/isSafeIntegerOrThrow';
+import { isSafeIntegerOrThrow } from '../isSafeIntegerOrThrow/isSafeIntegerOrThrow';
 import { NUM_WEEKS_PER_YEAR } from '../../constants';
 
 const MIN_SAMPLE_SIZE = 0;

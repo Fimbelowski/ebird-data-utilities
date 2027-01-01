@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import isSafeIntegerOrThrow from './isSafeIntegerOrThrow';
+import { isSafeIntegerOrThrow } from './isSafeIntegerOrThrow';
 
 describe('isSafeIntegerOrThrow', () => {
   it('throws when NaN is passed in', () => {

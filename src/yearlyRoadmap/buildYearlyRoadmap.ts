@@ -3,7 +3,7 @@ import type { EbirdTaxonomy } from '../EbirdTaxonomy/EbirdTaxonomy';
 import frequenciesComparator from './frequenciesComparator';
 import { isBoundedNumberOrThrow } from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import { isNotNanOrThrow } from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
-import isSafeIntegerOrThrow from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
+import { isSafeIntegerOrThrow } from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
 import isValidBarchartOrThrow from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
 import type {
   MonthlySpeciesData,
