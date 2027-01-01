@@ -3,7 +3,7 @@ import { useFetchEbirdTaxonomy } from './hooks/useFetchEbirdTaxonomy';
 import { YearlyRoadmapForm } from './components/YearlyRoadmap/YearlyRoadmapForm';
 import { YearlyRoadmap } from './components/YearlyRoadmap/YearlyRoadmap';
 
-function App() {
+export function App() {
   useFetchEbirdTaxonomy();
 
   return (
@@ -14,5 +14,3 @@ function App() {
     </>
   );
 }
-
-export default App;
