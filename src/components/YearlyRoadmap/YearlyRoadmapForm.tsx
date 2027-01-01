@@ -10,7 +10,7 @@ import parseBarchart from '../../parseBarchart/parseBarchart';
 import TextInput from '../TextInput';
 import useBoundStore from '../../store/useBoundStore';
 
-export default function YearlyRoadmapForm() {
+export function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
