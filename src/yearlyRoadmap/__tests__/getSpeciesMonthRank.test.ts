@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { exampleErieCountyYearlyRoadmap } from '../../testData/yearlyRoadmaps';
-import getSpeciesMonthRank from '../getSpeciesMonthRank';
+import { getSpeciesMonthRank } from '../getSpeciesMonthRank';
 
 describe('getSpeciesMonthRank', () => {
   it('returns the correct month rank for a given species', () => {
