@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import getLocationCodeFromBarchartFileName from './getLocationCodeFromBarchartFileName';
+import { getLocationCodeFromBarchartFileName } from './getLocationCodeFromBarchartFileName';
 
 describe('getLocationCodeFromBarchartFileName', () => {
   it('returns a location code from a file name when one is present', () => {
