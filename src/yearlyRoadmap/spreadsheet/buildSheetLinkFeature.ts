@@ -1,6 +1,6 @@
 import type { Feature } from 'write-excel-file/browser';
 
-import buildSpeciesCommonNameToRelationshipId from './buildSpeciesCommonNameToRelationshipId';
+import { buildSpeciesCommonNameToRelationshipId } from './buildSpeciesCommonNameToRelationshipId';
 import type { EbirdTaxonomy } from '../../EbirdTaxonomy/EbirdTaxonomy';
 import sheetRelationshipsTransformer from './sheetRelationshipsTransformer';
 import sheetXmlTransformer from './sheetXmlTransformer';

@@ -1,4 +1,4 @@
-import buildSpeciesCommonNameToRelationshipId from '../../buildSpeciesCommonNameToRelationshipId';
+import { buildSpeciesCommonNameToRelationshipId } from '../../buildSpeciesCommonNameToRelationshipId';
 import { exampleErieCountyYearlyRoadmap } from '../../../../testData/yearlyRoadmaps';
 
 export const exampleSpeciesCommonNameToRelationshipId =
