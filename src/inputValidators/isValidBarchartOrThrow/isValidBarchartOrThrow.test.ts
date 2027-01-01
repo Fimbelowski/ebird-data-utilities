@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import type Barchart from '../../parseBarchart/types';
+import type { Barchart } from '../../parseBarchart/types';
 import { isValidBarchartOrThrow } from './isValidBarchartOrThrow';
 import { NUM_WEEKS_PER_YEAR } from '../../constants';
 

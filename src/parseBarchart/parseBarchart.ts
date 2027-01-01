@@ -1,4 +1,4 @@
-import type Barchart from './types';
+import type { Barchart } from './types';
 import { isNonEmptyStringOrThrow } from '../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow';
 
 export function parseBarchart(barchartData: string): Barchart {

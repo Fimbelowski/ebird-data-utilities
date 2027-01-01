@@ -1,4 +1,4 @@
-export default interface Barchart {
+export interface Barchart {
   numTaxa: number;
   sampleSizes: number[];
   taxonToFrequencies: Map<string, number[]>;

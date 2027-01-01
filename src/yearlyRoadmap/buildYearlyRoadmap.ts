@@ -1,4 +1,4 @@
-import type Barchart from '../parseBarchart/types';
+import type { Barchart } from '../parseBarchart/types';
 import type { EbirdTaxonomy } from '../EbirdTaxonomy/EbirdTaxonomy';
 import { frequenciesComparator } from './frequenciesComparator';
 import { isBoundedNumberOrThrow } from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
