@@ -1,4 +1,4 @@
-import BaseInput, { type TypeFileSpecificProps } from './BaseInput';
+import { BaseInput, type TypeFileSpecificProps } from './BaseInput';
 
 type Props = Omit<TypeFileSpecificProps, 'type'>;
 

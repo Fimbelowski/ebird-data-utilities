@@ -1,4 +1,4 @@
-import BaseInput, { type TypeCheckboxSpecificProps } from './BaseInput';
+import { BaseInput, type TypeCheckboxSpecificProps } from './BaseInput';
 
 type Props = Omit<TypeCheckboxSpecificProps, 'type'>;
 

@@ -47,7 +47,7 @@ export type Props =
   | TypeNumberSpecificProps
   | TypeTextSpecificProps;
 
-export default function BaseInput(props: Props) {
+export function BaseInput(props: Props) {
   const { disabled, id, label, onChange, ref, required, type } = props;
   let value;
 

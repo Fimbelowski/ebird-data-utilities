@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-react';
 import { userEvent } from 'vitest/browser';
 
-import BaseInput, { type Props as BaseInputProps } from './BaseInput';
+import { BaseInput, type Props as BaseInputProps } from './BaseInput';
 
 const EXAMPLE_CHECKBOX_INPUT_PROPS: BaseInputProps = {
   checked: true,

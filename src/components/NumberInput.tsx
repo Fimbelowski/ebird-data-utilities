@@ -1,4 +1,4 @@
-import BaseInput, { type TypeNumberSpecificProps } from './BaseInput';
+import { BaseInput, type TypeNumberSpecificProps } from './BaseInput';
 
 type Props = Omit<TypeNumberSpecificProps, 'type'>;
 
