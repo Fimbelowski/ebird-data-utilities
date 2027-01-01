@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { StrictMode } from 'react';
 
 import App from './App.tsx';
-import Layout from './components/Layout.tsx';
+import { Layout } from './components/Layout.tsx';
 import NotFound from './components/NotFound.tsx';
 
 createRoot(document.getElementById('root')!).render(
