@@ -9,7 +9,7 @@ import useBoundStore from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';
 import YearlyRoadmapTable from './YearlyRoadmapTable';
 
-export default function YearlyRoadmap() {
+export function YearlyRoadmap() {
   const ebirdTaxonomy = useBoundStore((state) => state.ebirdTaxonomy);
   const excludedSpecies = useBoundStore((state) => state.excludedSpecies);
   const includeLocationCodeInLinks = useBoundStore(
