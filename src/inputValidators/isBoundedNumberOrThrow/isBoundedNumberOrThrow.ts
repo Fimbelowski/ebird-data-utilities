@@ -1,6 +1,6 @@
 import isNotNanOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
 
-export default function isBoundedNumberOrThrow(
+export function isBoundedNumberOrThrow(
   value: number,
   lowerBound: number,
   upperBound: number,
