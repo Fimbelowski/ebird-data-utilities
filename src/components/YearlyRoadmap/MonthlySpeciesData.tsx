@@ -6,7 +6,7 @@ import getSpeciesNumAcceptableMonths from '../../yearlyRoadmap/getSpeciesNumAcce
 import { mapArbitraryNumberOfElements } from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
 import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
-import useBoundStore from '../../store/useBoundStore';
+import { useBoundStore } from '../../store/useBoundStore';
 
 interface Props {
   monthIndex: number;

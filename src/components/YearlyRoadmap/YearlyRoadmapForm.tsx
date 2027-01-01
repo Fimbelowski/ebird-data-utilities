@@ -8,7 +8,7 @@ import { getLocationCodeFromBarchartFileName } from '../../parseBarchart/getLoca
 import { NumberInput } from '../NumberInput';
 import { parseBarchart } from '../../parseBarchart/parseBarchart';
 import { TextInput } from '../TextInput';
-import useBoundStore from '../../store/useBoundStore';
+import { useBoundStore } from '../../store/useBoundStore';
 
 export function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);

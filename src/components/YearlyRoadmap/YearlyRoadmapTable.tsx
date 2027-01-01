@@ -9,7 +9,7 @@ import { legendMonthRankDescription } from './constants';
 import { mapArbitraryNumberOfElements } from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
 import { MonthlySpeciesData } from './MonthlySpeciesData';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
-import useBoundStore from '../../store/useBoundStore';
+import { useBoundStore } from '../../store/useBoundStore';
 
 const NUM_NON_FREQUENCY_COLUMNS_PER_MONTH = 2;
 const NUM_COLUMNS_PER_MONTH =
