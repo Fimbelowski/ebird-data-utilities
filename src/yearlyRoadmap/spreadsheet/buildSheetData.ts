@@ -1,6 +1,6 @@
 import type { Cell, Row, SheetData } from 'write-excel-file/browser';
 
-import frequencyToHexColor from '../frequencyToHexColor';
+import { frequencyToHexColor } from '../frequencyToHexColor';
 import getLegendFewerThanTopNMonthsDescription from '../getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from '../getLocaleMonthNameLong';
 import getNumTotalRows from '../getNumTotalRows';
