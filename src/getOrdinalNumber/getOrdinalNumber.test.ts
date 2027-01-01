@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import getOrdinalNumber from './getOrdinalNumber';
+import { getOrdinalNumber } from './getOrdinalNumber';
 
 describe('getOrdinalNumberSuffix', () => {
   it('returns the correct number for aughts', () => {

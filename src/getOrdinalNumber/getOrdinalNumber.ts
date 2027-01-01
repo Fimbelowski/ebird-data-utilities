@@ -1,4 +1,4 @@
-export default function getOrdinalNumber(num: number) {
+export function getOrdinalNumber(num: number) {
   const numAsString = num.toString();
   const lastChar = numAsString[numAsString.length - 1];
 

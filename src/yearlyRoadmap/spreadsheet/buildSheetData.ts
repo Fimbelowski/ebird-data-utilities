@@ -4,7 +4,7 @@ import frequencyToHexColor from '../frequencyToHexColor';
 import getLegendFewerThanTopNMonthsDescription from '../getLegendFewerThanTopNMonthsDescription';
 import getLocaleMonthNameLong from '../getLocaleMonthNameLong';
 import getNumTotalRows from '../getNumTotalRows';
-import getOrdinalNumber from '../../getOrdinalNumber/getOrdinalNumber';
+import { getOrdinalNumber } from '../../getOrdinalNumber/getOrdinalNumber';
 import getSpeciesMonthRank from '../getSpeciesMonthRank';
 import getSpeciesNumAcceptableMonths from '../getSpeciesNumAcceptableMonths';
 import getWeekTitle from '../getWeekTitle';
