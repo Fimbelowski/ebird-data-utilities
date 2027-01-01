@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { buildSpeciesCommonNameToCellAddresses } from '../buildSpeciesCommonNameToCellAddresses';
-import buildYearlyRoadmap from '../../buildYearlyRoadmap';
+import { buildYearlyRoadmap } from '../../buildYearlyRoadmap';
 import { EbirdTaxonomy } from '../../../EbirdTaxonomy/EbirdTaxonomy';
 import erieCountyBarchart from '../../__tests__/testData/erieCountyBarchart.txt?raw';
 import { parseBarchart } from '../../../parseBarchart/parseBarchart';

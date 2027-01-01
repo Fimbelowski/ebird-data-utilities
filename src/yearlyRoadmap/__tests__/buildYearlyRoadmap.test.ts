@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import buildYearlyRoadmap from '../buildYearlyRoadmap';
+import { buildYearlyRoadmap } from '../buildYearlyRoadmap';
 import {
   exampleErieCountyBarchart,
   exampleNewYorkStateBarchart,

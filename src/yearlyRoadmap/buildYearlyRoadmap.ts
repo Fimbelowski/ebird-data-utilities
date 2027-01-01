@@ -20,7 +20,7 @@ export interface Arguments {
   topNMonths: number;
 }
 
-export default function buildYearlyRoadmap({
+export function buildYearlyRoadmap({
   barchart,
   ebirdTaxonomy,
   excludedSpeciesCommonNames,
