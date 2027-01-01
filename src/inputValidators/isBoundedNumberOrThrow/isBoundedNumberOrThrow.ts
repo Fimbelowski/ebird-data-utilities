@@ -1,4 +1,4 @@
-import isNotNanOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
+import { isNotNanOrThrow } from '../isNotNanOrThrow/isNotNanOrThrow';
 
 export function isBoundedNumberOrThrow(
   value: number,

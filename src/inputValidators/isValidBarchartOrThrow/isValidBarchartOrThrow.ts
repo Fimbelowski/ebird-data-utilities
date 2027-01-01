@@ -2,7 +2,7 @@ import type Barchart from '../../parseBarchart/types';
 import { isArrayWithExactLengthOrThrow } from '../isArrayWithExactLengthOrThrow/isArrayWithExactLengthOrThrow';
 import { isBoundedNumberOrThrow } from '../isBoundedNumberOrThrow/isBoundedNumberOrThrow';
 import { isNonEmptyStringOrThrow } from '../isNonEmptyStringOrThrow/isNonEmptyStringOrThrow';
-import isNotNanOrThrow from '../isNotNanOrThrow/isNotNanOrThrow';
+import { isNotNanOrThrow } from '../isNotNanOrThrow/isNotNanOrThrow';
 import isSafeIntegerOrThrow from '../isSafeIntegerOrThrow/isSafeIntegerOrThrow';
 import { NUM_WEEKS_PER_YEAR } from '../../constants';
 

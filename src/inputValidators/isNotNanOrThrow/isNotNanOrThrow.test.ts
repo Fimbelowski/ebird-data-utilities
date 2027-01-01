@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import isNotNanOrThrow from './isNotNanOrThrow';
+import { isNotNanOrThrow } from './isNotNanOrThrow';
 
 describe('isNotNanOrThrow', () => {
   it('throws when passes NaN', () => {
