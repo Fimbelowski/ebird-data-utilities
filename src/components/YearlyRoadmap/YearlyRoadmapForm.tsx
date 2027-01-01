@@ -5,7 +5,7 @@ import { Button } from '../Button/Button';
 import { CheckboxInput } from '../CheckboxInput';
 import { FileInput } from '../FileInput';
 import getLocationCodeFromBarchartFileName from '../../parseBarchart/getLocationCodeFromBarchartFileName';
-import NumberInput from '../NumberInput';
+import { NumberInput } from '../NumberInput';
 import parseBarchart from '../../parseBarchart/parseBarchart';
 import TextInput from '../TextInput';
 import useBoundStore from '../../store/useBoundStore';
