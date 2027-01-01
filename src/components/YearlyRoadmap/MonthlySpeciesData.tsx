@@ -3,7 +3,7 @@ import { frequencyToHexColor } from '../../yearlyRoadmap/frequencyToHexColor';
 import { getOrdinalNumber } from '../../getOrdinalNumber/getOrdinalNumber';
 import { getSpeciesMonthRank } from '../../yearlyRoadmap/getSpeciesMonthRank';
 import { getSpeciesNumAcceptableMonths } from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
-import { mapArbitraryNumberOfElements } from '../../mapArbitraryNumberOfElements/mapArbitraryNumberOfElement';
+import { mapArbitraryNumberOfElements } from '../../YearlyRoadmapNew/mapArbitraryNumberOfElement';
 import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../constants';
 import { useBoundStore } from '../../store/useBoundStore';
