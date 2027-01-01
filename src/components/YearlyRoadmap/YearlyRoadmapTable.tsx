@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 
 import { classNames } from '../../classNames/classNames';
 import { getLegendFewerThanTopNMonthsDescription } from '../../yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
-import getLocaleMonthNameLong from '../../yearlyRoadmap/getLocaleMonthNameLong';
+import { getLocaleMonthNameLong } from '../../yearlyRoadmap/getLocaleMonthNameLong';
 import getNumTotalRows from '../../yearlyRoadmap/getNumTotalRows';
 import getWeekTitle from '../../yearlyRoadmap/getWeekTitle';
 import { legendMonthRankDescription } from './constants';

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import getLocaleMonthNameLong from '../getLocaleMonthNameLong';
+import { getLocaleMonthNameLong } from '../getLocaleMonthNameLong';
 
 describe('getLocaleMonthNameLong', () => {
   // I was originally going to test this with various locales, but that doesn't seem feasible at the time of writing.
