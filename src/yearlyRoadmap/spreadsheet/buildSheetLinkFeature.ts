@@ -3,7 +3,7 @@ import type { Feature } from 'write-excel-file/browser';
 import { buildSpeciesCommonNameToRelationshipId } from './buildSpeciesCommonNameToRelationshipId';
 import type { EbirdTaxonomy } from '../../EbirdTaxonomy/EbirdTaxonomy';
 import { sheetRelationshipsTransformer } from './sheetRelationshipsTransformer';
-import sheetXmlTransformer from './sheetXmlTransformer';
+import { sheetXmlTransformer } from './sheetXmlTransformer';
 import type { YearlyRoadmap } from '../../components/YearlyRoadmap/types';
 
 export function buildSheetLinkFeature(

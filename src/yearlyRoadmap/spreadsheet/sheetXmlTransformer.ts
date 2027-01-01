@@ -8,7 +8,7 @@ interface Options {
   speciesCommonNameToRelationshipId: Map<string, string>;
 }
 
-export default function sheetXmlTransformer(
+export function sheetXmlTransformer(
   content: string,
   {
     speciesCommonNameToCellAddresses,
