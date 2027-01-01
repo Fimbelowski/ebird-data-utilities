@@ -7,7 +7,7 @@ import { FileInput } from '../FileInput';
 import getLocationCodeFromBarchartFileName from '../../parseBarchart/getLocationCodeFromBarchartFileName';
 import { NumberInput } from '../NumberInput';
 import parseBarchart from '../../parseBarchart/parseBarchart';
-import TextInput from '../TextInput';
+import { TextInput } from '../TextInput';
 import useBoundStore from '../../store/useBoundStore';
 
 export function YearlyRoadmapForm() {
