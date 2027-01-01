@@ -9,7 +9,7 @@ import { NUM_WEEKS_PER_YEAR } from '../../constants';
 const MIN_SAMPLE_SIZE = 0;
 const MAX_SAMPLE_SIZE = Number.MAX_SAFE_INTEGER;
 
-export default function isValidBarchartOrThrow({
+export function isValidBarchartOrThrow({
   numTaxa,
   sampleSizes,
   taxonToFrequencies,

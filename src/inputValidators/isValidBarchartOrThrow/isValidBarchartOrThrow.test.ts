@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type Barchart from '../../parseBarchart/types';
-import isValidBarchartOrThrow from './isValidBarchartOrThrow';
+import { isValidBarchartOrThrow } from './isValidBarchartOrThrow';
 import { NUM_WEEKS_PER_YEAR } from '../../constants';
 
 const EXAMPLE_VALID_FREQUENCIES = [
