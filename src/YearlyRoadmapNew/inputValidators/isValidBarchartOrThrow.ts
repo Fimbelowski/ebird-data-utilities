@@ -1,4 +1,4 @@
-import type { Barchart } from '../../parseBarchart/types';
+import type { Barchart } from '../parseBarchart/types';
 import { isArrayWithExactLengthOrThrow } from './isArrayWithExactLengthOrThrow';
 import { isBoundedNumberOrThrow } from './isBoundedNumberOrThrow';
 import { isNonEmptyStringOrThrow } from './isNonEmptyStringOrThrow';

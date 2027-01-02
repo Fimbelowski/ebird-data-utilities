@@ -3,7 +3,7 @@ import { buildYearlyRoadmap } from '../../buildYearlyRoadmap';
 import { EbirdTaxonomy } from '../../../YearlyRoadmapNew/EbirdTaxonomy/EbirdTaxonomy';
 import erieCountyBarchartRaw from './erieCountyBarchart.txt?raw';
 import newYorkStateBarchartRaw from './newYorkStateBarchart.txt?raw';
-import { parseBarchart } from '../../../parseBarchart/parseBarchart';
+import { parseBarchart } from '../../../YearlyRoadmapNew/parseBarchart/parseBarchart';
 import suffolkCountyBarchartRaw from './suffolkCountyBarchart.txt?raw';
 
 const ebirdTaxonomy = new EbirdTaxonomy();

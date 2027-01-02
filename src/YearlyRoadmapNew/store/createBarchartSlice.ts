@@ -1,6 +1,6 @@
 import { type StateCreator } from 'zustand';
 
-import type { Barchart } from '../../parseBarchart/types';
+import type { Barchart } from '../parseBarchart/types';
 import type { CombinedState } from './useBoundStore';
 
 export interface BarchartSlice {

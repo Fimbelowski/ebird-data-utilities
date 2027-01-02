@@ -4,7 +4,7 @@ import { buildSpeciesCommonNameToCellAddresses } from '../buildSpeciesCommonName
 import { buildYearlyRoadmap } from '../../buildYearlyRoadmap';
 import { EbirdTaxonomy } from '../../../YearlyRoadmapNew/EbirdTaxonomy/EbirdTaxonomy';
 import erieCountyBarchart from '../../__tests__/testData/erieCountyBarchart.txt?raw';
-import { parseBarchart } from '../../../parseBarchart/parseBarchart';
+import { parseBarchart } from '../../../YearlyRoadmapNew/parseBarchart/parseBarchart';
 import rawEbirdTaxonomy from '../../../YearlyRoadmapNew/EbirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 
 describe('buildSpeciesCommonNameToCellAddresses', () => {

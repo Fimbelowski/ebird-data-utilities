@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import exampleData from './testData/example.txt?raw';
+import exampleData from './__testData__/example.txt?raw';
 import { parseBarchart } from './parseBarchart';
 
 describe('parseBarchart', () => {
