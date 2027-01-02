@@ -1,10 +1,10 @@
 import type { Barchart } from '../parseBarchart/types';
 import type { EbirdTaxonomy } from '../YearlyRoadmapNew/EbirdTaxonomy/EbirdTaxonomy';
 import { frequenciesComparator } from './frequenciesComparator';
-import { isBoundedNumberOrThrow } from '../inputValidators/isBoundedNumberOrThrow/isBoundedNumberOrThrow';
-import { isNotNanOrThrow } from '../inputValidators/isNotNanOrThrow/isNotNanOrThrow';
-import { isSafeIntegerOrThrow } from '../inputValidators/isSafeIntegerOrThrow/isSafeIntegerOrThrow';
-import { isValidBarchartOrThrow } from '../inputValidators/isValidBarchartOrThrow/isValidBarchartOrThrow';
+import { isBoundedNumberOrThrow } from '../YearlyRoadmapNew/inputValidators/isBoundedNumberOrThrow';
+import { isNotNanOrThrow } from '../YearlyRoadmapNew/inputValidators/isNotNanOrThrow';
+import { isSafeIntegerOrThrow } from '../YearlyRoadmapNew/inputValidators/isSafeIntegerOrThrow';
+import { isValidBarchartOrThrow } from '../YearlyRoadmapNew/inputValidators/isValidBarchartOrThrow';
 import type {
   MonthlySpeciesData,
   YearlyRoadmap,

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { parseRawEbirdTaxonomy } from '../../YearlyRoadmapNew/EbirdTaxonomy/parseRawEbirdTaxonomy';
-import rawEbirdTaxonomy from '../rawEbirdTaxonomy.txt?raw';
+import rawEbirdTaxonomy from '../EbirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 
 describe('parseRawEbirdTaxonomy', () => {
   it('throws when passed a non-string argument', () => {

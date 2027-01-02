@@ -1,5 +1,5 @@
 import type { EbirdTaxon } from './types.ts';
-import { isNonEmptyStringOrThrow } from '../../inputValidators/isNonEmptyStringOrThrow/isNonEmptyStringOrThrow.ts';
+import { isNonEmptyStringOrThrow } from '../inputValidators/isNonEmptyStringOrThrow.ts';
 import { parseRawEbirdTaxon } from './parseRawEbirdTaxon.ts';
 
 export function parseRawEbirdTaxonomy(rawEbirdTaxonomy: string) {
