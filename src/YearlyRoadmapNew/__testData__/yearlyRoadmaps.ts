@@ -1,4 +1,4 @@
-import { buildYearlyRoadmap } from '../../yearlyRoadmap/buildYearlyRoadmap';
+import { buildYearlyRoadmap } from '../yearlyRoadmap/buildYearlyRoadmap';
 import {
   exampleErieCountyBarchart,
   exampleNewYorkStateBarchart,

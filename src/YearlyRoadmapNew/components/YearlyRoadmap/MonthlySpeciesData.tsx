@@ -1,8 +1,8 @@
 import { Button } from '../Button';
-import { frequencyToHexColor } from '../../../yearlyRoadmap/frequencyToHexColor';
+import { frequencyToHexColor } from '../../yearlyRoadmap/frequencyToHexColor';
 import { getOrdinalNumber } from '../../getOrdinalNumber';
-import { getSpeciesMonthRank } from '../../../yearlyRoadmap/getSpeciesMonthRank';
-import { getSpeciesNumAcceptableMonths } from '../../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
+import { getSpeciesMonthRank } from '../../yearlyRoadmap/getSpeciesMonthRank';
+import { getSpeciesNumAcceptableMonths } from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
 import { mapArbitraryNumberOfElements } from '../../mapArbitraryNumberOfElement';
 import type { MonthlySpeciesData } from './types';
 import { NUM_WEEKS_PER_MONTH } from '../../../constants';

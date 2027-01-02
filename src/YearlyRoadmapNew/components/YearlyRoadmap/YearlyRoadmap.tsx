@@ -1,9 +1,9 @@
 import type { Feature } from 'write-excel-file/browser';
 import writeXlsxFile from 'write-excel-file/browser';
 
-import { buildSheetData } from '../../../yearlyRoadmap/spreadsheet/buildSheetData';
-import { buildSheetLinkFeature } from '../../../yearlyRoadmap/spreadsheet/buildSheetLinkFeature';
-import { buildSpeciesCommonNameToCellAddresses } from '../../../yearlyRoadmap/spreadsheet/buildSpeciesCommonNameToCellAddresses';
+import { buildSheetData } from '../../yearlyRoadmap/spreadsheet/buildSheetData';
+import { buildSheetLinkFeature } from '../../yearlyRoadmap/spreadsheet/buildSheetLinkFeature';
+import { buildSpeciesCommonNameToCellAddresses } from '../../yearlyRoadmap/spreadsheet/buildSpeciesCommonNameToCellAddresses';
 import { Button } from '../Button';
 import { useBoundStore } from '../../store/useBoundStore';
 import type { YearlyRoadmap } from './types';

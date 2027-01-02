@@ -1,4 +1,4 @@
-import type { Arguments as YearlyRoadmapArguments } from '../../yearlyRoadmap/buildYearlyRoadmap';
+import type { Arguments as YearlyRoadmapArguments } from '../yearlyRoadmap/buildYearlyRoadmap';
 import { ebirdTaxonomy } from './ebirdTaxonomy';
 
 type YearlyRoadmapArgumentsMinusBarchart = Omit<
