@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest';
 
 import { buildSpeciesCommonNameToRelationshipId } from '../buildSpeciesCommonNameToRelationshipId';
-import { exampleErieCountyYearlyRoadmap } from '../../../testData/yearlyRoadmaps';
-import { exampleNewYorkStateYearlyRoadmap } from '../../../testData/yearlyRoadmaps';
-import { exampleSuffolkCountyYearlyRoadmap } from '../../../testData/yearlyRoadmaps';
+import {
+  exampleErieCountyYearlyRoadmap,
+  exampleNewYorkStateYearlyRoadmap,
+  exampleSuffolkCountyYearlyRoadmap,
+} from '../../../YearlyRoadmapNew/__testData__/yearlyRoadmaps';
 
 describe('buildSpeciesCommonNameToRelationshipId', () => {
   it('matches snapshots', () => {

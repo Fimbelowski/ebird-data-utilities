@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { exampleErieCountyYearlyRoadmap } from '../../testData/yearlyRoadmaps';
+import { exampleErieCountyYearlyRoadmap } from '../../YearlyRoadmapNew/__testData__/yearlyRoadmaps';
 import { getSpeciesMonthRank } from '../getSpeciesMonthRank';
 
 describe('getSpeciesMonthRank', () => {

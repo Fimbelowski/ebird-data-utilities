@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { ebirdTaxonomy } from '../../../testData/ebirdTaxonomy';
-import { exampleLocationCode } from '../../../testData/yearlyRoadmapOptions';
+import { ebirdTaxonomy } from '../../../YearlyRoadmapNew/__testData__/ebirdTaxonomy';
+import { exampleLocationCode } from '../../../YearlyRoadmapNew/__testData__/yearlyRoadmapOptions';
 import { exampleSpeciesCommonNameToCellAddresses } from './testData/exampleSpeciesCommonNameToCellAddresses';
 import { exampleSpeciesCommonNameToRelationshipId } from './testData/exampleSpeciesCommonNameToRelationshipId';
 import { relationshipsXml } from './testData/xml';

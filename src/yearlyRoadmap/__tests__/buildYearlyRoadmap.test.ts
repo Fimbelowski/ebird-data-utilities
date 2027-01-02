@@ -5,8 +5,8 @@ import {
   exampleErieCountyBarchart,
   exampleNewYorkStateBarchart,
   exampleSuffolkCountyBarchart,
-} from '../../testData/barcharts/barcharts';
-import { exampleYearlyRoadmapArgumentsMinusBarchart } from '../../testData/yearlyRoadmapOptions';
+} from '../../YearlyRoadmapNew/__testData__/barcharts/barcharts';
+import { exampleYearlyRoadmapArgumentsMinusBarchart } from '../../YearlyRoadmapNew/__testData__/yearlyRoadmapOptions';
 
 describe('buildYearlyRoadmap', () => {
   it('matches snapshots', () => {
