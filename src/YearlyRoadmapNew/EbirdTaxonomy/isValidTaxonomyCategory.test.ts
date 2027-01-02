@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { isValidTaxonomyCategory } from '../isValidTaxonomyCategory';
+import { isValidTaxonomyCategory } from '../../YearlyRoadmapNew/EbirdTaxonomy/isValidTaxonomyCategory';
 
 describe('isValidTaxonomyCategory', () => {
   it('returns true for valid taxonomy categories', () => {

@@ -2,7 +2,7 @@ import {
   appendMarkupInsideElement,
   findElement,
 } from 'write-excel-file/utility';
-import type { EbirdTaxonomy } from '../../EbirdTaxonomy/EbirdTaxonomy';
+import type { EbirdTaxonomy } from '../../YearlyRoadmapNew/EbirdTaxonomy/EbirdTaxonomy';
 
 interface Options {
   ebirdTaxonomy: EbirdTaxonomy;
