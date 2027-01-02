@@ -9,7 +9,7 @@ import type {
   MonthlySpeciesData,
   YearlyRoadmap,
 } from '../components/YearlyRoadmap/types';
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from './constants';
 
 export interface Arguments {
   barchart: Barchart;

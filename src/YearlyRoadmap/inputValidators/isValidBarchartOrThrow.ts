@@ -4,7 +4,7 @@ import { isBoundedNumberOrThrow } from './isBoundedNumberOrThrow';
 import { isNonEmptyStringOrThrow } from './isNonEmptyStringOrThrow';
 import { isNotNanOrThrow } from './isNotNanOrThrow';
 import { isSafeIntegerOrThrow } from './isSafeIntegerOrThrow';
-import { NUM_WEEKS_PER_YEAR } from '../../constants';
+import { NUM_WEEKS_PER_YEAR } from '../yearlyRoadmap/constants';
 
 const MIN_SAMPLE_SIZE = 0;
 const MAX_SAMPLE_SIZE = Number.MAX_SAFE_INTEGER;

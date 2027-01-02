@@ -8,7 +8,10 @@ import { getWeekTitle } from '../../yearlyRoadmap/getWeekTitle';
 import { legendMonthRankDescription } from './constants';
 import { mapArbitraryNumberOfElements } from '../../mapArbitraryNumberOfElement';
 import { MonthlySpeciesData } from './MonthlySpeciesData';
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../../constants';
+import {
+  NUM_MONTHS_PER_YEAR,
+  NUM_WEEKS_PER_MONTH,
+} from '../../yearlyRoadmap/constants';
 import { useBoundStore } from '../../store/useBoundStore';
 
 const NUM_NON_FREQUENCY_COLUMNS_PER_MONTH = 2;

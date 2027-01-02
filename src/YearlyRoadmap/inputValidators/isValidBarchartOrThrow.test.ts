@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import type { Barchart } from '../parseBarchart/types';
 import { isValidBarchartOrThrow } from './isValidBarchartOrThrow';
-import { NUM_WEEKS_PER_YEAR } from '../../constants';
+import { NUM_WEEKS_PER_YEAR } from '../yearlyRoadmap/constants';
 
 const EXAMPLE_VALID_FREQUENCIES = [
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.0070941, 0, 0, 0, 0, 0, 0.0047342, 0, 0, 0,

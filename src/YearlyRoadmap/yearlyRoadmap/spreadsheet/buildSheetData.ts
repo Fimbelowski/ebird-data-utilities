@@ -13,7 +13,7 @@ import type {
   MonthlySpeciesData,
   YearlyRoadmap,
 } from '../../components/YearlyRoadmap/types';
-import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../../constants';
+import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
 
 const COLOR_LINK = '#0000EE';
 const LEGEND_TEXT_COLUMN_SPAN = 7;

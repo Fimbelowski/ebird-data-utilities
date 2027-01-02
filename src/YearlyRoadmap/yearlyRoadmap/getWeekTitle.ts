@@ -1,4 +1,4 @@
-import { NUM_WEEKS_PER_MONTH } from '../../constants';
+import { NUM_WEEKS_PER_MONTH } from './constants';
 
 export function getWeekTitle(columnIndex: number, numSkippedColumns: number) {
   const numColumnsPerMonth = NUM_WEEKS_PER_MONTH + numSkippedColumns;
