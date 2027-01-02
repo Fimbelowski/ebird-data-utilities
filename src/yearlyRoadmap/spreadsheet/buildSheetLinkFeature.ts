@@ -4,7 +4,7 @@ import { buildSpeciesCommonNameToRelationshipId } from './buildSpeciesCommonName
 import type { EbirdTaxonomy } from '../../YearlyRoadmapNew/EbirdTaxonomy/EbirdTaxonomy';
 import { sheetRelationshipsTransformer } from './sheetRelationshipsTransformer';
 import { sheetXmlTransformer } from './sheetXmlTransformer';
-import type { YearlyRoadmap } from '../../components/YearlyRoadmap/types';
+import type { YearlyRoadmap } from '../../YearlyRoadmapNew/components/YearlyRoadmap/types';
 
 export function buildSheetLinkFeature(
   ebirdTaxonomy: EbirdTaxonomy,

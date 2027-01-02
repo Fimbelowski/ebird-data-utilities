@@ -1,6 +1,6 @@
 import type { ChangeEvent, HTMLInputTypeAttribute, Ref } from 'react';
 
-import { classNames } from '../YearlyRoadmapNew/classNames';
+import { classNames } from '../classNames';
 
 interface BaseProps {
   disabled?: boolean;

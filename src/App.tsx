@@ -1,7 +1,7 @@
-import { BarchartError } from './components/BarchartError';
+import { BarchartError } from './YearlyRoadmapNew/components/BarchartError';
 import { useFetchEbirdTaxonomy } from './YearlyRoadmapNew/hooks/useFetchEbirdTaxonomy';
-import { YearlyRoadmapForm } from './components/YearlyRoadmap/YearlyRoadmapForm';
-import { YearlyRoadmap } from './components/YearlyRoadmap/YearlyRoadmap';
+import { YearlyRoadmapForm } from './YearlyRoadmapNew/components/YearlyRoadmap/YearlyRoadmapForm';
+import { YearlyRoadmap } from './YearlyRoadmapNew/components/YearlyRoadmap/YearlyRoadmap';
 
 export function App() {
   useFetchEbirdTaxonomy();

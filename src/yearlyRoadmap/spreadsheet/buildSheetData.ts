@@ -8,11 +8,11 @@ import { getOrdinalNumber } from '../../YearlyRoadmapNew/getOrdinalNumber';
 import { getSpeciesMonthRank } from '../getSpeciesMonthRank';
 import { getSpeciesNumAcceptableMonths } from '../getSpeciesNumAcceptableMonths';
 import { getWeekTitle } from '../getWeekTitle';
-import { legendMonthRankDescription } from '../../components/YearlyRoadmap/constants';
+import { legendMonthRankDescription } from '../../YearlyRoadmapNew/components/YearlyRoadmap/constants';
 import type {
   MonthlySpeciesData,
   YearlyRoadmap,
-} from '../../components/YearlyRoadmap/types';
+} from '../../YearlyRoadmapNew/components/YearlyRoadmap/types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../../constants';
 
 const COLOR_LINK = '#0000EE';

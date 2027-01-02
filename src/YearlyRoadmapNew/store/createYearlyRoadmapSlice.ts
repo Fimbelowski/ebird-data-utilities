@@ -1,7 +1,7 @@
 import { type StateCreator } from 'zustand';
 
 import type { CombinedState } from './useBoundStore';
-import type { YearlyRoadmap } from '../../components/YearlyRoadmap/types';
+import type { YearlyRoadmap } from '../components/YearlyRoadmap/types';
 
 export interface YearlyRoadmapSlice {
   addExcludedSpecies: (speciesToExclude: string) => void;

@@ -1,14 +1,14 @@
 import { type ChangeEvent, type RefObject, useEffect, useRef } from 'react';
 
-import { buildYearlyRoadmap } from '../../yearlyRoadmap/buildYearlyRoadmap';
-import { Button } from '../Button/Button';
+import { buildYearlyRoadmap } from '../../../yearlyRoadmap/buildYearlyRoadmap';
+import { Button } from '../Button';
 import { CheckboxInput } from '../CheckboxInput';
 import { FileInput } from '../FileInput';
-import { getLocationCodeFromBarchartFileName } from '../../parseBarchart/getLocationCodeFromBarchartFileName';
+import { getLocationCodeFromBarchartFileName } from '../../../parseBarchart/getLocationCodeFromBarchartFileName';
 import { NumberInput } from '../NumberInput';
-import { parseBarchart } from '../../parseBarchart/parseBarchart';
+import { parseBarchart } from '../../../parseBarchart/parseBarchart';
 import { TextInput } from '../TextInput';
-import { useBoundStore } from '../../YearlyRoadmapNew/store/useBoundStore';
+import { useBoundStore } from '../../store/useBoundStore';
 
 export function YearlyRoadmapForm() {
   const barchart = useBoundStore((state) => state.barchart);

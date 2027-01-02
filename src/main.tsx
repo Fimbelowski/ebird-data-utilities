@@ -3,8 +3,8 @@ import { createRoot } from 'react-dom/client';
 import { StrictMode } from 'react';
 
 import { App } from './App.tsx';
-import { Layout } from './components/Layout.tsx';
-import { NotFound } from './components/NotFound.tsx';
+import { Layout } from './YearlyRoadmapNew/components/Layout.tsx';
+import { NotFound } from './YearlyRoadmapNew/components/NotFound.tsx';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

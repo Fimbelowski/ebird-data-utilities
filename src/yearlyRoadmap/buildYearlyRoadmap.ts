@@ -8,7 +8,7 @@ import { isValidBarchartOrThrow } from '../inputValidators/isValidBarchartOrThro
 import type {
   MonthlySpeciesData,
   YearlyRoadmap,
-} from '../components/YearlyRoadmap/types';
+} from '../YearlyRoadmapNew/components/YearlyRoadmap/types';
 import { NUM_MONTHS_PER_YEAR, NUM_WEEKS_PER_MONTH } from '../constants';
 
 export interface Arguments {

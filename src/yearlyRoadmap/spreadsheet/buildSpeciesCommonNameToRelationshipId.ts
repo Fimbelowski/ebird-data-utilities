@@ -1,4 +1,4 @@
-import type { YearlyRoadmap } from '../../components/YearlyRoadmap/types';
+import type { YearlyRoadmap } from '../../YearlyRoadmapNew/components/YearlyRoadmap/types';
 
 const RELATIONSHIP_ID_PREFIX = 'rId-speciesLinks';
 

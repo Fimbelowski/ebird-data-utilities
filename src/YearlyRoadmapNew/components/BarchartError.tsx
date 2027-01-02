@@ -1,4 +1,4 @@
-import { useBoundStore } from '../YearlyRoadmapNew/store/useBoundStore';
+import { useBoundStore } from '../store/useBoundStore';
 
 export function BarchartError() {
   const errorMessage = useBoundStore((state) => state.errorMessage);
