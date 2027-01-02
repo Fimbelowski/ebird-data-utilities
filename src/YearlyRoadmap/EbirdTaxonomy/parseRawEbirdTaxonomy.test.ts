@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { parseRawEbirdTaxonomy } from '../../YearlyRoadmapNew/EbirdTaxonomy/parseRawEbirdTaxonomy';
+import { parseRawEbirdTaxonomy } from './parseRawEbirdTaxonomy';
 import rawEbirdTaxonomy from '../EbirdTaxonomy/rawEbirdTaxonomy.txt?raw';
 
 describe('parseRawEbirdTaxonomy', () => {

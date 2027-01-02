@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { getLegendFewerThanTopNMonthsDescription } from '../../YearlyRoadmapNew/yearlyRoadmap/getLegendFewerThanTopNMonthsDescription';
+import { getLegendFewerThanTopNMonthsDescription } from './getLegendFewerThanTopNMonthsDescription';
 
 describe('getLegendFewerThanTopNMonthsDescription', () => {
   it('returns the correct description', () => {

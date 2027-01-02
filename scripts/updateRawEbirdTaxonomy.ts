@@ -1,6 +1,6 @@
 import { writeFileSync } from 'fs';
 
-import { fetchEbirdTaxonomy } from '../src/YearlyRoadmapNew/EbirdTaxonomy/fetchEbirdTaxonomy.ts';
+import { fetchEbirdTaxonomy } from '../src/YearlyRoadmap/EbirdTaxonomy/fetchEbirdTaxonomy.ts';
 
 const FILE_NAME = 'src/ebirdTaxonomy/rawEbirdTaxonomy.txt';
 

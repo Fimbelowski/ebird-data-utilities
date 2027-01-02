@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 
-import { buildYearlyRoadmap } from '../../YearlyRoadmapNew/yearlyRoadmap/buildYearlyRoadmap';
+import { buildYearlyRoadmap } from './buildYearlyRoadmap';
 import {
   exampleErieCountyBarchart,
   exampleNewYorkStateBarchart,
   exampleSuffolkCountyBarchart,
-} from '../../YearlyRoadmapNew/__testData__/barcharts/barcharts';
-import { exampleYearlyRoadmapArgumentsMinusBarchart } from '../../YearlyRoadmapNew/__testData__/yearlyRoadmapOptions';
+} from '../__testData__/barcharts/barcharts';
+import { exampleYearlyRoadmapArgumentsMinusBarchart } from '../__testData__/yearlyRoadmapOptions';
 
 describe('buildYearlyRoadmap', () => {
   it('matches snapshots', () => {

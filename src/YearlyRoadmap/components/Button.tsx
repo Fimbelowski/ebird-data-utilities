@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-import { classNames } from '../../YearlyRoadmapNew/classNames';
+import { classNames } from '../classNames';
 
 interface Props {
   children: ReactNode;
