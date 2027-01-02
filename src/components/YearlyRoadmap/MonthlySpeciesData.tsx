@@ -1,6 +1,6 @@
 import { Button } from '../Button/Button';
 import { frequencyToHexColor } from '../../yearlyRoadmap/frequencyToHexColor';
-import { getOrdinalNumber } from '../../getOrdinalNumber/getOrdinalNumber';
+import { getOrdinalNumber } from '../../YearlyRoadmapNew/getOrdinalNumber';
 import { getSpeciesMonthRank } from '../../yearlyRoadmap/getSpeciesMonthRank';
 import { getSpeciesNumAcceptableMonths } from '../../yearlyRoadmap/getSpeciesNumAcceptableMonths';
 import { mapArbitraryNumberOfElements } from '../../YearlyRoadmapNew/mapArbitraryNumberOfElement';
